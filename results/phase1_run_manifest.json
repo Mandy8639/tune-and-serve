@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-05",
+ "environment": {
+  "cuda_device": "NVIDIA L4",
+  "generation": {
+   "chat_template_kwargs": {
+    "enable_thinking": false
+   },
+   "max_tokens_eval": 384,
+   "note": "Qwen3 thinking disabled so completions are direct answers.",
+   "seed": 42,
+   "temperature": 0.0
+  },
+  "gpu": "NVIDIA L4, 620.70.06, 23034 MiB",
+  "gpu_requested": "L4",
+  "model": "Qwen/Qwen3-8B",
+  "nvidia_smi": "GPU 0: NVIDIA L4 (UUID: GPU-96c27620-5150-2dac-7e51-fe48889caedc)",
+  "provider": "Modal",
+  "serve_command": "/usr/local/bin/vllm serve Qwen/Qwen3-8B --served-model-name qwen3-8b-base --host 0.0.0.0 --port 8000 --dtype bfloat16 --max-model-len 8192 --gpu-memory-utilization 0.9 --seed 42",
+  "served_model_name": "qwen3-8b-base",
+  "server_log_tail": "00 OK\nINFO:     127.0.0.1:38684 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:39755 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:58845 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n(APIServer pid=10) INFO 12-05 06:01:16 [launcher.py:256] [shutdown] API server: shutdown triggered\n(APIServer pid=10) INFO 12-05 06:01:16 [launcher.py:269] [shutdown] API server: stopping engine client mode=abort timeout=0s\n(APIServer pid=10) INFO 12-05 06:01:16 [core_client.py:822] [shutdown] MPClient: start timeout=0s\n(APIServer pid=10) INFO 12-05 06:01:16 [core_client.py:824] [shutdown] MPClient: stopping engine manager\n(APIServer pid=10) INFO 12-05 06:01:16 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore\n(APIServer pid=10) WARNING 12-05 06:01:16 [utils.py:648] [shutdown] Process manager: force killing remaining processes count=1\n(APIServer pid=10) WARNING 12-05 06:01:16 [utils.py:653] [shutdown] Process manager: force killing remaining process EngineCore pid 36\n(APIServer pid=10) INFO 12-05 06:01:16 [core_client.py:826] [shutdown] MPClient: engine manager stopped\n(APIServer pid=10) INFO 12-05 06:01:16 [core_client.py:827] [shutdown] MPClient: cleaning up background resources\n(APIServer pid=10) INFO 12-05 06:01:16 [core_client.py:829] [shutdown] MPClient: complete\n(APIServer pid=10) INFO 12-05 06:01:16 [launcher.py:278] [shutdown] API server: engine client stopped\n(APIServer pid=10) INFO 12-05 06:01:16 [launcher.py:281] [shutdown] API server: signalling HTTP server shutdown\n(APIServer pid=10) INFO 12-05 06:01:16 [launcher.py:304] [shutdown] API server: shutting down FastAPI HTTP server\nINFO:     Shutting down\nINFO:     Waiting for application shutdown.\nINFO:     Application shutdown complete.\n/usr/local/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown\n  warnings.warn('resource_tracker: There appear to be %d '\n",
+  "torch_cuda": "13.0",
+  "torch_version": "2.14.0+cu130",
+  "vllm_version": "0.34.0"
+ },
+ "gpu_seconds_billed_basis": 290.6,
+ "local_wall_clock_s": 305.1,
+ "phase": 1,
+ "spend_basis": "GPU-seconds x Modal's published L4 rate $0.000206/s (plan \u00a78, checked Dec 4, 2026). ESTIMATE \u2014 not a Modal billing figure. The CPU weights-download function and image builds are billed separately by Modal at CPU rates and are not in this number.",
+ "spend_estimate_usd": 0.06,
+ "timings": {
+  "bench_s": 32.7,
+  "eval_s": 67.5,
+  "server_start_s": 189.5,
+  "total_container_s": 290.6
+ },
+ "weights_download_s_cpu_function": 0.8
+}

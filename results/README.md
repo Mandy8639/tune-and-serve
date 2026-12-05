@@ -7,7 +7,17 @@
   repo from the frozen answer files; bit-for-bit identical to the
   published file (Phase 0 verification artifact).
 
-Future files (`base_scorecard.json`, `base_vs_tuned_scorecard.json`,
-`benchmarks.json`, the cost model) are produced by the GPU phases and
-are always recomputed from cached raw outputs — never hand-written.
-No such file exists yet, because no GPU run has happened.
+- `base_scorecard.json` — Phase 1 (2026-12-05): the frozen 240-question
+  eval run against base Qwen3-8B served by vLLM on a Modal L4, scored by
+  the inherited unmodified scorer via `eval/report_base.py`. Raw
+  completions: `eval/raw/base_qwen3_8b_completions.json`; answers:
+  `eval/answers/base_qwen3_8b.json`.
+- `phase1_run_manifest.json` — the Phase 1 run's environment manifest
+  (GPU, versions, serve command, timings, GPU-seconds, spend estimate).
+- `smoke_benchmark.json` — Phase 1 smoke benchmark summaries (base bf16,
+  concurrency 1 and 8), lifted from `bench/raw/smoke_*.json`. NOT the
+  Phase 3 matrix.
+
+Future files (`base_vs_tuned_scorecard.json`, `benchmarks.json`, the
+cost model) are produced by the later GPU phases and are always
+recomputed from cached raw outputs — never hand-written.

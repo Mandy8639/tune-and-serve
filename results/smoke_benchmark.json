@@ -1,0 +1,29 @@
+{
+  "kind": "smoke_benchmark",
+  "phase": 1,
+  "note": "Smoke subset only (base bf16 config, first 16 eval prompts) - NOT the Phase 3 matrix. Summaries lifted verbatim from bench/raw/ logs, where bench/load_harness.summarize_run computed them in-container.",
+  "c1": {
+    "error_rate": 0.0,
+    "n_errors": 0,
+    "n_requests": 16,
+    "output_tokens": 435,
+    "output_tokens_per_sec": 15.71529634347212,
+    "requests_per_sec": 0.5780338884955263,
+    "tpot_ms": 60.12811358137789,
+    "ttft_p50_ms": 154.16062999997848,
+    "ttft_p95_ms": 165.6019079999851,
+    "wall_ms": 27680.038002000005
+  },
+  "c8": {
+    "error_rate": 0.0,
+    "n_errors": 0,
+    "n_requests": 16,
+    "output_tokens": 435,
+    "output_tokens_per_sec": 86.1140585995736,
+    "requests_per_sec": 3.1674136496394882,
+    "tpot_ms": 64.45842912154652,
+    "ttft_p50_ms": 205.13736699996343,
+    "ttft_p95_ms": 216.56593599999496,
+    "wall_ms": 5051.439997999978
+  }
+}

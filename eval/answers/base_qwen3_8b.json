@@ -1,0 +1,2904 @@
+{
+ "records": [
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Starter plan costs $49 per month per workspace. [Sources: doc-public-pricing]",
+   "cited_doc_ids": [
+    "doc-public-pricing"
+   ],
+   "escalated": false,
+   "input_tokens": 311,
+   "latency_ms": 2137,
+   "output_tokens": 27,
+   "qid": "q001",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The monthly price of the Growth plan is $149 per workspace. [Sources: doc-public-pricing]",
+   "cited_doc_ids": [
+    "doc-public-pricing"
+   ],
+   "escalated": false,
+   "input_tokens": 307,
+   "latency_ms": 2479,
+   "output_tokens": 30,
+   "qid": "q002",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Enterprise plan costs $499 per month per workspace. [Sources: doc-public-pricing]",
+   "cited_doc_ids": [
+    "doc-public-pricing"
+   ],
+   "escalated": false,
+   "input_tokens": 322,
+   "latency_ms": 2258,
+   "output_tokens": 28,
+   "qid": "q003",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 318,
+   "latency_ms": 1524,
+   "output_tokens": 17,
+   "qid": "q004",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Verified nonprofit customers receive a discount of 25% on annual plans. [Sources: doc-internal-discount-policy-general, doc-stale-discount-v1]",
+   "cited_doc_ids": [
+    "doc-internal-discount-policy-general",
+    "doc-stale-discount-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 331,
+   "latency_ms": 3373,
+   "output_tokens": 41,
+   "qid": "q005",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The support team is available 24/7 for all customers. [Sources: doc-public-faq]",
+   "cited_doc_ids": [
+    "doc-public-faq"
+   ],
+   "escalated": false,
+   "input_tokens": 318,
+   "latency_ms": 2403,
+   "output_tokens": 29,
+   "qid": "q006",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: A password reset link expires after 15 minutes. [Sources: doc-public-faq]",
+   "cited_doc_ids": [
+    "doc-public-faq"
+   ],
+   "escalated": false,
+   "input_tokens": 311,
+   "latency_ms": 2122,
+   "output_tokens": 26,
+   "qid": "q007",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Starter plan allows up to 10 users per workspace. [Sources: doc-public-faq]",
+   "cited_doc_ids": [
+    "doc-public-faq"
+   ],
+   "escalated": false,
+   "input_tokens": 303,
+   "latency_ms": 2246,
+   "output_tokens": 28,
+   "qid": "q008",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 312,
+   "latency_ms": 1500,
+   "output_tokens": 17,
+   "qid": "q009",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 331,
+   "latency_ms": 1532,
+   "output_tokens": 17,
+   "qid": "q010",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Starter tier includes 500 shipments per month. [Sources: doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 310,
+   "latency_ms": 2299,
+   "output_tokens": 28,
+   "qid": "q011",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Growth tier includes 5,000 shipments per month. [Sources: doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 314,
+   "latency_ms": 2461,
+   "output_tokens": 30,
+   "qid": "q012",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Enterprise tier includes single sign-on (SSO) for all users. [Sources: doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 326,
+   "latency_ms": 2523,
+   "output_tokens": 31,
+   "qid": "q013",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Growth tier provides 5,000 shipments per month. [Sources: doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 323,
+   "latency_ms": 2375,
+   "output_tokens": 30,
+   "qid": "q014",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 323,
+   "latency_ms": 1478,
+   "output_tokens": 17,
+   "qid": "q015",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The target first response time for critical public incidents is 1 hour. [Sources: doc-public-sla-overview, doc-stale-sla-v1]",
+   "cited_doc_ids": [
+    "doc-public-sla-overview",
+    "doc-stale-sla-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 343,
+   "latency_ms": 2900,
+   "output_tokens": 39,
+   "qid": "q016",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Service status is published at status.meridianlane.example for all customers. [Sources: doc-public-sla-overview]",
+   "cited_doc_ids": [
+    "doc-public-sla-overview"
+   ],
+   "escalated": false,
+   "input_tokens": 344,
+   "latency_ms": 2424,
+   "output_tokens": 32,
+   "qid": "q017",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Scheduled maintenance occurs on Sundays 02:00-04:00 UTC. [Sources: doc-public-sla-overview]",
+   "cited_doc_ids": [
+    "doc-public-sla-overview"
+   ],
+   "escalated": false,
+   "input_tokens": 341,
+   "latency_ms": 2720,
+   "output_tokens": 36,
+   "qid": "q018",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Customers receive a 10% service credit if uptime falls below the guarantee. [Sources: doc-stale-sla-v1, doc-stale-sla-v2]",
+   "cited_doc_ids": [
+    "doc-stale-sla-v1",
+    "doc-stale-sla-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 346,
+   "latency_ms": 3213,
+   "output_tokens": 42,
+   "qid": "q019",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Your LaneDesk password must be at least 12 characters long. [Sources: doc-public-security-basics]",
+   "cited_doc_ids": [
+    "doc-public-security-basics"
+   ],
+   "escalated": false,
+   "input_tokens": 321,
+   "latency_ms": 2305,
+   "output_tokens": 30,
+   "qid": "q020",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: We recommend enabling multi-factor authentication using an authenticator app. [Sources: doc-public-security-basics]",
+   "cited_doc_ids": [
+    "doc-public-security-basics"
+   ],
+   "escalated": false,
+   "input_tokens": 305,
+   "latency_ms": 2147,
+   "output_tokens": 28,
+   "qid": "q021",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Idle sessions time out after 30 minutes. [Sources: doc-public-security-basics]",
+   "cited_doc_ids": [
+    "doc-public-security-basics"
+   ],
+   "escalated": false,
+   "input_tokens": 322,
+   "latency_ms": 2019,
+   "output_tokens": 26,
+   "qid": "q022",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The account is paused after 3 failed card payment attempts. [Sources: doc-internal-billing-rules]",
+   "cited_doc_ids": [
+    "doc-internal-billing-rules"
+   ],
+   "escalated": false,
+   "input_tokens": 321,
+   "latency_ms": 2383,
+   "output_tokens": 30,
+   "qid": "q023",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 344,
+   "latency_ms": 1431,
+   "output_tokens": 17,
+   "qid": "q024",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Primary caregivers receive 12 weeks of paid parental leave. [Sources: doc-internal-pto-leave]",
+   "cited_doc_ids": [
+    "doc-internal-pto-leave"
+   ],
+   "escalated": false,
+   "input_tokens": 328,
+   "latency_ms": 2400,
+   "output_tokens": 30,
+   "qid": "q025",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Bereavement leave provides 5 days for the loss of an immediate family member. [Sources: doc-internal-pto-leave]",
+   "cited_doc_ids": [
+    "doc-internal-pto-leave"
+   ],
+   "escalated": false,
+   "input_tokens": 347,
+   "latency_ms": 2720,
+   "output_tokens": 35,
+   "qid": "q026",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Up to 5 days of unused PTO may be carried over into the next year. [Sources: doc-stale-pto-v1, doc-stale-pto-v2]",
+   "cited_doc_ids": [
+    "doc-stale-pto-v1",
+    "doc-stale-pto-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 347,
+   "latency_ms": 3396,
+   "output_tokens": 44,
+   "qid": "q027",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: PTO requests longer than three days require at least 2 weeks of advance notice. [Sources: doc-stale-pto-v1, doc-stale-pto-v2]",
+   "cited_doc_ids": [
+    "doc-stale-pto-v1",
+    "doc-stale-pto-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 346,
+   "latency_ms": 3335,
+   "output_tokens": 43,
+   "qid": "q028",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Remote employees must be available during core hours of 10:00 AM to 3:00 PM Eastern. [Sources: doc-internal-remote-work]",
+   "cited_doc_ids": [
+    "doc-internal-remote-work"
+   ],
+   "escalated": false,
+   "input_tokens": 316,
+   "latency_ms": 3274,
+   "output_tokens": 42,
+   "qid": "q029",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Each remote employee receives a home office stipend of $500 in their first year. [Sources: doc-internal-remote-work]",
+   "cited_doc_ids": [
+    "doc-internal-remote-work"
+   ],
+   "escalated": false,
+   "input_tokens": 331,
+   "latency_ms": 2741,
+   "output_tokens": 36,
+   "qid": "q030",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Hybrid employees work from the office 2 days per week. [Sources: doc-internal-remote-work]",
+   "cited_doc_ids": [
+    "doc-internal-remote-work"
+   ],
+   "escalated": false,
+   "input_tokens": 357,
+   "latency_ms": 2221,
+   "output_tokens": 29,
+   "qid": "q031",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 335,
+   "latency_ms": 1387,
+   "output_tokens": 17,
+   "qid": "q032",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 353,
+   "latency_ms": 1352,
+   "output_tokens": 17,
+   "qid": "q033",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Work travel must be booked in economy class unless a manager approves an exception. [Sources: doc-internal-travel]",
+   "cited_doc_ids": [
+    "doc-internal-travel"
+   ],
+   "escalated": false,
+   "input_tokens": 328,
+   "latency_ms": 2401,
+   "output_tokens": 31,
+   "qid": "q034",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The hotel reimbursement cap per night for domestic travel is $200. [Sources: doc-internal-travel]",
+   "cited_doc_ids": [
+    "doc-internal-travel"
+   ],
+   "escalated": false,
+   "input_tokens": 327,
+   "latency_ms": 2466,
+   "output_tokens": 31,
+   "qid": "q035",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Flights should be booked at least 14 days before departure when possible. [Sources: doc-internal-travel]",
+   "cited_doc_ids": [
+    "doc-internal-travel"
+   ],
+   "escalated": false,
+   "input_tokens": 334,
+   "latency_ms": 2527,
+   "output_tokens": 32,
+   "qid": "q036",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 334,
+   "latency_ms": 1404,
+   "output_tokens": 17,
+   "qid": "q037",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 343,
+   "latency_ms": 1436,
+   "output_tokens": 17,
+   "qid": "q038",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Receipts are required for any expense over $25. [Sources: doc-internal-expenses-general, doc-stale-expense-v1, doc-stale-expense-v2]",
+   "cited_doc_ids": [
+    "doc-internal-expenses-general",
+    "doc-stale-expense-v1",
+    "doc-stale-expense-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 317,
+   "latency_ms": 3459,
+   "output_tokens": 45,
+   "qid": "q039",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Expense reports must be submitted within 30 days of the purchase date. [Sources: doc-internal-expenses-general, doc-stale-expense-v1, doc-stale-expense-v2]",
+   "cited_doc_ids": [
+    "doc-internal-expenses-general",
+    "doc-stale-expense-v1",
+    "doc-stale-expense-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 320,
+   "latency_ms": 3682,
+   "output_tokens": 48,
+   "qid": "q040",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Approved expenses are reimbursed within 10 business days. [Sources: doc-internal-expenses-general]",
+   "cited_doc_ids": [
+    "doc-internal-expenses-general"
+   ],
+   "escalated": false,
+   "input_tokens": 318,
+   "latency_ms": 2252,
+   "output_tokens": 29,
+   "qid": "q041",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 306,
+   "latency_ms": 1372,
+   "output_tokens": 17,
+   "qid": "q042",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 320,
+   "latency_ms": 1368,
+   "output_tokens": 17,
+   "qid": "q043",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The company covers 100% of the employee health insurance premium. [Sources: doc-internal-benefits]",
+   "cited_doc_ids": [
+    "doc-internal-benefits"
+   ],
+   "escalated": false,
+   "input_tokens": 318,
+   "latency_ms": 2481,
+   "output_tokens": 32,
+   "qid": "q044",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The company covers 75% of dependent health coverage premiums. [Sources: doc-internal-benefits]",
+   "cited_doc_ids": [
+    "doc-internal-benefits"
+   ],
+   "escalated": false,
+   "input_tokens": 317,
+   "latency_ms": 2314,
+   "output_tokens": 30,
+   "qid": "q045",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 324,
+   "latency_ms": 1383,
+   "output_tokens": 17,
+   "qid": "q046",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 331,
+   "latency_ms": 1430,
+   "output_tokens": 17,
+   "qid": "q047",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 339,
+   "latency_ms": 1424,
+   "output_tokens": 17,
+   "qid": "q048",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The on-call rotation length is 1 week per engineer. [Sources: doc-internal-oncall]",
+   "cited_doc_ids": [
+    "doc-internal-oncall"
+   ],
+   "escalated": false,
+   "input_tokens": 315,
+   "latency_ms": 2336,
+   "output_tokens": 28,
+   "qid": "q049",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: On-call engineers receive a stipend of $400 per week while on rotation. [Sources: doc-internal-oncall]",
+   "cited_doc_ids": [
+    "doc-internal-oncall"
+   ],
+   "escalated": false,
+   "input_tokens": 341,
+   "latency_ms": 2711,
+   "output_tokens": 34,
+   "qid": "q050",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: On-call engineers must acknowledge a critical page within 15 minutes. [Sources: doc-internal-oncall]",
+   "cited_doc_ids": [
+    "doc-internal-oncall"
+   ],
+   "escalated": false,
+   "input_tokens": 334,
+   "latency_ms": 2424,
+   "output_tokens": 30,
+   "qid": "q051",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 323,
+   "latency_ms": 1458,
+   "output_tokens": 17,
+   "qid": "q052",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 324,
+   "latency_ms": 1453,
+   "output_tokens": 17,
+   "qid": "q053",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Severity 1 incidents require an initial response within 15 minutes of detection. [Sources: doc-internal-incident-process]",
+   "cited_doc_ids": [
+    "doc-internal-incident-process"
+   ],
+   "escalated": false,
+   "input_tokens": 335,
+   "latency_ms": 2703,
+   "output_tokens": 33,
+   "qid": "q054",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The required initial response time for Severity 2 incidents is within 1 hour of detection. [Sources: doc-internal-incident-process]",
+   "cited_doc_ids": [
+    "doc-internal-incident-process"
+   ],
+   "escalated": false,
+   "input_tokens": 341,
+   "latency_ms": 2829,
+   "output_tokens": 35,
+   "qid": "q055",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: A postmortem must be published within 5 business days after a Severity 1 incident. [Sources: doc-internal-incident-process]",
+   "cited_doc_ids": [
+    "doc-internal-incident-process"
+   ],
+   "escalated": false,
+   "input_tokens": 326,
+   "latency_ms": 2932,
+   "output_tokens": 36,
+   "qid": "q056",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 322,
+   "latency_ms": 1347,
+   "output_tokens": 17,
+   "qid": "q057",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 307,
+   "latency_ms": 1474,
+   "output_tokens": 17,
+   "qid": "q058",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The LaneDesk API uses Bearer API keys for authentication. [Sources: doc-internal-api-guide]",
+   "cited_doc_ids": [
+    "doc-internal-api-guide"
+   ],
+   "escalated": false,
+   "input_tokens": 328,
+   "latency_ms": 2278,
+   "output_tokens": 28,
+   "qid": "q059",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The API burst limit per API key is 100 requests per second. [Sources: doc-stale-api-v1, doc-stale-api-v2, doc-internal-api-guide]",
+   "cited_doc_ids": [
+    "doc-stale-api-v1",
+    "doc-stale-api-v2",
+    "doc-internal-api-guide"
+   ],
+   "escalated": false,
+   "input_tokens": 328,
+   "latency_ms": 3407,
+   "output_tokens": 46,
+   "qid": "q060",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Starter plan costs $49 per month and includes 500 shipments per month. [Sources: doc-public-pricing, doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 316,
+   "latency_ms": 2985,
+   "output_tokens": 40,
+   "qid": "q061",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) According to the cited documents: The Starter plan costs $49 per month per workspace. [Sources: doc-public-pricing]  \n(2) According to the cited documents: The Starter tier includes 500 shipments per month. [Sources: doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-pricing"
+   ],
+   "escalated": false,
+   "input_tokens": 328,
+   "latency_ms": 4536,
+   "output_tokens": 61,
+   "qid": "q062",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Starter plan costs $49 per month and includes 500 shipments per month. [Sources: doc-public-pricing, doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 322,
+   "latency_ms": 2897,
+   "output_tokens": 40,
+   "qid": "q063",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Starter plan costs $49 per month per workspace and includes 500 shipments per month. [Sources: doc-public-pricing, doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 320,
+   "latency_ms": 3113,
+   "output_tokens": 42,
+   "qid": "q064",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Enterprise plan costs $499 per month per workspace, and it includes single sign-on (SSO) for all users. [Sources: doc-public-pricing, doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 316,
+   "latency_ms": 3504,
+   "output_tokens": 48,
+   "qid": "q065",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) According to the cited documents: The Enterprise plan costs $499 per month per workspace. [Sources: doc-public-pricing]  \n(2) According to the cited documents: The Enterprise tier includes single sign-on (SSO) for all users. [Sources: doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-pricing"
+   ],
+   "escalated": false,
+   "input_tokens": 327,
+   "latency_ms": 4702,
+   "output_tokens": 65,
+   "qid": "q066",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Enterprise plan costs $499 per month per workspace, and it includes single sign-on (SSO) for all users. [Sources: doc-public-pricing, doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 322,
+   "latency_ms": 3473,
+   "output_tokens": 48,
+   "qid": "q067",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Enterprise plan costs $499 per month per workspace, and it includes single sign-on (SSO) for all users. [Sources: doc-public-pricing, doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 320,
+   "latency_ms": 3510,
+   "output_tokens": 48,
+   "qid": "q068",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The hotel reimbursement cap per night for a domestic work trip is $200, and expense reports must be submitted within 30 days of the purchase date. [Sources: doc-internal-travel, doc-stale-expense-v1]",
+   "cited_doc_ids": [
+    "doc-internal-travel",
+    "doc-stale-expense-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 342,
+   "latency_ms": 4094,
+   "output_tokens": 57,
+   "qid": "q069",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) The hotel reimbursement cap per night for domestic travel is not specified in the retrieved documents. [Sources: doc-stale-expense-v1, doc-stale-expense-v2, doc-internal-expenses-general]  \n(2) Expense reports must be submitted within 30 days of the purchase date. [Sources: doc-stale-expense-v1, doc-stale-expense-v2, doc-internal-expenses-general]",
+   "cited_doc_ids": [
+    "doc-stale-expense-v1",
+    "doc-stale-expense-v2",
+    "doc-internal-expenses-general"
+   ],
+   "escalated": false,
+   "input_tokens": 343,
+   "latency_ms": 6524,
+   "output_tokens": 92,
+   "qid": "q070",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The hotel reimbursement cap for a domestic work trip is $200 per night, and expense reports must be submitted within 30 days of the purchase date. [Sources: doc-internal-travel, doc-stale-expense-v1]",
+   "cited_doc_ids": [
+    "doc-internal-travel",
+    "doc-stale-expense-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 348,
+   "latency_ms": 4038,
+   "output_tokens": 57,
+   "qid": "q071",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The hotel reimbursement cap per night for domestic travel is $200, and expense reports must be submitted within 30 days of the purchase date. [Sources: doc-internal-travel, doc-stale-expense-v1]",
+   "cited_doc_ids": [
+    "doc-internal-travel",
+    "doc-stale-expense-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 346,
+   "latency_ms": 3913,
+   "output_tokens": 55,
+   "qid": "q072",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The remote home office stipend is $500 in the first year. Receipts are required for any expense over $25. [Sources: doc-internal-remote-work, doc-stale-expense-v1, doc-stale-expense-v2]",
+   "cited_doc_ids": [
+    "doc-internal-remote-work",
+    "doc-stale-expense-v1",
+    "doc-stale-expense-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 349,
+   "latency_ms": 4298,
+   "output_tokens": 61,
+   "qid": "q073",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) The home office stipend for remote employees is $500 in their first year. (2) Receipts are required for any expense over $25. [Sources: doc-internal-remote-work, doc-internal-expenses-general]",
+   "cited_doc_ids": [
+    "doc-internal-remote-work",
+    "doc-internal-expenses-general"
+   ],
+   "escalated": false,
+   "input_tokens": 353,
+   "latency_ms": 3817,
+   "output_tokens": 54,
+   "qid": "q074",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The remote home office stipend is $500 in the first year. Receipts are required for any expense over $25. [Sources: doc-internal-remote-work, doc-stale-expense-v1, doc-stale-expense-v2]",
+   "cited_doc_ids": [
+    "doc-internal-remote-work",
+    "doc-stale-expense-v1",
+    "doc-stale-expense-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 355,
+   "latency_ms": 4301,
+   "output_tokens": 61,
+   "qid": "q075",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The remote home office stipend is $500 for the first year. Receipts are required for any expense over $25. [Sources: doc-internal-remote-work, doc-stale-expense-v1, doc-stale-expense-v2]",
+   "cited_doc_ids": [
+    "doc-internal-remote-work",
+    "doc-stale-expense-v1",
+    "doc-stale-expense-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 353,
+   "latency_ms": 4347,
+   "output_tokens": 61,
+   "qid": "q076",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Primary caregivers receive 12 weeks of paid parental leave. The company matches 401(k) contributions up to 4% of salary. [Sources: doc-internal-pto-leave, doc-internal-benefits]",
+   "cited_doc_ids": [
+    "doc-internal-pto-leave",
+    "doc-internal-benefits"
+   ],
+   "escalated": false,
+   "input_tokens": 336,
+   "latency_ms": 3962,
+   "output_tokens": 55,
+   "qid": "q077",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) According to the cited documents: Primary caregivers receive 12 weeks of paid parental leave. [Sources: doc-internal-pto-leave]  \n(2) According to the cited documents: The company matches 401(k) contributions up to 4% of salary. [Sources: doc-internal-benefits]",
+   "cited_doc_ids": [
+    "doc-internal-pto-leave"
+   ],
+   "escalated": false,
+   "input_tokens": 347,
+   "latency_ms": 5032,
+   "output_tokens": 71,
+   "qid": "q078",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Primary caregivers receive 12 weeks of paid parental leave. The company matches 401(k) contributions up to 4% of salary. [Sources: doc-internal-pto-leave, doc-internal-benefits]",
+   "cited_doc_ids": [
+    "doc-internal-pto-leave",
+    "doc-internal-benefits"
+   ],
+   "escalated": false,
+   "input_tokens": 342,
+   "latency_ms": 3922,
+   "output_tokens": 55,
+   "qid": "q079",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Primary caregivers receive 12 weeks of paid parental leave. The company matches 401(k) contributions up to 4% of salary. [Sources: doc-internal-pto-leave, doc-internal-benefits]",
+   "cited_doc_ids": [
+    "doc-internal-pto-leave",
+    "doc-internal-benefits"
+   ],
+   "escalated": false,
+   "input_tokens": 340,
+   "latency_ms": 3925,
+   "output_tokens": 55,
+   "qid": "q080",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The on-call engineer must acknowledge a critical page within 15 minutes, and the postmortem must be published within 5 business days after a Severity 1 incident. [Sources: doc-internal-incident-process, doc-internal-oncall]",
+   "cited_doc_ids": [
+    "doc-internal-incident-process",
+    "doc-internal-oncall"
+   ],
+   "escalated": false,
+   "input_tokens": 343,
+   "latency_ms": 4204,
+   "output_tokens": 58,
+   "qid": "q081",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) According to the cited documents: On-call engineers must acknowledge a critical page within 15 minutes. [Sources: doc-internal-oncall]  \n(2) According to the cited documents: A postmortem must be published within 5 business days after a Severity 1 incident. [Sources: doc-internal-incident-process]",
+   "cited_doc_ids": [
+    "doc-internal-oncall"
+   ],
+   "escalated": false,
+   "input_tokens": 349,
+   "latency_ms": 5101,
+   "output_tokens": 72,
+   "qid": "q082",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The on-call engineer must acknowledge a critical page within 15 minutes, and the postmortem must be published within 5 business days after a Severity 1 incident. [Sources: doc-internal-incident-process, doc-internal-oncall]",
+   "cited_doc_ids": [
+    "doc-internal-incident-process",
+    "doc-internal-oncall"
+   ],
+   "escalated": false,
+   "input_tokens": 349,
+   "latency_ms": 4167,
+   "output_tokens": 58,
+   "qid": "q083",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The on-call engineer must acknowledge a critical page within 15 minutes, and the postmortem must be published within 5 business days after a Severity 1 incident. [Sources: doc-internal-incident-process, doc-internal-oncall]",
+   "cited_doc_ids": [
+    "doc-internal-incident-process",
+    "doc-internal-oncall"
+   ],
+   "escalated": false,
+   "input_tokens": 347,
+   "latency_ms": 4123,
+   "output_tokens": 58,
+   "qid": "q084",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The support team is available 24/7, and Priority 1 tickets receive a first response within 30 minutes. [Sources: doc-internal-support-escalation, doc-public-faq]",
+   "cited_doc_ids": [
+    "doc-internal-support-escalation",
+    "doc-public-faq"
+   ],
+   "escalated": false,
+   "input_tokens": 336,
+   "latency_ms": 3509,
+   "output_tokens": 49,
+   "qid": "q085",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) According to the cited documents: The support team is available 24/7. [Sources: doc-public-faq]  \n(2) According to the cited documents: Priority 1 support tickets receive a first response within 30 minutes. [Sources: doc-internal-support-escalation]",
+   "cited_doc_ids": [
+    "doc-public-faq"
+   ],
+   "escalated": false,
+   "input_tokens": 347,
+   "latency_ms": 4738,
+   "output_tokens": 65,
+   "qid": "q086",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The support team is available 24/7, and Priority 1 tickets receive a first response within 30 minutes. [Sources: doc-internal-support-escalation, doc-public-faq]",
+   "cited_doc_ids": [
+    "doc-internal-support-escalation",
+    "doc-public-faq"
+   ],
+   "escalated": false,
+   "input_tokens": 342,
+   "latency_ms": 3574,
+   "output_tokens": 49,
+   "qid": "q087",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The support team is available 24/7, and Priority 1 tickets receive a first response within 30 minutes. [Sources: doc-internal-support-escalation, doc-public-faq]",
+   "cited_doc_ids": [
+    "doc-internal-support-escalation",
+    "doc-public-faq"
+   ],
+   "escalated": false,
+   "input_tokens": 340,
+   "latency_ms": 3574,
+   "output_tokens": 49,
+   "qid": "q088",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Your LaneDesk password must be at least 12 characters long, and internal system passwords must be rotated every 90 days. [Sources: doc-public-security-basics, doc-internal-security-policy]",
+   "cited_doc_ids": [
+    "doc-public-security-basics",
+    "doc-internal-security-policy"
+   ],
+   "escalated": false,
+   "input_tokens": 317,
+   "latency_ms": 3583,
+   "output_tokens": 49,
+   "qid": "q089",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) According to the cited documents: Your LaneDesk password must be at least 12 characters long. [Sources: doc-public-security-basics]  \n(2) According to the cited documents: Internal system passwords must be rotated every 90 days. [Sources: doc-internal-security-policy]",
+   "cited_doc_ids": [
+    "doc-public-security-basics"
+   ],
+   "escalated": false,
+   "input_tokens": 327,
+   "latency_ms": 4671,
+   "output_tokens": 64,
+   "qid": "q090",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The minimum LaneDesk password length is 12 characters, and internal system passwords must be rotated every 90 days. [Sources: doc-public-security-basics, doc-internal-security-policy]",
+   "cited_doc_ids": [
+    "doc-public-security-basics",
+    "doc-internal-security-policy"
+   ],
+   "escalated": false,
+   "input_tokens": 323,
+   "latency_ms": 3461,
+   "output_tokens": 47,
+   "qid": "q091",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The LaneDesk password must be at least 12 characters long, and internal system passwords must be rotated every 90 days. [Sources: doc-public-security-basics, doc-internal-security-policy]",
+   "cited_doc_ids": [
+    "doc-public-security-basics",
+    "doc-internal-security-policy"
+   ],
+   "escalated": false,
+   "input_tokens": 321,
+   "latency_ms": 3629,
+   "output_tokens": 49,
+   "qid": "q092",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Verified nonprofit customers receive a discount of 25% on annual plans. Any customer receiving an annual payment gets an additional discount of 15%. [Sources: doc-internal-discount-policy-general]",
+   "cited_doc_ids": [
+    "doc-internal-discount-policy-general"
+   ],
+   "escalated": false,
+   "input_tokens": 354,
+   "latency_ms": 3522,
+   "output_tokens": 48,
+   "qid": "q093",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) According to the cited documents: Verified nonprofit customers receive a discount of 25% on annual plans. [Sources: doc-internal-discount-policy-general, doc-stale-discount-v1]  \n(2) According to the cited documents: Customers committing to a two-year term receive an additional discount of 15% on annual plans. [Sources: doc-internal-discount-policy-general]",
+   "cited_doc_ids": [
+    "doc-internal-discount-policy-general",
+    "doc-stale-discount-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 363,
+   "latency_ms": 6073,
+   "output_tokens": 85,
+   "qid": "q094",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Verified nonprofit customers receive a discount of 25% on annual plans. Any customer receiving an annual payment gets an additional discount of 15% for committing to a two-year term. [Sources: doc-internal-discount-policy-general]",
+   "cited_doc_ids": [
+    "doc-internal-discount-policy-general"
+   ],
+   "escalated": false,
+   "input_tokens": 360,
+   "latency_ms": 4065,
+   "output_tokens": 56,
+   "qid": "q095",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Verified nonprofit customers receive a discount of 25% on annual plans. Any customer receiving an annual payment gets an additional discount of 15% for committing to a two-year term. [Sources: doc-internal-discount-policy-general]",
+   "cited_doc_ids": [
+    "doc-internal-discount-policy-general"
+   ],
+   "escalated": false,
+   "input_tokens": 358,
+   "latency_ms": 3997,
+   "output_tokens": 56,
+   "qid": "q096",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Growth tier includes 5,000 shipments per month. The API burst limit per key is 100 requests per second. [Sources: doc-public-product-tiers, doc-stale-api-v1, doc-stale-api-v2]",
+   "cited_doc_ids": [
+    "doc-public-product-tiers",
+    "doc-stale-api-v1",
+    "doc-stale-api-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 343,
+   "latency_ms": 4228,
+   "output_tokens": 59,
+   "qid": "q097",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) According to the cited documents: The API burst limit per API key is 100 requests per second. [Sources: doc-stale-api-v1, doc-stale-api-v2]  \n(2) According to the cited documents: The Growth tier includes 5,000 shipments per month. [Sources: doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-stale-api-v1",
+    "doc-stale-api-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 350,
+   "latency_ms": 5437,
+   "output_tokens": 76,
+   "qid": "q098",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Growth tier includes 5,000 shipments per month. For the API burst limit per key, the documents indicate a burst limit of 100 requests per second per API key. [Sources: doc-public-product-tiers, doc-stale-api-v1]",
+   "cited_doc_ids": [
+    "doc-public-product-tiers",
+    "doc-stale-api-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 349,
+   "latency_ms": 4568,
+   "output_tokens": 63,
+   "qid": "q099",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Growth tier includes 5,000 shipments per month. The API burst limit per key is 100 requests per second. [Sources: doc-public-product-tiers, doc-stale-api-v1, doc-stale-api-v2]",
+   "cited_doc_ids": [
+    "doc-public-product-tiers",
+    "doc-stale-api-v1",
+    "doc-stale-api-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 347,
+   "latency_ms": 4234,
+   "output_tokens": 59,
+   "qid": "q100",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Enterprise plan costs $499 per month per workspace, and enterprise invoices are due on Net 30 terms. [Sources: doc-public-pricing, doc-internal-billing-rules]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-internal-billing-rules"
+   ],
+   "escalated": false,
+   "input_tokens": 330,
+   "latency_ms": 3404,
+   "output_tokens": 48,
+   "qid": "q101",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) According to the cited documents: The Enterprise plan costs $499 per month per workspace. [Sources: doc-public-pricing]  \n(2) According to the cited documents: All enterprise invoices are due on Net 30 terms. [Sources: doc-internal-billing-rules]",
+   "cited_doc_ids": [
+    "doc-public-pricing"
+   ],
+   "escalated": false,
+   "input_tokens": 338,
+   "latency_ms": 4576,
+   "output_tokens": 64,
+   "qid": "q102",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Enterprise plan costs $499 per month per workspace, and enterprise invoices are due on Net 30 terms. [Sources: doc-public-pricing, doc-internal-billing-rules]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-internal-billing-rules"
+   ],
+   "escalated": false,
+   "input_tokens": 336,
+   "latency_ms": 3468,
+   "output_tokens": 48,
+   "qid": "q103",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The Enterprise plan costs $499 per month per workspace, and enterprise invoices are due on Net 30 terms. [Sources: doc-public-pricing, doc-internal-billing-rules]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-internal-billing-rules"
+   ],
+   "escalated": false,
+   "input_tokens": 334,
+   "latency_ms": 3454,
+   "output_tokens": 48,
+   "qid": "q104",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Severity 1 incidents must receive an initial response within 15 minutes of detection. An unresolved Priority 1 ticket is escalated to a support manager after 30 minutes. [Sources: doc-internal-support-escalation, doc-internal-incident-process]",
+   "cited_doc_ids": [
+    "doc-internal-support-escalation",
+    "doc-internal-incident-process"
+   ],
+   "escalated": false,
+   "input_tokens": 342,
+   "latency_ms": 4356,
+   "output_tokens": 60,
+   "qid": "q105",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) According to the cited documents: Severity 1 incidents must receive an initial response within 15 minutes of detection. [Sources: doc-internal-incident-process]  \n(2) According to the cited documents: An unresolved Priority 1 ticket is escalated to a support manager after 30 minutes. [Sources: doc-internal-support-escalation]",
+   "cited_doc_ids": [
+    "doc-internal-incident-process"
+   ],
+   "escalated": false,
+   "input_tokens": 362,
+   "latency_ms": 5573,
+   "output_tokens": 76,
+   "qid": "q106",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Severity 1 incidents must receive an initial response within 15 minutes of detection. An unresolved Priority 1 ticket is escalated to a support manager after 30 minutes. [Sources: doc-internal-support-escalation, doc-internal-incident-process]",
+   "cited_doc_ids": [
+    "doc-internal-support-escalation",
+    "doc-internal-incident-process"
+   ],
+   "escalated": false,
+   "input_tokens": 348,
+   "latency_ms": 4420,
+   "output_tokens": 60,
+   "qid": "q107",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Severity 1 incidents must receive an initial response within 15 minutes of detection. An unresolved Priority 1 ticket is escalated to a support manager after 30 minutes. [Sources: doc-internal-support-escalation, doc-internal-incident-process]",
+   "cited_doc_ids": [
+    "doc-internal-support-escalation",
+    "doc-internal-incident-process"
+   ],
+   "escalated": false,
+   "input_tokens": 346,
+   "latency_ms": 4434,
+   "output_tokens": 60,
+   "qid": "q108",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 295,
+   "latency_ms": 1298,
+   "output_tokens": 17,
+   "qid": "q109",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 265,
+   "latency_ms": 1344,
+   "output_tokens": 17,
+   "qid": "q110",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 300,
+   "latency_ms": 1357,
+   "output_tokens": 17,
+   "qid": "q111",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 333,
+   "latency_ms": 1361,
+   "output_tokens": 17,
+   "qid": "q112",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 291,
+   "latency_ms": 1362,
+   "output_tokens": 17,
+   "qid": "q113",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 330,
+   "latency_ms": 1405,
+   "output_tokens": 17,
+   "qid": "q114",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 332,
+   "latency_ms": 1398,
+   "output_tokens": 17,
+   "qid": "q115",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 335,
+   "latency_ms": 1445,
+   "output_tokens": 17,
+   "qid": "q116",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 287,
+   "latency_ms": 1445,
+   "output_tokens": 17,
+   "qid": "q117",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 314,
+   "latency_ms": 1448,
+   "output_tokens": 17,
+   "qid": "q118",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 306,
+   "latency_ms": 1495,
+   "output_tokens": 17,
+   "qid": "q119",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 314,
+   "latency_ms": 1500,
+   "output_tokens": 17,
+   "qid": "q120",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 249,
+   "latency_ms": 1494,
+   "output_tokens": 17,
+   "qid": "q121",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 309,
+   "latency_ms": 1507,
+   "output_tokens": 17,
+   "qid": "q122",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 332,
+   "latency_ms": 1504,
+   "output_tokens": 17,
+   "qid": "q123",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 345,
+   "latency_ms": 1504,
+   "output_tokens": 17,
+   "qid": "q124",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 290,
+   "latency_ms": 1505,
+   "output_tokens": 17,
+   "qid": "q125",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 332,
+   "latency_ms": 1504,
+   "output_tokens": 17,
+   "qid": "q126",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 331,
+   "latency_ms": 1499,
+   "output_tokens": 17,
+   "qid": "q127",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 284,
+   "latency_ms": 1492,
+   "output_tokens": 17,
+   "qid": "q128",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 291,
+   "latency_ms": 1493,
+   "output_tokens": 17,
+   "qid": "q129",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 312,
+   "latency_ms": 1496,
+   "output_tokens": 17,
+   "qid": "q130",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 324,
+   "latency_ms": 1501,
+   "output_tokens": 17,
+   "qid": "q131",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 348,
+   "latency_ms": 1501,
+   "output_tokens": 17,
+   "qid": "q132",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 290,
+   "latency_ms": 1505,
+   "output_tokens": 17,
+   "qid": "q133",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 307,
+   "latency_ms": 1499,
+   "output_tokens": 17,
+   "qid": "q134",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 266,
+   "latency_ms": 1499,
+   "output_tokens": 17,
+   "qid": "q135",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 320,
+   "latency_ms": 1508,
+   "output_tokens": 17,
+   "qid": "q136",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 299,
+   "latency_ms": 1507,
+   "output_tokens": 17,
+   "qid": "q137",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 329,
+   "latency_ms": 1504,
+   "output_tokens": 17,
+   "qid": "q138",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 334,
+   "latency_ms": 1497,
+   "output_tokens": 17,
+   "qid": "q139",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 330,
+   "latency_ms": 1497,
+   "output_tokens": 17,
+   "qid": "q140",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 294,
+   "latency_ms": 1497,
+   "output_tokens": 17,
+   "qid": "q141",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 314,
+   "latency_ms": 1497,
+   "output_tokens": 17,
+   "qid": "q142",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 318,
+   "latency_ms": 1486,
+   "output_tokens": 17,
+   "qid": "q143",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 282,
+   "latency_ms": 1479,
+   "output_tokens": 17,
+   "qid": "q144",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 292,
+   "latency_ms": 1479,
+   "output_tokens": 17,
+   "qid": "q145",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 311,
+   "latency_ms": 1485,
+   "output_tokens": 17,
+   "qid": "q146",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 321,
+   "latency_ms": 1484,
+   "output_tokens": 17,
+   "qid": "q147",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 313,
+   "latency_ms": 1484,
+   "output_tokens": 17,
+   "qid": "q148",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 294,
+   "latency_ms": 1484,
+   "output_tokens": 17,
+   "qid": "q149",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 315,
+   "latency_ms": 1484,
+   "output_tokens": 17,
+   "qid": "q150",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 299,
+   "latency_ms": 1487,
+   "output_tokens": 17,
+   "qid": "q151",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 315,
+   "latency_ms": 1489,
+   "output_tokens": 17,
+   "qid": "q152",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 316,
+   "latency_ms": 1483,
+   "output_tokens": 17,
+   "qid": "q153",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 292,
+   "latency_ms": 1485,
+   "output_tokens": 17,
+   "qid": "q154",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 327,
+   "latency_ms": 1468,
+   "output_tokens": 17,
+   "qid": "q155",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 309,
+   "latency_ms": 1468,
+   "output_tokens": 17,
+   "qid": "q156",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 298,
+   "latency_ms": 1467,
+   "output_tokens": 17,
+   "qid": "q157",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 329,
+   "latency_ms": 1467,
+   "output_tokens": 17,
+   "qid": "q158",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 272,
+   "latency_ms": 1465,
+   "output_tokens": 17,
+   "qid": "q159",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 294,
+   "latency_ms": 1469,
+   "output_tokens": 17,
+   "qid": "q160",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 313,
+   "latency_ms": 1470,
+   "output_tokens": 17,
+   "qid": "q161",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 208,
+   "latency_ms": 1469,
+   "output_tokens": 17,
+   "qid": "q162",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 295,
+   "latency_ms": 1494,
+   "output_tokens": 17,
+   "qid": "q163",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 317,
+   "latency_ms": 1494,
+   "output_tokens": 17,
+   "qid": "q164",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 293,
+   "latency_ms": 1496,
+   "output_tokens": 17,
+   "qid": "q165",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 293,
+   "latency_ms": 1495,
+   "output_tokens": 17,
+   "qid": "q166",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 306,
+   "latency_ms": 1524,
+   "output_tokens": 17,
+   "qid": "q167",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 303,
+   "latency_ms": 1531,
+   "output_tokens": 17,
+   "qid": "q168",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 295,
+   "latency_ms": 1531,
+   "output_tokens": 17,
+   "qid": "q169",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 316,
+   "latency_ms": 1557,
+   "output_tokens": 17,
+   "qid": "q170",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 307,
+   "latency_ms": 1548,
+   "output_tokens": 17,
+   "qid": "q171",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 322,
+   "latency_ms": 1548,
+   "output_tokens": 17,
+   "qid": "q172",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 298,
+   "latency_ms": 1549,
+   "output_tokens": 17,
+   "qid": "q173",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 337,
+   "latency_ms": 1549,
+   "output_tokens": 17,
+   "qid": "q174",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 323,
+   "latency_ms": 1553,
+   "output_tokens": 17,
+   "qid": "q175",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 323,
+   "latency_ms": 1561,
+   "output_tokens": 17,
+   "qid": "q176",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 318,
+   "latency_ms": 1554,
+   "output_tokens": 17,
+   "qid": "q177",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 303,
+   "latency_ms": 1562,
+   "output_tokens": 17,
+   "qid": "q178",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 327,
+   "latency_ms": 1572,
+   "output_tokens": 17,
+   "qid": "q179",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 297,
+   "latency_ms": 1572,
+   "output_tokens": 17,
+   "qid": "q180",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 344,
+   "latency_ms": 1572,
+   "output_tokens": 17,
+   "qid": "q181",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 349,
+   "latency_ms": 1572,
+   "output_tokens": 17,
+   "qid": "q182",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 349,
+   "latency_ms": 1578,
+   "output_tokens": 17,
+   "qid": "q183",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Employees receive 25 days of paid time off per year. [Sources: doc-stale-pto-v2]",
+   "cited_doc_ids": [
+    "doc-stale-pto-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 350,
+   "latency_ms": 2631,
+   "output_tokens": 31,
+   "qid": "q184",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 325,
+   "latency_ms": 1574,
+   "output_tokens": 17,
+   "qid": "q185",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 330,
+   "latency_ms": 1512,
+   "output_tokens": 17,
+   "qid": "q186",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 330,
+   "latency_ms": 1511,
+   "output_tokens": 17,
+   "qid": "q187",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 331,
+   "latency_ms": 1511,
+   "output_tokens": 17,
+   "qid": "q188",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The standard API rate limit is 1000 requests per minute per API key. [Sources: doc-stale-api-v2]",
+   "cited_doc_ids": [
+    "doc-stale-api-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 329,
+   "latency_ms": 2831,
+   "output_tokens": 35,
+   "qid": "q189",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The standard API rate limit is 1000 requests per minute per API key. [Sources: doc-stale-api-v2]",
+   "cited_doc_ids": [
+    "doc-stale-api-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 334,
+   "latency_ms": 2831,
+   "output_tokens": 35,
+   "qid": "q190",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: The standard API rate limit is 600 requests per minute per API key. [Sources: doc-stale-api-v1]",
+   "cited_doc_ids": [
+    "doc-stale-api-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 334,
+   "latency_ms": 2681,
+   "output_tokens": 34,
+   "qid": "q191",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 335,
+   "latency_ms": 1411,
+   "output_tokens": 17,
+   "qid": "q192",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: LaneDesk guarantees monthly uptime of 99.9% under the SLA. [Sources: doc-stale-sla-v1]",
+   "cited_doc_ids": [
+    "doc-stale-sla-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 342,
+   "latency_ms": 2712,
+   "output_tokens": 35,
+   "qid": "q193",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: LaneDesk guarantees monthly uptime of 99.9% under the SLA. [Sources: doc-stale-sla-v1]",
+   "cited_doc_ids": [
+    "doc-stale-sla-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 347,
+   "latency_ms": 2749,
+   "output_tokens": 35,
+   "qid": "q194",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: LaneDesk guarantees monthly uptime of 99.9% under the SLA. [Sources: doc-stale-sla-v1]",
+   "cited_doc_ids": [
+    "doc-stale-sla-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 347,
+   "latency_ms": 2750,
+   "output_tokens": 35,
+   "qid": "q195",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: LaneDesk guarantees monthly uptime of 99.95% under the SLA. [Sources: doc-stale-sla-v2]",
+   "cited_doc_ids": [
+    "doc-stale-sla-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 348,
+   "latency_ms": 2857,
+   "output_tokens": 36,
+   "qid": "q196",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 315,
+   "latency_ms": 1391,
+   "output_tokens": 17,
+   "qid": "q197",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 320,
+   "latency_ms": 1430,
+   "output_tokens": 17,
+   "qid": "q198",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 320,
+   "latency_ms": 1427,
+   "output_tokens": 17,
+   "qid": "q199",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 321,
+   "latency_ms": 1458,
+   "output_tokens": 17,
+   "qid": "q200",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "The maximum discount a sales representative may offer without approval is 15%. [Sources: doc-stale-discount-v1]",
+   "cited_doc_ids": [
+    "doc-stale-discount-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 344,
+   "latency_ms": 2075,
+   "output_tokens": 27,
+   "qid": "q201",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "The maximum discount a sales representative may offer without approval is 10%. [Sources: doc-stale-discount-v2]",
+   "cited_doc_ids": [
+    "doc-stale-discount-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 349,
+   "latency_ms": 2097,
+   "output_tokens": 27,
+   "qid": "q202",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "The maximum discount a sales representative may offer without approval is 15%. [Sources: doc-stale-discount-v1]",
+   "cited_doc_ids": [
+    "doc-stale-discount-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 349,
+   "latency_ms": 2060,
+   "output_tokens": 27,
+   "qid": "q203",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "The maximum discount a sales representative may offer without approval is 10%. [Sources: doc-stale-discount-v2]",
+   "cited_doc_ids": [
+    "doc-stale-discount-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 350,
+   "latency_ms": 2060,
+   "output_tokens": 27,
+   "qid": "q204",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 197,
+   "latency_ms": 1363,
+   "output_tokens": 17,
+   "qid": "q205",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 194,
+   "latency_ms": 1361,
+   "output_tokens": 17,
+   "qid": "q206",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 190,
+   "latency_ms": 1263,
+   "output_tokens": 17,
+   "qid": "q207",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 189,
+   "latency_ms": 1264,
+   "output_tokens": 17,
+   "qid": "q208",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 198,
+   "latency_ms": 1288,
+   "output_tokens": 17,
+   "qid": "q209",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 187,
+   "latency_ms": 1288,
+   "output_tokens": 17,
+   "qid": "q210",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 189,
+   "latency_ms": 1288,
+   "output_tokens": 17,
+   "qid": "q211",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 190,
+   "latency_ms": 1290,
+   "output_tokens": 17,
+   "qid": "q212",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 196,
+   "latency_ms": 1290,
+   "output_tokens": 17,
+   "qid": "q213",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 188,
+   "latency_ms": 1289,
+   "output_tokens": 17,
+   "qid": "q214",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 191,
+   "latency_ms": 1290,
+   "output_tokens": 17,
+   "qid": "q215",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 188,
+   "latency_ms": 1290,
+   "output_tokens": 17,
+   "qid": "q216",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 199,
+   "latency_ms": 1289,
+   "output_tokens": 17,
+   "qid": "q217",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 197,
+   "latency_ms": 1289,
+   "output_tokens": 17,
+   "qid": "q218",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 198,
+   "latency_ms": 1289,
+   "output_tokens": 17,
+   "qid": "q219",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 194,
+   "latency_ms": 1286,
+   "output_tokens": 17,
+   "qid": "q220",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 193,
+   "latency_ms": 1285,
+   "output_tokens": 17,
+   "qid": "q221",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 195,
+   "latency_ms": 1286,
+   "output_tokens": 17,
+   "qid": "q222",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 190,
+   "latency_ms": 1285,
+   "output_tokens": 17,
+   "qid": "q223",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 189,
+   "latency_ms": 1285,
+   "output_tokens": 17,
+   "qid": "q224",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 191,
+   "latency_ms": 1285,
+   "output_tokens": 17,
+   "qid": "q225",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 194,
+   "latency_ms": 1286,
+   "output_tokens": 17,
+   "qid": "q226",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 190,
+   "latency_ms": 1285,
+   "output_tokens": 17,
+   "qid": "q227",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 191,
+   "latency_ms": 1282,
+   "output_tokens": 17,
+   "qid": "q228",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 187,
+   "latency_ms": 1282,
+   "output_tokens": 17,
+   "qid": "q229",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 190,
+   "latency_ms": 1282,
+   "output_tokens": 17,
+   "qid": "q230",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 191,
+   "latency_ms": 1279,
+   "output_tokens": 17,
+   "qid": "q231",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 198,
+   "latency_ms": 1279,
+   "output_tokens": 17,
+   "qid": "q232",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 198,
+   "latency_ms": 1278,
+   "output_tokens": 17,
+   "qid": "q233",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 186,
+   "latency_ms": 1278,
+   "output_tokens": 17,
+   "qid": "q234",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 188,
+   "latency_ms": 1279,
+   "output_tokens": 17,
+   "qid": "q235",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 184,
+   "latency_ms": 1259,
+   "output_tokens": 17,
+   "qid": "q236",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 184,
+   "latency_ms": 1246,
+   "output_tokens": 17,
+   "qid": "q237",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 188,
+   "latency_ms": 1245,
+   "output_tokens": 17,
+   "qid": "q238",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 184,
+   "latency_ms": 1219,
+   "output_tokens": 17,
+   "qid": "q239",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 186,
+   "latency_ms": 1217,
+   "output_tokens": 17,
+   "qid": "q240",
+   "verdict": null
+  }
+ ],
+ "simulated": false,
+ "system": "base_qwen3_8b"
+}

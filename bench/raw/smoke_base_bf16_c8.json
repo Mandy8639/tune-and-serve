@@ -1,0 +1,116 @@
+{
+ "concurrency": 8,
+ "config": "base_bf16",
+ "label": "smoke \u2014 Phase 1 subset, not the Phase 3 matrix",
+ "records": [
+  {
+   "error": null,
+   "output_tokens": 27,
+   "total_ms": 1883.9554710000357,
+   "ttft_ms": 206.8849700000328
+  },
+  {
+   "error": null,
+   "output_tokens": 30,
+   "total_ms": 2088.678745999971,
+   "ttft_ms": 206.4696229999754
+  },
+  {
+   "error": null,
+   "output_tokens": 28,
+   "total_ms": 1945.3988879999997,
+   "ttft_ms": 205.86064099995838
+  },
+  {
+   "error": null,
+   "output_tokens": 17,
+   "total_ms": 1233.2555989999605,
+   "ttft_ms": 205.13736699996343
+  },
+  {
+   "error": null,
+   "output_tokens": 41,
+   "total_ms": 2811.091172000033,
+   "ttft_ms": 204.37774100003026
+  },
+  {
+   "error": null,
+   "output_tokens": 29,
+   "total_ms": 2014.0284720000068,
+   "ttft_ms": 203.97656000000097
+  },
+  {
+   "error": null,
+   "output_tokens": 26,
+   "total_ms": 1815.5884199999832,
+   "ttft_ms": 203.63931200000707
+  },
+  {
+   "error": null,
+   "output_tokens": 28,
+   "total_ms": 1942.7008879999903,
+   "ttft_ms": 203.08817500000487
+  },
+  {
+   "error": null,
+   "output_tokens": 17,
+   "total_ms": 1252.0439710000346,
+   "ttft_ms": 200.8914900000036
+  },
+  {
+   "error": null,
+   "output_tokens": 17,
+   "total_ms": 1248.8505409999675,
+   "ttft_ms": 198.2166469999811
+  },
+  {
+   "error": null,
+   "output_tokens": 28,
+   "total_ms": 1948.5844750000183,
+   "ttft_ms": 205.97936400002936
+  },
+  {
+   "error": null,
+   "output_tokens": 30,
+   "total_ms": 2075.672329999975,
+   "ttft_ms": 216.56593599999496
+  },
+  {
+   "error": null,
+   "output_tokens": 31,
+   "total_ms": 2137.8760050000096,
+   "ttft_ms": 215.80735300000242
+  },
+  {
+   "error": null,
+   "output_tokens": 30,
+   "total_ms": 2068.2573880000064,
+   "ttft_ms": 211.70451399996182
+  },
+  {
+   "error": null,
+   "output_tokens": 17,
+   "total_ms": 1234.5760919999975,
+   "ttft_ms": 206.4331849999803
+  },
+  {
+   "error": null,
+   "output_tokens": 39,
+   "total_ms": 2561.798419000013,
+   "ttft_ms": 199.47518399999353
+  }
+ ],
+ "run": "smoke_base_bf16_c8",
+ "summary": {
+  "error_rate": 0.0,
+  "n_errors": 0,
+  "n_requests": 16,
+  "output_tokens": 435,
+  "output_tokens_per_sec": 86.1140585995736,
+  "requests_per_sec": 3.1674136496394882,
+  "tpot_ms": 64.45842912154652,
+  "ttft_p50_ms": 205.13736699996343,
+  "ttft_p95_ms": 216.56593599999496,
+  "wall_ms": 5051.439997999978
+ }
+}
