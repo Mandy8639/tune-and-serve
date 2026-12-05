@@ -1,10 +1,10 @@
 # Tune & Serve — a measured open-weights fine-tune and vLLM serving loop
 
-**Status: Phases 0–7 complete; Phase 8a (dashboard v2 + this
-write-up) complete — see `PHASE8_REPORT.md`. The one remaining
-step is Phase 8b, Hugging Face Hub publishing, which is blocked
-on the owner creating his own HF account + write token (none
-exists; none was created for him).** Contract + dataset, base
+**Status: COMPLETE — Phases 0–8 all done, including Phase 8b,
+Hugging Face Hub publishing (2026-12-05) — see `PHASE8_REPORT.md`
+§5. The adapters and dataset v2 are live under the owner's HF
+account: `Mandy8639/qwen3-8b-qlora-v1`,
+`Mandy8639/qwen3-32b-qlora-v1`, `Mandy8639/tune-and-serve-sft-v2`.** Contract + dataset, base
 served and scored, QLoRA fine-tune trained and scored base-vs-tuned,
 benchmark matrix executed, and the cost analysis + static dashboard
 (Phase 4) shipped in `docs/`; the scale-up (dataset v2, 32B tune,
@@ -55,7 +55,7 @@ SERVE v2  FP8/AWQ (quality-checked), prefix caching, 32B      ← Phase 7 ✅
         │
         ▼
 PUBLISH   dashboard v2 + final write-up                       ← Phase 8a ✅
-          HF Hub publishing (adapters + dataset + cards)      ← Phase 8b ⏳ blocked on owner's HF account/token
+          HF Hub publishing (adapters + dataset + cards)      ← Phase 8b ✅
 ```
 
 The fine-tuning task is **grounded answering with exact citation
@@ -108,7 +108,14 @@ untouched, selection on dev only, regressions named.
   the Pages dashboard now renders all of the above from the same
   frozen snapshot mechanism. **Final project cost: ≈ $14.4–15.1
   estimated (≈ $15.2 at the Phase 1 worst case) of the $30 cap.**
-  Phase 8b (HF Hub) remains — see the claim map.
+  Phase 8b (HF Hub) followed — next bullet.
+- **Phase 8b — Hugging Face Hub publishing** (`PHASE8_REPORT.md`
+  §5): both adapters and dataset v2 published under the owner's
+  account and verified byte-identical against the committed
+  hashes — https://huggingface.co/Mandy8639/qwen3-8b-qlora-v1,
+  https://huggingface.co/Mandy8639/qwen3-32b-qlora-v1,
+  https://huggingface.co/datasets/Mandy8639/tune-and-serve-sft-v2.
+  The project is complete.
 
 ## Phase 0 deliverables (the foundation the GPU phases built on)
 
@@ -155,7 +162,7 @@ table is the plan's map with each row's current status.
 | "Measured FP8/AWQ quantization, prefix caching" | Benchmark matrix cells for those configurations + frozen-eval quality checks (`results/phase7_benchmarks.json`, `results/quantization_comparison.json`) | ✅ Phase 7 — 19 cells, 0 errors. **FP8** (merged tuned 8B, L4): c32 throughput 210.9→483.4 tok/s vs the merged-bf16 control, frozen-240 correctness **0.705→0.705 (delta 0.000)**, support −0.008, leaks 0. **AWQ** (llm-compressor W4A16 of the merged checkpoint, SFT-train calibration): fastest cells (658.0 tok/s c32) at a measured quality cost — correctness 0.705→0.682, regressions in stale_conflict. **Prefix caching** (shared ~4.6K-token context, base 8B): TTFT p50 10,175→248 ms at c8 (41×) and 58,736→526 ms at c32 (112×), throughput 5.3×/11.4×; effective setting verified from engine logs. Also in Phase 7: 32B base+tuned serving cells (A100-80GB) and a 30-min SIMULATED traffic soak (1,772 requests, 0 errors, 99.6% ≤10 s) — see `PHASE7_REPORT.md` |
 | "Self-hosting costs $Y/1M tokens; break-even at W% utilisation" | Cost model derived from the measured Phase 3 cells + phase ledgers (`bench/cost_analysis.py` → `results/cost_analysis.json`) | ✅ Phase 4 — total reproduce cost **≈ $1.67 estimated** (8,082 GPU-s; ≈ $1.76 at the Phase 1 worst case). Self-host blended cost at peak cells: short $0.081 (tuned) / $0.101 (base) per 1M tokens, long $0.106 / $0.113. Vs OpenRouter's list price for hosted Qwen3-8B (external price reference, retrieved 2026-12-05 — not a measurement): break-even utilisation **57% (tuned) / 66% (base)** on the short mix, **89% / 94%** on the long mix — the KV-bound L4 barely wins on long-context traffic |
 | "Final project cost ≈ $14.4–15.1 of the $30 cap, all phases" | Sum of the per-phase spend ledgers (`results/phase{2,3,6,7}_spend_ledger.json` + Phase 1/4 accounting in `bench/cost_analysis.py`) | ✅ Phase 8a — 25,468.5 GPU-s total; **$14.22** in measured-stage estimates, **≈ $14.4–15.1** including failed/superseded attempts, ≈ $15.2 at the Phase 1 worst case (cost log below; `PHASE8_REPORT.md`) |
-| "Adapters + dataset v2 + model cards published on Hugging Face Hub" | — | ⏳ **NOT DONE (Phase 8b)** — blocked on the owner creating his own free HF account + write token; no account or token exists and none was created for him. Until then the adapters live in GitHub releases `phase2-adapter-v1` / `phase6-adapter-v1` with committed metadata in `train/published/`, and dataset v2 in `dataset/`. Claimed nowhere as published |
+| "Adapters + dataset v2 + model cards published on Hugging Face Hub" | Hub repos, verified via the public API against the committed `SHA256SUMS` / dataset card hashes (`PHASE8_REPORT.md` §5) | ✅ Phase 8b — published 2026-12-05 under the owner's account: [qwen3-8b-qlora-v1](https://huggingface.co/Mandy8639/qwen3-8b-qlora-v1), [qwen3-32b-qlora-v1](https://huggingface.co/Mandy8639/qwen3-32b-qlora-v1), [tune-and-serve-sft-v2](https://huggingface.co/datasets/Mandy8639/tune-and-serve-sft-v2). LFS sha256 of both adapters and of `train_v2.jsonl` match the committed hashes exactly; `dev_v2.jsonl` verified by download hash. The adapters also remain in GitHub releases `phase2-adapter-v1` / `phase6-adapter-v1` |
 
 ## Stack (pinned in `requirements.txt`)
 
@@ -203,11 +210,12 @@ table is the plan's map with each row's current status.
   recorded dates. The dashboard in `docs/` says so plainly at the
   top and prints the exact serve command instead of pretending to
   be a live demo.
-- **Not on Hugging Face Hub (yet).** The adapters and dataset v2
-  are published as GitHub releases + committed metadata only. HF
-  Hub publishing (Phase 8b) waits on the owner creating his own
-  HF account and write token — a step only he can take; no account
-  or token was created on his behalf.
+- **On Hugging Face Hub.** The adapters and dataset v2 are
+  published on the Hub under the owner's account (Phase 8b,
+  2026-12-05) as well as in GitHub releases + committed metadata:
+  https://huggingface.co/Mandy8639/qwen3-8b-qlora-v1,
+  https://huggingface.co/Mandy8639/qwen3-32b-qlora-v1,
+  https://huggingface.co/datasets/Mandy8639/tune-and-serve-sft-v2.
 - **Phase 0's inherited answer files are simulator outputs** (see
   `data/ATTRIBUTION.md`). They prove the scorer is intact; they are
   not results for any real model, and no number from them describes
@@ -240,7 +248,8 @@ tests/     local tests, no GPU required (count in PHASE8_REPORT.md)
 | 5 | local | — | — | $0 (dataset v2 build + leak scan, fully programmatic) |
 | 6 | Modal | A100-40GB / A100-80GB / H100 | ~171.7 GPU-min (10,300.1 s: 6b scaling pair, two 32B smokes, full 32B train 6,870.2 s, three dev-evals, frozen eval — per-run ledger in `results/phase6_spend_ledger.json`) | ~$10.79 (estimate) |
 | 7 | Modal | L4 / A100-80GB | ~118.1 GPU-min measured (7,086.3 s: merge, FP8+control, AWQ quantize+serve, prefix pair, 32B cells, traffic soak — ledger in `results/phase7_spend_ledger.json`) + ~8.7–68.7 min failed/superseded attempts (accounted in `PHASE7_REPORT.md` §7) | ~$1.77 measured; ~$1.92–2.62 with attempts (estimate) |
-| 8a | local | — | — | $0 (dashboard v2 + write-up; Phase 8b HF Hub publishing pending, $0 spent) |
+| 8a | local | — | — | $0 (dashboard v2 + write-up) |
+| 8b | local | — | — | $0 (HF Hub publishing via API; no GPU) |
 | **Total** | | | **~433.2–493.2 GPU-min** | **~$14.4–15.1 (estimate; ≈ $15.2 at the Phase 1 worst case)** |
 
 (GPU phases append rows as they run. Spend figures are estimates from

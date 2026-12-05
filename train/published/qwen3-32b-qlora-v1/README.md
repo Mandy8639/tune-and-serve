@@ -25,8 +25,8 @@ NF4 during training) is a **GitHub release asset**, not a git blob:
   files kept alongside this card)
 - Also in the Modal volume `tune-and-serve-hf-cache` at
   `phase6_out/p6a-full/adapter/`.
-- Hugging Face Hub: **pending** — no HF token was present in the
-  build environment; publishing there needs Mani's HF account.
+- Hugging Face Hub: https://huggingface.co/Mandy8639/qwen3-32b-qlora-v1
+  (published 2026-12-05, Phase 8b — same weights, sha256 above).
 
 **Measured effect** (frozen 240-question contract, inherited
 unmodified scorer; `results/base_vs_tuned_32b_scorecard.json`):

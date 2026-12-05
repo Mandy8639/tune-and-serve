@@ -7,7 +7,8 @@ its final state. **Phase 8b — Hugging Face Hub publishing — is NOT
 DONE and was not attempted**: it is blocked on Mani creating his
 own free HF account + write token. No HF account or token exists,
 and none was created on his behalf. §3 lists exactly what will be
-published when he does.
+published when he does. **[Superseded the same day: Mani connected
+his HF account, and Phase 8b completed — see §5.]**
 
 Executed 2026-12-05, fully local: **$0 spent in Phase 8.**
 
@@ -188,3 +189,51 @@ URLs — nothing else in the project depends on it.
   efficiency, FP8 0.000 delta, merge-cost finding, 112× prefix
   TTFT, SIMULATED traffic labels, final cost table, HF Hub gap.
   Dashboard v2 is live.
+
+## 5 — Phase 8b addendum (2026-12-05): HF Hub publishing COMPLETE
+
+Mani created his Hugging Face account and connected it (account
+`Mandy8639`, write-role token, held in the `custom.huggingface`
+connector — the credential itself never entered this repo or any
+file). §3's blocker is resolved and everything §3 listed is now
+published, public, under his namespace:
+
+| Repo | URL | Contents |
+|---|---|---|
+| `Mandy8639/qwen3-8b-qlora-v1` (model) | https://huggingface.co/Mandy8639/qwen3-8b-qlora-v1 | `adapter_model.safetensors` (87,361,592 B) + adapter/tokenizer configs + `SHA256SUMS` + model card |
+| `Mandy8639/qwen3-32b-qlora-v1` (model) | https://huggingface.co/Mandy8639/qwen3-32b-qlora-v1 | `adapter_model.safetensors` (268,557,056 B) + adapter/tokenizer configs + `SHA256SUMS` + model card |
+| `Mandy8639/tune-and-serve-sft-v2` (dataset) | https://huggingface.co/datasets/Mandy8639/tune-and-serve-sft-v2 | `train_v2.jsonl` (14,191 records) + `dev_v2.jsonl` (809) + `leak_scan_v2_report.json` + the dataset card (as both `DATASET_V2.md` and the repo `README.md`, same bytes, so the Hub renders it as the card) |
+
+**How.** The weights were re-fetched from the GitHub releases with
+the repo's own `train/fetch_adapter.py` / `fetch_adapter_32b.py`
+(both sha256-verified against the committed `SHA256SUMS` before
+upload) and pushed with `huggingface_hub` through the connector
+helper (`custom.huggingface/bin/publish.py`), Xet storage disabled
+so uploads took the classic LFS path on huggingface.co. The two
+model cards' "HF Hub: pending" lines were updated to the live URLs
+(repo copies and Hub copies identical). As §3 stated, the Phase 7
+merged/AWQ checkpoints and the Phase 6b FSDP adapters were NOT
+published.
+
+**Verification (public API, unauthenticated reads).**
+`GET /api/models/<id>` and `GET /api/datasets/<id>` resolve for
+all three repos with `private: false`, and every file list matches
+the staged sets exactly (plus the Hub's automatic
+`.gitattributes`). Byte-identity against the committed hashes:
+
+- 8B adapter: Hub LFS sha256 `1ef0ba8f…ee600` = `SHA256SUMS` ✓,
+  size 87,361,592 ✓
+- 32B adapter: Hub LFS sha256 `271ffeb0…dc8a` = `SHA256SUMS` ✓,
+  size 268,557,056 ✓
+- `train_v2.jsonl`: Hub LFS sha256 `3f12a25a…71515` = the dataset
+  card's hash ✓
+- `dev_v2.jsonl` (stored as a regular file, no LFS record):
+  downloaded from the resolve endpoint, sha256 `fbf53dfd…e31` =
+  local file and card hash ✓
+
+Phase 8b spent $0 (API only, no GPU). With this, **every phase of
+the plan is complete** and the README claim map's HF row is ✅.
+One known leftover: the GitHub Pages dashboard's limitations
+section still carries the Phase 8a wording "HF Hub pending" —
+the dashboard snapshot was not rebuilt for this status-only
+change; the README and this report carry the current state.
