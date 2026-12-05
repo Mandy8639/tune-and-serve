@@ -1,12 +1,13 @@
-# QLoRA SFT config — tune-and-serve Phase 2 (NOT YET RUN)
+# QLoRA SFT config — tune-and-serve Phase 2
 # =====================================================================
-# STATUS: scaffold only. No training run has been executed with this
-# config. Phase 2 runs on a rented 40 GB-class GPU (see plan §4).
+# STATUS: Phase 2 — executed on a rented Modal L4 via
+# train/modal_phase2.py (see PHASE2_REPORT.md for the runs, their
+# configs as overridden per run, and the base-vs-tuned scorecard).
 # Stack: PyTorch + HF Transformers + PEFT (QLoRA) + TRL SFTTrainer.
 # =====================================================================
 model:
   base: Qwen/Qwen3-8B            # Apache 2.0, ungated, 8.2B params, 32K ctx
-  revision: null                 # pin the exact HF revision at Phase 2 start
+  revision: b968826d9c46dd6066d109eabc6255188de91218  # pinned: the snapshot Phase 1 cached
   load_in_4bit: true             # QLoRA via bitsandbytes NF4
   bnb_4bit_quant_type: nf4
   bnb_4bit_use_double_quant: true
@@ -54,5 +55,7 @@ runs_budget:                     # plan §3 Phase 2: 3 real runs
 
 output:
   adapter_dir: train/adapters/qwen3-8b-qlora-v1
-  publish_hf_hub: true           # Phase 2, Mani's HF account — not Phase 0
+  publish_hf_hub: pending        # no HF token in the build environment (Dec 5, 2026);
+                                 # adapter ships as a GitHub release asset instead —
+                                 # see train/published/ and PHASE2_REPORT.md
   license: apache-2.0            # inherited from the base model

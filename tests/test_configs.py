@@ -13,10 +13,14 @@ def test_train_config_parses_and_dataset_hashes_match():
     assert train_qlora.main(["--config", str(ROOT / "train" / "configs" / "qwen3_8b_qlora.yaml")]) == 0
 
 
-def test_train_execute_flag_is_unimplemented_by_design():
+def test_train_execute_flag_requires_cuda():
+    """Phase 2: the training body exists, but executing it on a
+    CUDA-less machine must fail loudly (RuntimeError), never silently
+    'train' on CPU. (In Phase 0 this asserted NotImplementedError —
+    the scaffold's by-design refusal; Phase 2 replaced the scaffold.)"""
     import pytest
     import train_qlora
-    with pytest.raises(NotImplementedError):
+    with pytest.raises(RuntimeError):
         train_qlora.main(["--config", str(ROOT / "train" / "configs" / "qwen3_8b_qlora.yaml"),
                           "--execute-on-gpu"])
 

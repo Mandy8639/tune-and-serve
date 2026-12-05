@@ -1,0 +1,24 @@
+# vLLM serving config — base Qwen3-8B + tuned LoRA adapter (Phase 2/3)
+# =====================================================================
+# STATUS: Phase 2 — executed on Modal via train/modal_phase2.py,
+# which renders this config and substitutes the adapter's
+# in-container path (the Modal volume) for the repo-relative path
+# below. The base model stays available as qwen3-8b-base in the
+# same server; the adapter is served alongside it as
+# qwen3-8b-tuned (plan §2: base + adapter side by side).
+# =====================================================================
+server:
+  engine: vllm
+  vllm_version: 0.34.0           # pinned per plan §2 (release Nov 16, 2026)
+  model: Qwen/Qwen3-8B
+  served_model_name: qwen3-8b-base
+  host: 0.0.0.0
+  port: 8000
+  dtype: bfloat16
+  max_model_len: 8192
+  gpu_memory_utilization: 0.90
+  enable_prefix_caching: false
+  enable_lora: true
+  lora_modules:
+    - qwen3-8b-tuned=train/adapters/qwen3-8b-qlora-v1
+  seed: 42
