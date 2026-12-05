@@ -1,0 +1,58 @@
+# QLoRA SFT config — tune-and-serve Phase 2 (NOT YET RUN)
+# =====================================================================
+# STATUS: scaffold only. No training run has been executed with this
+# config. Phase 2 runs on a rented 40 GB-class GPU (see plan §4).
+# Stack: PyTorch + HF Transformers + PEFT (QLoRA) + TRL SFTTrainer.
+# =====================================================================
+model:
+  base: Qwen/Qwen3-8B            # Apache 2.0, ungated, 8.2B params, 32K ctx
+  revision: null                 # pin the exact HF revision at Phase 2 start
+  load_in_4bit: true             # QLoRA via bitsandbytes NF4
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_use_double_quant: true
+  torch_dtype: bfloat16
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  bias: none
+  task_type: CAUSAL_LM
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+data:
+  train_file: dataset/train.jsonl
+  dev_file: dataset/dev.jsonl
+  train_sha256: 7ffd8d2b0cc11fe118d7794d045707c4ba72c3fb1db585d9dc1dca09ddd8e8e5
+  dev_sha256: 9c00063ae559822a21d655fc473f074b538abb878aa82f35806b50f5b4e4d000
+  max_length: 1024               # system+user+assistant fits comfortably
+  strip_meta: true               # loader drops the bookkeeping `meta` key
+
+training:
+  output_dir: train/runs/qwen3-8b-qlora-v1
+  num_train_epochs: 3
+  per_device_train_batch_size: 8
+  gradient_accumulation_steps: 2 # effective batch 16
+  learning_rate: 0.0001
+  lr_scheduler_type: cosine
+  warmup_ratio: 0.03
+  weight_decay: 0.0
+  logging_steps: 10
+  eval_strategy: steps
+  eval_steps: 100
+  save_strategy: "no"            # adapter saved explicitly at end of run
+  seed: 42
+  data_seed: 42
+  bf16: true
+  gradient_checkpointing: true
+  report_to: []                  # no external trackers
+
+runs_budget:                     # plan §3 Phase 2: 3 real runs
+  - smoke    # subset, minutes — pipeline check only
+  - full     # this config as written
+  - corrective  # changes decided from the full run's scorecard, logged
+
+output:
+  adapter_dir: train/adapters/qwen3-8b-qlora-v1
+  publish_hf_hub: true           # Phase 2, Mani's HF account — not Phase 0
+  license: apache-2.0            # inherited from the base model

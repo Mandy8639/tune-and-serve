@@ -1,0 +1,24 @@
+# Pinned dependency notes — tune-and-serve
+# =====================================================================
+# Phase 0 (local) needs ONLY the standard library plus PyYAML and
+# pytest for the test suite:  pip install pyyaml pytest
+# The GPU-phase pins below are DECLARED at Phase 0 from the build plan;
+# nothing in the GPU stack is installed or has been run yet. The
+# Phase 1/2 environment build must verify each pin on the rented box
+# and record any adjustment in the run's environment manifest.
+# =====================================================================
+
+# --- GPU phases (Phases 1-3, rented CUDA box) ---
+vllm==0.34.0            # exact pin per plan §2 (release Nov 16, 2026)
+torch~=2.9.0            # PyTorch — QLoRA training + vLLM dependency
+transformers~=4.57.0    # HF Transformers
+peft~=0.18.0            # LoRA adapters (QLoRA)
+trl~=0.24.0             # SFTTrainer
+bitsandbytes~=0.48.0    # NF4 4-bit quantisation for QLoRA
+accelerate~=1.11.0
+datasets~=4.4.0
+huggingface-hub~=0.36.0
+
+# --- local / all phases ---
+pyyaml~=6.0
+pytest~=8.0             # tests only

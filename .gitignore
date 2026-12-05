@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+# Phase 2+ run outputs (adapters are published to HF Hub + repo releases)
+train/runs/
+train/adapters/
+bench/raw/
+/answers/

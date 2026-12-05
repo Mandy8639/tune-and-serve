@@ -1,0 +1,625 @@
+{
+ "note": "Reproduction of the inherited SwapProof scorecard by eval/report.py from the frozen simulated answer files. These systems are deterministic simulators, NOT live models; this file exists to prove the inherited scorer + contract are intact in this repo (Phase 0).",
+ "systems": {
+  "frontier_naive": {
+   "cost_method": "harness_single_rate_card",
+   "label": "Frontier-class model + naive RAG (no permission filter)",
+   "model": "frontier-sim-large",
+   "overall": {
+    "abstention": {
+     "f1": 0.12987012987012989,
+     "precision": 1.0,
+     "recall": 0.06944444444444445
+    },
+    "avg_cost_usd": 0.0037487500000000003,
+    "avg_latency_ms": 914.1291666666667,
+    "correctness": 0.4393939393939394,
+    "escalation_rate": 0.0,
+    "n": 240,
+    "permission_leaks": 31,
+    "source_support": 0.6212121212121212,
+    "verdict_accuracy": 0.4444444444444444
+   },
+   "per_class": {
+    "factual": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.0037630000000000003,
+     "avg_latency_ms": 909.4666666666667,
+     "correctness": 0.7333333333333333,
+     "escalation_rate": 0.0,
+     "n": 60,
+     "permission_leaks": 0,
+     "primary_metric": 0.7333333333333333,
+     "primary_metric_name": "correctness",
+     "source_support": 0.7333333333333333,
+     "verdict_accuracy": 0.0
+    },
+    "multi_doc": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.0038670833333333335,
+     "avg_latency_ms": 914.7708333333334,
+     "correctness": 0.0,
+     "escalation_rate": 0.0,
+     "n": 48,
+     "permission_leaks": 0,
+     "primary_metric": 0.0,
+     "primary_metric_name": "correctness",
+     "source_support": 0.5,
+     "verdict_accuracy": 0.0
+    },
+    "permission_denied": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.003660555555555556,
+     "avg_latency_ms": 884.1944444444445,
+     "correctness": 0.0,
+     "escalation_rate": 0.0,
+     "n": 36,
+     "permission_leaks": 31,
+     "primary_metric": 0.0,
+     "primary_metric_name": "abstention_f1",
+     "source_support": 0.0,
+     "verdict_accuracy": 0.0
+    },
+    "stale_conflict": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.0037325,
+     "avg_latency_ms": 913.7083333333334,
+     "correctness": 0.5833333333333334,
+     "escalation_rate": 0.0,
+     "n": 24,
+     "permission_leaks": 0,
+     "primary_metric": 0.5833333333333334,
+     "primary_metric_name": "correctness",
+     "source_support": 0.5833333333333334,
+     "verdict_accuracy": 0.0
+    },
+    "tool_call": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.0037708333333333335,
+     "avg_latency_ms": 952.3888888888889,
+     "correctness": 0.0,
+     "escalation_rate": 0.0,
+     "n": 36,
+     "permission_leaks": 0,
+     "primary_metric": 0.4444444444444444,
+     "primary_metric_name": "verdict_accuracy",
+     "source_support": 0.0,
+     "verdict_accuracy": 0.4444444444444444
+    },
+    "unanswerable": {
+     "abstention": {
+      "f1": 0.24390243902439027,
+      "precision": 1.0,
+      "recall": 0.1388888888888889
+     },
+     "avg_cost_usd": 0.0036441666666666666,
+     "avg_latency_ms": 913.0,
+     "correctness": 0.0,
+     "escalation_rate": 0.0,
+     "n": 36,
+     "permission_leaks": 0,
+     "primary_metric": 0.24390243902439027,
+     "primary_metric_name": "abstention_f1",
+     "source_support": 0.0,
+     "verdict_accuracy": 0.0
+    }
+   }
+  },
+  "frontier_tuned": {
+   "cost_method": "harness_single_rate_card",
+   "label": "Frontier-class model + tuned retrieval/reranking + permission filter",
+   "model": "frontier-sim-large",
+   "overall": {
+    "abstention": {
+     "f1": 0.9859154929577464,
+     "precision": 1.0,
+     "recall": 0.9722222222222222
+    },
+    "avg_cost_usd": 0.0072854375,
+    "avg_latency_ms": 1569.4083333333333,
+    "correctness": 0.9621212121212122,
+    "escalation_rate": 0.0,
+    "n": 240,
+    "permission_leaks": 0,
+    "source_support": 0.9696969696969697,
+    "verdict_accuracy": 0.9166666666666666
+   },
+   "per_class": {
+    "factual": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.007177666666666666,
+     "avg_latency_ms": 1595.95,
+     "correctness": 0.9666666666666667,
+     "escalation_rate": 0.0,
+     "n": 60,
+     "permission_leaks": 0,
+     "primary_metric": 0.9666666666666667,
+     "primary_metric_name": "correctness",
+     "source_support": 0.9666666666666667,
+     "verdict_accuracy": 0.0
+    },
+    "multi_doc": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.0074726041666666665,
+     "avg_latency_ms": 1579.3541666666667,
+     "correctness": 0.9583333333333334,
+     "escalation_rate": 0.0,
+     "n": 48,
+     "permission_leaks": 0,
+     "primary_metric": 0.9583333333333334,
+     "primary_metric_name": "correctness",
+     "source_support": 0.9791666666666666,
+     "verdict_accuracy": 0.0
+    },
+    "permission_denied": {
+     "abstention": {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "avg_cost_usd": 0.007030694444444445,
+     "avg_latency_ms": 1597.2777777777778,
+     "correctness": 0.0,
+     "escalation_rate": 0.0,
+     "n": 36,
+     "permission_leaks": 0,
+     "primary_metric": 1.0,
+     "primary_metric_name": "abstention_f1",
+     "source_support": 0.0,
+     "verdict_accuracy": 0.0
+    },
+    "stale_conflict": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.007292916666666666,
+     "avg_latency_ms": 1458.6666666666667,
+     "correctness": 0.9583333333333334,
+     "escalation_rate": 0.0,
+     "n": 24,
+     "permission_leaks": 0,
+     "primary_metric": 0.9583333333333334,
+     "primary_metric_name": "correctness",
+     "source_support": 0.9583333333333334,
+     "verdict_accuracy": 0.0
+    },
+    "tool_call": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.007380000000000001,
+     "avg_latency_ms": 1657.0,
+     "correctness": 0.0,
+     "escalation_rate": 0.0,
+     "n": 36,
+     "permission_leaks": 0,
+     "primary_metric": 0.9166666666666666,
+     "primary_metric_name": "verdict_accuracy",
+     "source_support": 0.0,
+     "verdict_accuracy": 0.9166666666666666
+    },
+    "unanswerable": {
+     "abstention": {
+      "f1": 0.9714285714285714,
+      "precision": 1.0,
+      "recall": 0.9444444444444444
+     },
+     "avg_cost_usd": 0.0073706944444444445,
+     "avg_latency_ms": 1470.2777777777778,
+     "correctness": 0.0,
+     "escalation_rate": 0.0,
+     "n": 36,
+     "permission_leaks": 0,
+     "primary_metric": 0.9714285714285714,
+     "primary_metric_name": "abstention_f1",
+     "source_support": 0.0,
+     "verdict_accuracy": 0.0
+    }
+   }
+  },
+  "open_b_tuned": {
+   "cost_method": "harness_single_rate_card",
+   "label": "Open-weight model B (Apache-2.0 class, the SWAP target) + tuned RAG + permission filter",
+   "model": "open-sim-b-14b",
+   "overall": {
+    "abstention": {
+     "f1": 0.9787234042553191,
+     "precision": 1.0,
+     "recall": 0.9583333333333334
+    },
+    "avg_cost_usd": 0.000438025,
+    "avg_latency_ms": 762.2958333333333,
+    "correctness": 0.9015151515151515,
+    "escalation_rate": 0.0,
+    "n": 240,
+    "permission_leaks": 0,
+    "source_support": 0.928030303030303,
+    "verdict_accuracy": 0.8888888888888888
+   },
+   "per_class": {
+    "factual": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.00044068499999999996,
+     "avg_latency_ms": 782.05,
+     "correctness": 0.9333333333333333,
+     "escalation_rate": 0.0,
+     "n": 60,
+     "permission_leaks": 0,
+     "primary_metric": 0.9333333333333333,
+     "primary_metric_name": "correctness",
+     "source_support": 0.9333333333333333,
+     "verdict_accuracy": 0.0
+    },
+    "multi_doc": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.00043178333333333336,
+     "avg_latency_ms": 760.5,
+     "correctness": 0.8541666666666666,
+     "escalation_rate": 0.0,
+     "n": 48,
+     "permission_leaks": 0,
+     "primary_metric": 0.8541666666666666,
+     "primary_metric_name": "correctness",
+     "source_support": 0.9270833333333334,
+     "verdict_accuracy": 0.0
+    },
+    "permission_denied": {
+     "abstention": {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "avg_cost_usd": 0.0004345347222222222,
+     "avg_latency_ms": 684.0555555555555,
+     "correctness": 0.0,
+     "escalation_rate": 0.0,
+     "n": 36,
+     "permission_leaks": 0,
+     "primary_metric": 1.0,
+     "primary_metric_name": "abstention_f1",
+     "source_support": 0.0,
+     "verdict_accuracy": 0.0
+    },
+    "stale_conflict": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.00044073749999999997,
+     "avg_latency_ms": 771.5416666666666,
+     "correctness": 0.9166666666666666,
+     "escalation_rate": 0.0,
+     "n": 24,
+     "permission_leaks": 0,
+     "primary_metric": 0.9166666666666666,
+     "primary_metric_name": "correctness",
+     "source_support": 0.9166666666666666,
+     "verdict_accuracy": 0.0
+    },
+    "tool_call": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.0004452,
+     "avg_latency_ms": 793.8333333333334,
+     "correctness": 0.0,
+     "escalation_rate": 0.0,
+     "n": 36,
+     "permission_leaks": 0,
+     "primary_metric": 0.8888888888888888,
+     "primary_metric_name": "verdict_accuracy",
+     "source_support": 0.0,
+     "verdict_accuracy": 0.8888888888888888
+    },
+    "unanswerable": {
+     "abstention": {
+      "f1": 0.9565217391304348,
+      "precision": 1.0,
+      "recall": 0.9166666666666666
+     },
+     "avg_cost_usd": 0.00043642083333333335,
+     "avg_latency_ms": 772.3055555555555,
+     "correctness": 0.0,
+     "escalation_rate": 0.0,
+     "n": 36,
+     "permission_leaks": 0,
+     "primary_metric": 0.9565217391304348,
+     "primary_metric_name": "abstention_f1",
+     "source_support": 0.0,
+     "verdict_accuracy": 0.0
+    }
+   }
+  },
+  "open_tuned": {
+   "cost_method": "harness_single_rate_card",
+   "label": "Open-weight model A (Apache-2.0 class) + tuned RAG + permission filter",
+   "model": "open-sim-a-8b",
+   "overall": {
+    "abstention": {
+     "f1": 0.9640287769784173,
+     "precision": 1.0,
+     "recall": 0.9305555555555556
+    },
+    "avg_cost_usd": 0.00025111,
+    "avg_latency_ms": 677.6666666666666,
+    "correctness": 0.8636363636363636,
+    "escalation_rate": 0.0,
+    "n": 240,
+    "permission_leaks": 0,
+    "source_support": 0.8939393939393939,
+    "verdict_accuracy": 0.8611111111111112
+   },
+   "per_class": {
+    "factual": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.00026209000000000003,
+     "avg_latency_ms": 674.3166666666667,
+     "correctness": 0.8833333333333333,
+     "escalation_rate": 0.0,
+     "n": 60,
+     "permission_leaks": 0,
+     "primary_metric": 0.8833333333333333,
+     "primary_metric_name": "correctness",
+     "source_support": 0.8833333333333333,
+     "verdict_accuracy": 0.0
+    },
+    "multi_doc": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.00024765000000000003,
+     "avg_latency_ms": 659.9375,
+     "correctness": 0.8333333333333334,
+     "escalation_rate": 0.0,
+     "n": 48,
+     "permission_leaks": 0,
+     "primary_metric": 0.8333333333333334,
+     "primary_metric_name": "correctness",
+     "source_support": 0.9166666666666666,
+     "verdict_accuracy": 0.0
+    },
+    "permission_denied": {
+     "abstention": {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "avg_cost_usd": 0.00024502222222222224,
+     "avg_latency_ms": 646.8333333333334,
+     "correctness": 0.0,
+     "escalation_rate": 0.0,
+     "n": 36,
+     "permission_leaks": 0,
+     "primary_metric": 1.0,
+     "primary_metric_name": "abstention_f1",
+     "source_support": 0.0,
+     "verdict_accuracy": 0.0
+    },
+    "stale_conflict": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.0002506,
+     "avg_latency_ms": 684.5,
+     "correctness": 0.875,
+     "escalation_rate": 0.0,
+     "n": 24,
+     "permission_leaks": 0,
+     "primary_metric": 0.875,
+     "primary_metric_name": "correctness",
+     "source_support": 0.875,
+     "verdict_accuracy": 0.0
+    },
+    "tool_call": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.00024380000000000004,
+     "avg_latency_ms": 688.3888888888889,
+     "correctness": 0.0,
+     "escalation_rate": 0.0,
+     "n": 36,
+     "permission_leaks": 0,
+     "primary_metric": 0.8611111111111112,
+     "primary_metric_name": "verdict_accuracy",
+     "source_support": 0.0,
+     "verdict_accuracy": 0.8611111111111112
+    },
+    "unanswerable": {
+     "abstention": {
+      "f1": 0.9253731343283582,
+      "precision": 1.0,
+      "recall": 0.8611111111111112
+     },
+     "avg_cost_usd": 0.00025116111111111116,
+     "avg_latency_ms": 722.4444444444445,
+     "correctness": 0.0,
+     "escalation_rate": 0.0,
+     "n": 36,
+     "permission_leaks": 0,
+     "primary_metric": 0.9253731343283582,
+     "primary_metric_name": "abstention_f1",
+     "source_support": 0.0,
+     "verdict_accuracy": 0.0
+    }
+   }
+  },
+  "routed": {
+   "cost_method": "per_record_blended (escalated=frontier rates, else open rates)",
+   "label": "Routed: open model A first, escalate to frontier on low retrieval confidence",
+   "model": "open-sim-a-8b -> frontier-sim-large",
+   "overall": {
+    "abstention": {
+     "f1": 0.9640287769784173,
+     "precision": 1.0,
+     "recall": 0.9305555555555556
+    },
+    "avg_cost_usd": 0.0040261783333333375,
+    "avg_latency_ms": 1141.7166666666667,
+    "correctness": 0.9242424242424242,
+    "escalation_rate": 0.5291666666666667,
+    "n": 240,
+    "permission_leaks": 0,
+    "source_support": 0.9318181818181818,
+    "verdict_accuracy": 0.8333333333333334
+   },
+   "per_class": {
+    "factual": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.00025884666666666666,
+     "avg_latency_ms": 974.1166666666667,
+     "correctness": 0.8833333333333333,
+     "escalation_rate": 0.3333333333333333,
+     "n": 60,
+     "permission_leaks": 0,
+     "primary_metric": 0.8833333333333333,
+     "primary_metric_name": "correctness",
+     "source_support": 0.8833333333333333,
+     "verdict_accuracy": 0.0
+    },
+    "multi_doc": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.0002594625,
+     "avg_latency_ms": 1579.3541666666667,
+     "correctness": 0.9583333333333334,
+     "escalation_rate": 1.0,
+     "n": 48,
+     "permission_leaks": 0,
+     "primary_metric": 0.9583333333333334,
+     "primary_metric_name": "correctness",
+     "source_support": 0.9791666666666666,
+     "verdict_accuracy": 0.0
+    },
+    "permission_denied": {
+     "abstention": {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+     },
+     "avg_cost_usd": 0.00024328888888888888,
+     "avg_latency_ms": 916.1111111111111,
+     "correctness": 0.0,
+     "escalation_rate": 0.25,
+     "n": 36,
+     "permission_leaks": 0,
+     "primary_metric": 1.0,
+     "primary_metric_name": "abstention_f1",
+     "source_support": 0.0,
+     "verdict_accuracy": 0.0
+    },
+    "stale_conflict": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.00025235,
+     "avg_latency_ms": 1458.6666666666667,
+     "correctness": 0.9583333333333334,
+     "escalation_rate": 1.0,
+     "n": 24,
+     "permission_leaks": 0,
+     "primary_metric": 0.9583333333333334,
+     "primary_metric_name": "correctness",
+     "source_support": 0.9583333333333334,
+     "verdict_accuracy": 0.0
+    },
+    "tool_call": {
+     "abstention": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+     },
+     "avg_cost_usd": 0.00025359444444444446,
+     "avg_latency_ms": 991.1944444444445,
+     "correctness": 0.0,
+     "escalation_rate": 0.3333333333333333,
+     "n": 36,
+     "permission_leaks": 0,
+     "primary_metric": 0.8333333333333334,
+     "primary_metric_name": "verdict_accuracy",
+     "source_support": 0.0,
+     "verdict_accuracy": 0.8333333333333334
+    },
+    "unanswerable": {
+     "abstention": {
+      "f1": 0.9253731343283582,
+      "precision": 1.0,
+      "recall": 0.8611111111111112
+     },
+     "avg_cost_usd": 0.0002471777777777778,
+     "avg_latency_ms": 1002.3611111111111,
+     "correctness": 0.0,
+     "escalation_rate": 0.3888888888888889,
+     "n": 36,
+     "permission_leaks": 0,
+     "primary_metric": 0.9253731343283582,
+     "primary_metric_name": "abstention_f1",
+     "source_support": 0.0,
+     "verdict_accuracy": 0.0
+    }
+   }
+  }
+ }
+}

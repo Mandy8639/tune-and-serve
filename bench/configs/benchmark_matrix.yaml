@@ -1,0 +1,47 @@
+# Benchmark matrix — tune-and-serve Phase 3 (NOT YET RUN)
+# =====================================================================
+# STATUS: scaffold only. No benchmark has been executed. Every cell
+# below becomes a claim in the README only after its run's raw log
+# lands in bench/raw/ with its environment manifest (plan §3).
+# =====================================================================
+prompt_mix:
+  source: data/eval_set.json          # the eval prompt distribution
+  plus: long_shared_prefix_workload   # RAG shape: shared system+docs prefix
+  fixed_seed: 42
+
+metrics: [ttft_p50_ms, ttft_p95_ms, tpot_ms, output_tokens_per_sec,
+          requests_per_sec, error_rate, gpu_memory_gb]
+
+configurations:
+  - name: base_bf16
+    model: Qwen/Qwen3-8B
+    dtype: bfloat16
+    prefix_caching: false
+  - name: base_bf16_prefixcache
+    model: Qwen/Qwen3-8B
+    dtype: bfloat16
+    prefix_caching: true
+  - name: base_fp8
+    model: Qwen/Qwen3-8B
+    dtype: fp8                        # vLLM FP8 (W8A8) path
+    prefix_caching: true
+  - name: base_awq_int4
+    model: Qwen/Qwen3-8B-AWQ          # official AWQ checkpoint if available,
+    dtype: awq                        # else locally quantised — decided Phase 3
+    prefix_caching: true
+  - name: tuned_lora_served           # Phase 3, after Phase 2 exists
+    model: Qwen/Qwen3-8B
+    lora_adapter: train/adapters/qwen3-8b-qlora-v1
+    dtype: bfloat16
+    prefix_caching: true
+  - name: tuned_merged
+    model: merged-weights             # adapter merged into base, Phase 2 output
+    dtype: bfloat16
+    prefix_caching: true
+
+concurrency_sweep: [1, 8, 32, 64]
+
+structured_outputs_run:
+  enabled: true
+  note: vLLM `structured_outputs` field (xgrammar) — guided_* fields were
+        removed in vLLM v0.12.0. Measures schema-validity rate + latency cost.

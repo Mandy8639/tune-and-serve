@@ -1,0 +1,134 @@
+# Tune & Serve — a measured open-weights fine-tune and vLLM serving loop
+
+**Status: Phase 0 complete (contract + dataset + scaffolding). Nothing
+has been trained, served, or benchmarked yet — see the honesty section.**
+
+One coherent industry-shaped loop, built to close two specific gaps
+with measured, reproducible, project-level evidence:
+
+```
+frozen corpus + 240-question contract (inherited, hashed)
+        │
+        ▼
+SFT dataset from a train split disjoint from the frozen eval   ← Phase 0 ✅
+        │
+        ▼
+FINE-TUNE  Qwen3-8B, QLoRA (PyTorch + PEFT + TRL SFTTrainer)  ← Phase 2 ⬜
+        │
+        ▼
+FROZEN EVAL  base vs tuned, same contract, deterministic scorer
+        │
+        ▼
+SERVE BOTH  vLLM, base + LoRA adapter side by side             ← Phase 1/3 ⬜
+        │
+        ▼
+BENCHMARK  TTFT/TPOT/throughput; bf16 vs FP8 vs AWQ; prefix caching
+        │
+        ▼
+COST ANALYSIS + static dashboard from the frozen result JSON   ← Phase 4 ⬜
+```
+
+The fine-tuning task is **grounded answering with exact citation
+format, abstention, and permission-aware refusal** over a synthetic
+permission-aware document corpus — chosen because the failure modes
+are already measured on this contract (in the predecessor project, a
+small open model answered with 86.4% correctness but only 9.1% source
+support: right answers, almost no citations — exactly the
+format-and-discipline failure SFT is used to fix). Every dimension is
+scored by a deterministic scorer. No LLM judge.
+
+## Phase 0 deliverables (this commit)
+
+- `data/` — the frozen corpus + 240-question contract + deterministic
+  scorer, copied byte-for-byte from
+  [swapproof](https://github.com/Mandy8639/swapproof) /
+  [own-your-intelligence](https://github.com/Mandy8639/own-your-intelligence)
+  with attribution (`data/ATTRIBUTION.md`). The scorer **reproduces
+  the published scorecard bit-for-bit** from the cached answer files
+  (`python3 eval/report.py`; `results/inherited_scorecard.json`).
+- `dataset/` — 1,742 SFT examples (train 1,593 / dev 149) built by
+  template + gold-label generation from a train split **disjoint from
+  the frozen eval**, with a leak scan proving it: 0 forbidden terms,
+  0 duplicate questions, 0 shared question 8-grams
+  (`dataset/DATASET.md`, `dataset/leak_scan.py`).
+- `train/`, `serve/`, `bench/`, `eval/run_eval.py` — configs and
+  entry points for the GPU phases, written and locally tested,
+  **deliberately unimplemented past the dry-run point** and marked
+  NOT YET RUN in every file.
+- `tests/` — 19 local tests, all passing, no GPU required:
+  `python3 -m venv .venv && .venv/bin/pip install pyyaml pytest &&
+  .venv/bin/python -m pytest tests/ -q`
+
+## Claim → proof map
+
+House rule: **no eval case / no executed benchmark, no claim.** This
+table is the plan's map with each row's current status.
+
+| Claim | Proved by | Status |
+|---|---|---|
+| The inherited scorer + contract are intact here | `eval/report.py` bit-for-bit reproduction vs `results/published_swapproof_scorecard.json` | ✅ Phase 0 |
+| The SFT dataset is disjoint from the frozen eval | `dataset/leak_scan.py` over train+dev: 0 / 0 / 0 | ✅ Phase 0 |
+| "Fine-tuned Qwen3-8B with QLoRA (PyTorch/PEFT/TRL)" | `train/` configs + logs + published adapter | ⬜ Phase 2 |
+| "Tuning improved citation discipline / abstention by X" | Frozen 240 base-vs-tuned scorecard, deterministic scorer | ⬜ Phase 2 |
+| "Served base and tuned models with vLLM" | `serve/` configs + eval/benchmark raw logs against the live endpoint | ⬜ Phases 1–3 |
+| "Measured FP8/AWQ, prefix caching, LoRA-serving trade-offs" | Benchmark matrix with per-config raw logs | ⬜ Phase 3 |
+| "Self-hosting costs $Y/1M tokens; break-even at W% utilisation" | Cost model from measured throughput + logged GPU bills | ⬜ Phase 4 |
+
+## Stack (pinned in `requirements.txt`)
+
+- **Model:** `Qwen/Qwen3-8B` (instruct), Apache 2.0, ungated — chosen
+  over Llama 3.x deliberately (no Community License surface).
+- **Training:** PyTorch + Transformers + PEFT (QLoRA, 4-bit NF4) +
+  TRL `SFTTrainer`.
+- **Serving:** vLLM **0.34.0** (pinned), OpenAI-compatible API,
+  `--enable-lora`, structured outputs via `structured_outputs`.
+- **Hardware:** rented GPU only. Neither the author's Macs (Apple
+  Silicon — vLLM does not run natively on it) nor the dev VM has a
+  CUDA GPU. Plan: Modal L4 for serving/benchmarks, a 40 GB-class card
+  for training; ~20 GPU-hours total, expected $30–60, **hard cap $75**,
+  every session logged in the cost log when the phases run.
+
+## Honesty section — what this project is and is not
+
+- **Industry method, portfolio scale.** The workflow (data curation
+  with leak scans, QLoRA training, frozen-eval gating, vLLM serving,
+  benchmark matrix, cost model) is the real production workflow. The
+  scale is one 8B model, one rented GPU, a synthetic corpus.
+- **Not production serving experience.** No real users, no SLA, no
+  on-call. Nothing here should be read as an employment claim; it is
+  project-level, hands-on evidence.
+- **Not large-scale training.** Single-GPU QLoRA SFT on ~1.7K examples
+  teaches the training workflow, not distributed training or RLHF.
+- **The eval is self-authored.** The corpus is synthetic and the
+  contract is the author's own — a real measurement, disclosed as such,
+  same as the predecessor repos.
+- **The endpoint is not live 24/7.** Serving runs on rented GPUs on
+  recorded dates. When the dashboard ships (Phase 4) it will say so
+  plainly and include the one-command launch script instead of
+  pretending to be a live demo.
+- **Phase 0's inherited answer files are simulator outputs** (see
+  `data/ATTRIBUTION.md`). They prove the scorer is intact; they are
+  not results for any real model, and no number from them describes
+  Qwen3-8B.
+
+## Layout
+
+```
+data/      frozen corpus + contract + hashes (inherited)
+dataset/   SFT build script, leak scan, dataset card, train/dev JSONL
+train/     QLoRA config + entry point (Phase 2, not yet run)
+eval/      inherited scorer, reproduction report, endpoint runner stub
+serve/     vLLM launch config + renderer (Phases 1/3, not yet run)
+bench/     benchmark matrix + load harness skeleton (Phase 3)
+results/   published source scorecard + Phase 0 reproduction
+docs/      GitHub Pages dashboard (Phase 4 — placeholder)
+tests/     19 local tests, no GPU required
+```
+
+## Cost log
+
+| Phase | Provider | GPU | Minutes | $ |
+|---|---|---|---|---|
+| 0 | local | — | — | $0 |
+
+(GPU phases append rows as they run. Nothing has been rented yet.)

@@ -1,0 +1,26 @@
+# vLLM serving config — base Qwen3-8B (Phase 1, NOT YET RUN)
+# =====================================================================
+# STATUS: scaffold only. No vLLM server has been started from this
+# repo. Phase 1 runs this on a rented GPU (Modal L4 recommended —
+# plan §4/§7) for ~$0-5.
+# =====================================================================
+server:
+  engine: vllm
+  vllm_version: 0.34.0           # pinned per plan §2 (release Nov 16, 2026)
+  model: Qwen/Qwen3-8B
+  served_model_name: qwen3-8b-base
+  host: 0.0.0.0
+  port: 8000
+  dtype: bfloat16                # bf16 weights ~16.4 GB — fits a 24 GB L4
+  max_model_len: 8192            # eval prompts are short; 32K not needed
+  gpu_memory_utilization: 0.90
+  enable_prefix_caching: false   # Phase 1 baseline; Phase 3 sweeps it
+  enable_lora: false             # Phase 2/3: serve the adapter alongside
+  lora_modules: []               # e.g. qwen3-8b-tuned=train/adapters/...
+  seed: 42
+
+# The exact CLI this renders to (dry-run prints it; nothing is started
+# in Phase 0):
+#   vllm serve Qwen/Qwen3-8B --served-model-name qwen3-8b-base \
+#     --host 0.0.0.0 --port 8000 --dtype bfloat16 \
+#     --max-model-len 8192 --gpu-memory-utilization 0.90 --seed 42
