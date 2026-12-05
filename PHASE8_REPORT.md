@@ -176,5 +176,15 @@ URLs — nothing else in the project depends on it.
   scorecard, 0.694, leak-scan history, 43.3%, FP8 0.000 delta,
   prefix caching, SIMULATED labels, final cost range, HF Hub
   gap) — all present.
-- **Live check:** completed after the push; see the follow-up
-  commit amending this section with the served-bundle comparison.
+- **Live check (post-push, 2026-12-05):**
+  https://mandy8639.github.io/tune-and-serve/ returns **HTTP 200**
+  and references the new bundle `assets/index-BMFqPj7G.js`; the
+  served bundle returns HTTP 200 and is **md5-identical to the
+  local build** (`91c296aabc26b99e201bbc8c2f9b1e84`). The served
+  bundle was executed against a DOM shim: it renders all **10
+  sections** (41,572 chars of HTML) with every checked scale-up
+  marker present — four-model scorecard, 0.694 verdict accuracy,
+  leak-scan PASS + first-run failure history, 43.3% FSDP
+  efficiency, FP8 0.000 delta, merge-cost finding, 112× prefix
+  TTFT, SIMULATED traffic labels, final cost table, HF Hub gap.
+  Dashboard v2 is live.
