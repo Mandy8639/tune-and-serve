@@ -1,0 +1,55 @@
+{
+ "by_class_dev": {
+  "factual": 241,
+  "multi_doc": 182,
+  "permission_denied": 79,
+  "stale_conflict": 84,
+  "tool_call": 124,
+  "unanswerable": 99
+ },
+ "by_class_total": {
+  "factual": 4800,
+  "multi_doc": 3300,
+  "permission_denied": 1600,
+  "stale_conflict": 1500,
+  "tool_call": 2000,
+  "unanswerable": 1800
+ },
+ "by_class_train": {
+  "factual": 4559,
+  "multi_doc": 3118,
+  "permission_denied": 1521,
+  "stale_conflict": 1416,
+  "tool_call": 1876,
+  "unanswerable": 1701
+ },
+ "dev": 809,
+ "pool_sizes": {
+  "factual": 6720,
+  "multi_doc": 13440,
+  "permission_denied": 1764,
+  "stale_conflict": 2304,
+  "tool_call": 2370,
+  "unanswerable": 1854
+ },
+ "targets": {
+  "factual": 4800,
+  "multi_doc": 3300,
+  "permission_denied": 1600,
+  "stale_conflict": 1500,
+  "tool_call": 2000,
+  "unanswerable": 1800
+ },
+ "tool_call_verdicts_dev": {
+  "allow": 45,
+  "block": 35,
+  "hold": 44
+ },
+ "tool_call_verdicts_total": {
+  "allow": 667,
+  "block": 666,
+  "hold": 667
+ },
+ "total": 15000,
+ "train": 14191
+}

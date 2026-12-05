@@ -1,6 +1,7 @@
 # Tune & Serve — a measured open-weights fine-tune and vLLM serving loop
 
-**Status: all phases complete (0–4).** Contract + dataset, base
+**Status: Phases 0–4 complete; Phase 5 (dataset v2) complete —
+see `PHASE5_REPORT.md`.** Contract + dataset, base
 served and scored, QLoRA fine-tune trained and scored base-vs-tuned,
 benchmark matrix executed, and the cost analysis + static dashboard
 (Phase 4) shipped in `docs/`. Every claim below points at the
@@ -81,6 +82,7 @@ table is the plan's map with each row's current status.
 |---|---|---|
 | The inherited scorer + contract are intact here | `eval/report.py` bit-for-bit reproduction vs `results/published_swapproof_scorecard.json` | ✅ Phase 0 |
 | The SFT dataset is disjoint from the frozen eval | `dataset/leak_scan.py` over train+dev: 0 / 0 / 0 | ✅ Phase 0 |
+| SFT dataset v2 (15,000 examples, all six classes incl. tool_call) exists and is disjoint from the frozen eval | `dataset/build_corpus_v2.py` + `dataset/build_dataset_v2.py`; `dataset/leak_scan_v2.py` over train+dev v2: 0 hits on all five checks (forbidden terms, exact duplicates, question 8-grams, content 8-grams, substring) | ✅ Phase 5 — dataset only; **no model trained on v2 yet, no performance claim** (`PHASE5_REPORT.md`) |
 | "Fine-tuned Qwen3-8B with QLoRA (PyTorch/PEFT/TRL)" | `train/` configs + logs + published adapter | ✅ Phase 2 — full run: 1,593 examples, 3 epochs, dev loss 1.57e-05; adapter in release `phase2-adapter-v1` + `train/published/` (`PHASE2_REPORT.md`) |
 | "Tuning improved citation discipline / abstention by X" | Frozen 240 base-vs-tuned scorecard, deterministic scorer | ✅ Phase 2 — correctness 0.598→0.712, source support 0.617→0.742, stale-conflict 0.250→0.875, abstention F1 0.686→0.735, leaks 0→0; **regressions: multi_doc correctness 0.771→0.729, source support 0.865→0.854; tool_call verdicts unchanged 0.000 (no tool-call training data)** (`results/base_vs_tuned_scorecard.json`) |
 | "Served base and tuned models with vLLM" | `serve/` configs + eval/benchmark raw logs against the live endpoint | ✅ Both halves — Phase 1: base served + evaluated (`results/phase1_run_manifest.json`). Phase 2: base + adapter served side by side in one vLLM server, tuned model evaluated on the full frozen 240 (`results/phase2_frozen_eval_full-v1.json`) |
@@ -152,6 +154,7 @@ tests/     local tests, no GPU required (count in PHASE4_REPORT.md)
 | 2 | Modal | L4 | ~70.7 GPU-min (4,244.5 s: smoke train + dev-eval, full train 3,133.5 s, dev-eval, frozen eval — per-run ledger in `results/phase2_spend_ledger.json`) | ~$0.87 (estimate) |
 | 3 | Modal | L4 | ~59.1 GPU-min (3,547.0 s: measured matrix run 2,617.0 s + ~930 s unmeasured estimate for two killed attempts and a diagnostic probe — ledger in `results/phase3_spend_ledger.json`) | ~$0.73 (estimate) |
 | 4 | local | — | — | $0 |
+| 5 | local | — | — | $0 (dataset v2 build + leak scan, fully programmatic) |
 | **Total** | | | **~134.7 GPU-min (8,082.1 s)** | **~$1.67 (estimate; ≈ $1.76 at the Phase 1 worst case)** |
 
 (GPU phases append rows as they run. Spend figures are estimates from

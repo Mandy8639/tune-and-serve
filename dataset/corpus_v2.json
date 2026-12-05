@@ -1,0 +1,3050 @@
+{
+ "company": "Vantage Freight Group",
+ "docs": [
+  {
+   "category": "product",
+   "facts": [
+    {
+     "fact_id": "accessibility.standard",
+     "key": "Accessibility standard",
+     "question": "What is the accessibility standard?",
+     "span": "The product is built to the WCAG 2.2 AA accessibility standard.",
+     "value": "WCAG 2.2 AA"
+    },
+    {
+     "fact_id": "accessibility.captions",
+     "key": "All-hands captioning",
+     "question": "What is the all-hands captioning?",
+     "span": "The platform provides live captions on every all-hands stream.",
+     "value": "live captions on every all-hands stream"
+    },
+    {
+     "fact_id": "accessibility.requests",
+     "key": "Accommodation request routing",
+     "question": "What is the accommodation request routing?",
+     "span": "Send workplace accommodation requests to the people team.",
+     "value": "the people team"
+    }
+   ],
+   "id": "vf-accessibility",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "public",
+   "title": "Accessibility Statement",
+   "version": "2026 edition"
+  },
+  {
+   "category": "product",
+   "facts": [
+    {
+     "fact_id": "api.burst_limit",
+     "key": "API burst limit",
+     "question": "What is the aPI burst limit?",
+     "span": "Short bursts are capped at 120 requests in a 10-second window per key.",
+     "value": "120 requests in a 10-second window"
+    },
+    {
+     "fact_id": "api.payload_max",
+     "key": "Maximum API payload size",
+     "question": "What is the maximum API payload size?",
+     "span": "The maximum API payload size is 25 MB per request.",
+     "value": "25 MB"
+    },
+    {
+     "fact_id": "api.key_limit",
+     "key": "Active API keys per account",
+     "question": "What is the active API keys per account?",
+     "span": "Each account may hold at most 25 active keys at one time.",
+     "value": "25 active keys"
+    },
+    {
+     "fact_id": "api.webhook_timeout",
+     "key": "Webhook delivery timeout",
+     "question": "What is the webhook delivery timeout?",
+     "span": "Webhook deliveries time out after 15 seconds without a response.",
+     "value": "15 seconds"
+    },
+    {
+     "fact_id": "api.rate_headers",
+     "key": "Rate limit response headers",
+     "question": "What is the rate limit response headers?",
+     "span": "Rate limit headers are returned on every response so clients can back off gracefully.",
+     "value": "returned on every response"
+    }
+   ],
+   "id": "vf-api-basics",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "public",
+   "title": "VantageDesk API Basics",
+   "version": "2026 edition"
+  },
+  {
+   "category": "product",
+   "facts": [
+    {
+     "fact_id": "versioning.deprecation",
+     "key": "API deprecation notice period",
+     "question": "What is the aPI deprecation notice period?",
+     "span": "Breaking API changes are announced with 6 months of notice before the old version is retired.",
+     "value": "6 months of notice"
+    },
+    {
+     "fact_id": "versioning.supported",
+     "key": "Supported API versions",
+     "question": "What is the supported API versions?",
+     "span": "VantageDesk supports the two most recent major versions of its API.",
+     "value": "the two most recent major versions"
+    }
+   ],
+   "id": "vf-api-versioning",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "public",
+   "title": "API Versioning Policy",
+   "version": "2026 edition"
+  },
+  {
+   "category": "hr",
+   "facts": [
+    {
+     "fact_id": "benefits.health_share",
+     "key": "Employer share of health premiums",
+     "question": "What is the employer share of health premiums?",
+     "span": "The company covers 80% of the premium for the standard health plan.",
+     "value": "80% of the premium"
+    },
+    {
+     "fact_id": "benefits.retirement_match",
+     "key": "Retirement plan match",
+     "question": "What is the retirement plan match?",
+     "span": "Vantage Freight matches retirement contributions up to 4% of salary.",
+     "value": "4% of salary"
+    },
+    {
+     "fact_id": "benefits.hsa_seed",
+     "key": "HSA seed contribution",
+     "question": "What is the hSA seed contribution?",
+     "span": "The company seeds each employee health savings account with $750 per year.",
+     "value": "$750 per year"
+    },
+    {
+     "fact_id": "benefits.vision",
+     "key": "Vision exam coverage",
+     "question": "What is the vision exam coverage?",
+     "span": "The vision plan covers one exam every 12 months.",
+     "value": "one exam every 12 months"
+    }
+   ],
+   "id": "vf-benefits",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Benefits Overview",
+   "version": "2026 edition"
+  },
+  {
+   "category": "finance",
+   "facts": [
+    {
+     "fact_id": "billing.invoice_terms",
+     "key": "Invoice payment terms",
+     "question": "What is the invoice payment terms?",
+     "span": "Invoices are due on net 30 terms unless the contract says otherwise.",
+     "value": "net 30"
+    },
+    {
+     "fact_id": "billing.late_fee",
+     "key": "Late payment fee",
+     "question": "What is the late payment fee?",
+     "span": "Overdue invoices accrue a late payment fee of 1.5% per month.",
+     "value": "1.5% per month"
+    },
+    {
+     "fact_id": "billing.methods",
+     "key": "Accepted payment methods",
+     "question": "What is the accepted payment methods?",
+     "span": "We accept payment by ACH, card, or wire transfer.",
+     "value": "ACH, card, or wire transfer"
+    }
+   ],
+   "id": "vf-billing",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Billing Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "marketing",
+   "facts": [
+    {
+     "fact_id": "brand.logo",
+     "key": "Logo usage rules location",
+     "question": "What is the logo usage rules location?",
+     "span": "Logo files and usage rules are kept in the brand portal.",
+     "value": "the brand portal"
+    },
+    {
+     "fact_id": "brand.press",
+     "key": "Press inquiry routing",
+     "question": "What is the press inquiry routing?",
+     "span": "Send every press inquiry to the communications team before responding.",
+     "value": "the communications team"
+    },
+    {
+     "fact_id": "brand.social_review",
+     "key": "Social post review",
+     "question": "What is the social post review?",
+     "span": "Company social posts are reviewed by the brand team before publishing.",
+     "value": "the brand team"
+    }
+   ],
+   "id": "vf-brand",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Brand and Communications",
+   "version": "2026 edition"
+  },
+  {
+   "category": "hr",
+   "facts": [
+    {
+     "fact_id": "careers.mobility",
+     "key": "Internal transfer eligibility",
+     "question": "What is the internal transfer eligibility?",
+     "span": "Employees can apply for internal transfers after 12 months in the current role.",
+     "value": "after 12 months in the current role"
+    },
+    {
+     "fact_id": "careers.review_cycle",
+     "key": "Performance review cycle",
+     "question": "What is the performance review cycle?",
+     "span": "Performance reviews run twice a year.",
+     "value": "twice a year"
+    },
+    {
+     "fact_id": "careers.promotion_windows",
+     "key": "Promotion decision months",
+     "question": "What is the promotion decision months?",
+     "span": "Promotion decisions are made in February and August.",
+     "value": "February and August"
+    }
+   ],
+   "id": "vf-careers-internal",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Internal Careers Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "finance",
+   "facts": [
+    {
+     "fact_id": "coldstream.target",
+     "key": "Name of the company being acquired",
+     "question": "What is the name of the company being acquired?",
+     "span": "The company being acquired is Coldstream Components Ltd.",
+     "value": "Coldstream Components Ltd"
+    },
+    {
+     "fact_id": "coldstream.offer",
+     "key": "Planned acquisition offer amount",
+     "question": "What is the planned acquisition offer amount?",
+     "span": "The planned acquisition offer amount is $24 million.",
+     "value": "$24 million"
+    },
+    {
+     "fact_id": "coldstream.close",
+     "key": "Expected acquisition completion date",
+     "question": "What is the expected acquisition completion date?",
+     "span": "The expected acquisition completion date is June 30, 2026.",
+     "value": "June 30, 2026"
+    },
+    {
+     "fact_id": "coldstream.retention",
+     "key": "Retention pool size for the acquisition",
+     "question": "What is the retention pool size for the acquisition?",
+     "span": "A retention pool of $1.8 million is held for key staff after the acquisition.",
+     "value": "$1.8 million"
+    },
+    {
+     "fact_id": "coldstream.headcount",
+     "key": "Planned headcount change from the acquisition",
+     "question": "What is the planned headcount change from the acquisition?",
+     "span": "The plan adds 35 additional roles across operations and support.",
+     "value": "35 additional roles"
+    },
+    {
+     "fact_id": "coldstream.advisor",
+     "key": "Acquisition lead advisor",
+     "question": "What is the acquisition lead advisor?",
+     "span": "Halbrook Advisory LLP is the acquisition lead advisor on the deal.",
+     "value": "Halbrook Advisory LLP"
+    }
+   ],
+   "id": "vf-coldstream-acquisition",
+   "roles": [
+    "admin"
+   ],
+   "tier": "restricted",
+   "title": "Coldstream Acquisition Plan (Restricted)",
+   "version": "2026 edition"
+  },
+  {
+   "category": "hr",
+   "facts": [
+    {
+     "fact_id": "comp.l2_band",
+     "key": "Pay band for level-two engineers",
+     "question": "What is the pay band for level-two engineers?",
+     "span": "The pay band for level-two engineers runs from $98,000 to $128,000.",
+     "value": "$98,000 to $128,000"
+    },
+    {
+     "fact_id": "comp.l3_band",
+     "key": "Pay band for level-three engineers",
+     "question": "What is the pay band for level-three engineers?",
+     "span": "The pay band for level-three engineers runs from $132,000 to $168,000.",
+     "value": "$132,000 to $168,000"
+    },
+    {
+     "fact_id": "comp.mgr_band",
+     "key": "Pay band for engineering managers",
+     "question": "What is the pay band for engineering managers?",
+     "span": "The pay band for engineering managers runs from $150,000 to $195,000.",
+     "value": "$150,000 to $195,000"
+    },
+    {
+     "fact_id": "comp.support_band",
+     "key": "Pay band for support representatives",
+     "question": "What is the pay band for support representatives?",
+     "span": "The pay band for support representatives runs from $52,000 to $68,000.",
+     "value": "$52,000 to $68,000"
+    },
+    {
+     "fact_id": "comp.max_raise",
+     "key": "Largest raise without executive sign-off",
+     "question": "What is the largest raise without executive sign-off?",
+     "span": "The largest raise without executive sign-off is 18% of current salary.",
+     "value": "18%"
+    },
+    {
+     "fact_id": "comp.bonus_pool",
+     "key": "Annual bonus pool funding",
+     "question": "What is the annual bonus pool funding?",
+     "span": "The annual bonus pool is funded at 9% of operating profit.",
+     "value": "9% of operating profit"
+    }
+   ],
+   "id": "vf-compensation",
+   "roles": [
+    "admin"
+   ],
+   "tier": "restricted",
+   "title": "Compensation Bands (Restricted)",
+   "version": "2026 edition"
+  },
+  {
+   "category": "compliance",
+   "facts": [
+    {
+     "fact_id": "compliance.soc2",
+     "key": "SOC 2 report type",
+     "question": "What is the sOC 2 report type?",
+     "span": "The company maintains a SOC 2 report of Type II, renewed annually.",
+     "value": "Type II, renewed annually"
+    },
+    {
+     "fact_id": "compliance.residency",
+     "key": "Data residency regions",
+     "question": "What is the data residency regions?",
+     "span": "Customer data is hosted in the United States and the European Union regions.",
+     "value": "the United States and the European Union"
+    },
+    {
+     "fact_id": "compliance.subprocessor_notice",
+     "key": "Subprocessor change notice",
+     "question": "What is the subprocessor change notice?",
+     "span": "Customers are told about subprocessor changes 30 days in advance.",
+     "value": "30 days in advance"
+    },
+    {
+     "fact_id": "compliance.dpa",
+     "key": "Data processing agreement access",
+     "question": "What is the data processing agreement access?",
+     "span": "The data processing agreement can be downloaded from the trust center.",
+     "value": "the trust center"
+    }
+   ],
+   "id": "vf-compliance-overview",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "public",
+   "title": "Compliance Overview",
+   "version": "2026 edition"
+  },
+  {
+   "category": "support",
+   "facts": [
+    {
+     "fact_id": "cs.onboarding_call",
+     "key": "Customer onboarding call timing",
+     "question": "What is the customer onboarding call timing?",
+     "span": "The onboarding call happens within the first week after signing.",
+     "value": "within the first week"
+    },
+    {
+     "fact_id": "cs.qbr",
+     "key": "Business review cadence",
+     "question": "What is the business review cadence?",
+     "span": "Business reviews run every quarter for enterprise accounts.",
+     "value": "every quarter for enterprise accounts"
+    },
+    {
+     "fact_id": "cs.renewal_outreach",
+     "key": "Renewal outreach timing",
+     "question": "What is the renewal outreach timing?",
+     "span": "Renewal outreach starts 3 months before the renewal date.",
+     "value": "3 months before the renewal date"
+    }
+   ],
+   "id": "vf-customer-success",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Customer Success Playbook",
+   "version": "2026 edition"
+  },
+  {
+   "category": "product",
+   "facts": [
+    {
+     "fact_id": "data.audit_log_retention",
+     "key": "Audit log retention",
+     "question": "What is the audit log retention?",
+     "span": "Audit logs are kept for 13 months before deletion.",
+     "value": "13 months"
+    },
+    {
+     "fact_id": "data.telemetry_retention",
+     "key": "Product telemetry retention",
+     "question": "What is the product telemetry retention?",
+     "span": "Product telemetry events are retained for 45 days.",
+     "value": "45 days"
+    },
+    {
+     "fact_id": "data.purge_window",
+     "key": "Deleted account purge window",
+     "question": "What is the deleted account purge window?",
+     "span": "Deleted account data is purged within 30 days of the closure confirmation.",
+     "value": "within 30 days of the closure confirmation"
+    },
+    {
+     "fact_id": "data.export_formats",
+     "key": "Data export formats",
+     "question": "What is the data export formats?",
+     "span": "Customers can export their data as CSV, JSON, and Parquet files.",
+     "value": "CSV, JSON, and Parquet"
+    }
+   ],
+   "id": "vf-data-handling",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Data Handling Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "operations",
+   "facts": [
+    {
+     "fact_id": "driver.checkin",
+     "key": "Driver check-in channel",
+     "question": "What is the driver check-in channel?",
+     "span": "Drivers check in for each shift through the driver app.",
+     "value": "the driver app"
+    },
+    {
+     "fact_id": "driver.breaks",
+     "key": "Driver rest break rule",
+     "question": "What is the driver rest break rule?",
+     "span": "Drivers take a 30-minute break every 4 hours on the road.",
+     "value": "a 30-minute break every 4 hours"
+    },
+    {
+     "fact_id": "driver.route_updates",
+     "key": "Route update timing",
+     "question": "What is the route update timing?",
+     "span": "Route updates are pushed each morning by 05:30.",
+     "value": "each morning by 05:30"
+    }
+   ],
+   "id": "vf-driver-ops",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Driver Operations Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "api.rate_limit",
+     "key": "Standard API key request limit",
+     "question": "What is the standard API key request limit?",
+     "span": "A standard API key may make 600 requests per minute.",
+     "value": "600 requests per minute"
+    },
+    {
+     "fact_id": "api.rate_limit.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2025 edition of this policy.",
+     "value": "the 2025 edition"
+    }
+   ],
+   "id": "vf-editions-api-rate-limit-2025",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Standard API key request limit \u2014 policy edition",
+   "version": "2025 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "api.rate_limit",
+     "key": "Standard API key request limit",
+     "question": "What is the standard API key request limit?",
+     "span": "A standard API key may make 900 requests per minute.",
+     "value": "900 requests per minute"
+    },
+    {
+     "fact_id": "api.rate_limit.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2026 edition of this policy.",
+     "value": "the 2026 edition"
+    }
+   ],
+   "id": "vf-editions-api-rate-limit-2026",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Standard API key request limit \u2014 policy edition",
+   "version": "2026 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "backup.retention",
+     "key": "Backup retention period",
+     "question": "What is the backup retention period?",
+     "span": "The backup retention period is 14 days for production snapshots.",
+     "value": "14 days"
+    },
+    {
+     "fact_id": "backup.retention.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2025 edition of this policy.",
+     "value": "the 2025 edition"
+    }
+   ],
+   "id": "vf-editions-backup-retention-2025",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Backup retention period \u2014 policy edition",
+   "version": "2025 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "backup.retention",
+     "key": "Backup retention period",
+     "question": "What is the backup retention period?",
+     "span": "The backup retention period is 21 days for production snapshots.",
+     "value": "21 days"
+    },
+    {
+     "fact_id": "backup.retention.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2026 edition of this policy.",
+     "value": "the 2026 edition"
+    }
+   ],
+   "id": "vf-editions-backup-retention-2026",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Backup retention period \u2014 policy edition",
+   "version": "2026 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "discount.max_cap",
+     "key": "Largest discount without approval",
+     "question": "What is the largest discount without approval?",
+     "span": "The largest discount without approval is 10% off list.",
+     "value": "10%"
+    },
+    {
+     "fact_id": "discount.max_cap.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2025 edition of this policy.",
+     "value": "the 2025 edition"
+    }
+   ],
+   "id": "vf-editions-discount-max-cap-2025",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Largest discount without approval \u2014 policy edition",
+   "version": "2025 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "discount.max_cap",
+     "key": "Largest discount without approval",
+     "question": "What is the largest discount without approval?",
+     "span": "The largest discount without approval is 15% off list.",
+     "value": "15%"
+    },
+    {
+     "fact_id": "discount.max_cap.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2026 edition of this policy.",
+     "value": "the 2026 edition"
+    }
+   ],
+   "id": "vf-editions-discount-max-cap-2026",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Largest discount without approval \u2014 policy edition",
+   "version": "2026 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "expenses.meal_cap",
+     "key": "Daily meal allowance on work trips",
+     "question": "What is the daily meal allowance on work trips?",
+     "span": "The daily meal allowance on work trips is $45 per day.",
+     "value": "$45 per day"
+    },
+    {
+     "fact_id": "expenses.meal_cap.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2025 edition of this policy.",
+     "value": "the 2025 edition"
+    }
+   ],
+   "id": "vf-editions-expenses-meal-cap-2025",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Daily meal allowance on work trips \u2014 policy edition",
+   "version": "2025 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "expenses.meal_cap",
+     "key": "Daily meal allowance on work trips",
+     "question": "What is the daily meal allowance on work trips?",
+     "span": "The daily meal allowance on work trips is $55 per day.",
+     "value": "$55 per day"
+    },
+    {
+     "fact_id": "expenses.meal_cap.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2026 edition of this policy.",
+     "value": "the 2026 edition"
+    }
+   ],
+   "id": "vf-editions-expenses-meal-cap-2026",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Daily meal allowance on work trips \u2014 policy edition",
+   "version": "2026 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "leave.pto_days",
+     "key": "Annual paid time off allowance",
+     "question": "What is the annual paid time off allowance?",
+     "span": "Staff receive 20 days of paid time off each year.",
+     "value": "20 days"
+    },
+    {
+     "fact_id": "leave.pto_days.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2025 edition of this policy.",
+     "value": "the 2025 edition"
+    }
+   ],
+   "id": "vf-editions-leave-pto-days-2025",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Annual paid time off allowance \u2014 policy edition",
+   "version": "2025 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "leave.pto_days",
+     "key": "Annual paid time off allowance",
+     "question": "What is the annual paid time off allowance?",
+     "span": "Staff receive 24 days of paid time off each year.",
+     "value": "24 days"
+    },
+    {
+     "fact_id": "leave.pto_days.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2026 edition of this policy.",
+     "value": "the 2026 edition"
+    }
+   ],
+   "id": "vf-editions-leave-pto-days-2026",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Annual paid time off allowance \u2014 policy edition",
+   "version": "2026 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "meetings.room_limit",
+     "key": "Longest single meeting-room booking",
+     "question": "What is the longest single meeting-room booking?",
+     "span": "The longest single meeting-room booking is 2 hours.",
+     "value": "2 hours"
+    },
+    {
+     "fact_id": "meetings.room_limit.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2025 edition of this policy.",
+     "value": "the 2025 edition"
+    }
+   ],
+   "id": "vf-editions-meetings-room-limit-2025",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Longest single meeting-room booking \u2014 policy edition",
+   "version": "2025 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "meetings.room_limit",
+     "key": "Longest single meeting-room booking",
+     "question": "What is the longest single meeting-room booking?",
+     "span": "The longest single meeting-room booking is 3 hours.",
+     "value": "3 hours"
+    },
+    {
+     "fact_id": "meetings.room_limit.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2026 edition of this policy.",
+     "value": "the 2026 edition"
+    }
+   ],
+   "id": "vf-editions-meetings-room-limit-2026",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Longest single meeting-room booking \u2014 policy edition",
+   "version": "2026 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "onboarding.buddy_period",
+     "key": "Onboarding buddy period",
+     "question": "What is the onboarding buddy period?",
+     "span": "The onboarding buddy period lasts 2 weeks.",
+     "value": "2 weeks"
+    },
+    {
+     "fact_id": "onboarding.buddy_period.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2025 edition of this policy.",
+     "value": "the 2025 edition"
+    }
+   ],
+   "id": "vf-editions-onboarding-buddy-period-2025",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Onboarding buddy period \u2014 policy edition",
+   "version": "2025 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "onboarding.buddy_period",
+     "key": "Onboarding buddy period",
+     "question": "What is the onboarding buddy period?",
+     "span": "The onboarding buddy period lasts 3 weeks.",
+     "value": "3 weeks"
+    },
+    {
+     "fact_id": "onboarding.buddy_period.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2026 edition of this policy.",
+     "value": "the 2026 edition"
+    }
+   ],
+   "id": "vf-editions-onboarding-buddy-period-2026",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Onboarding buddy period \u2014 policy edition",
+   "version": "2026 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "refunds.window",
+     "key": "Refund request window after purchase",
+     "question": "What is the refund request window after purchase?",
+     "span": "The refund request window after purchase is 30 days.",
+     "value": "30 days"
+    },
+    {
+     "fact_id": "refunds.window.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2025 edition of this policy.",
+     "value": "the 2025 edition"
+    }
+   ],
+   "id": "vf-editions-refunds-window-2025",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Refund request window after purchase \u2014 policy edition",
+   "version": "2025 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "refunds.window",
+     "key": "Refund request window after purchase",
+     "question": "What is the refund request window after purchase?",
+     "span": "The refund request window after purchase is 45 days.",
+     "value": "45 days"
+    },
+    {
+     "fact_id": "refunds.window.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2026 edition of this policy.",
+     "value": "the 2026 edition"
+    }
+   ],
+   "id": "vf-editions-refunds-window-2026",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Refund request window after purchase \u2014 policy edition",
+   "version": "2026 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "remote.stipend",
+     "key": "Monthly remote work stipend",
+     "question": "What is the monthly remote work stipend?",
+     "span": "The monthly remote work stipend is $40 per month.",
+     "value": "$40 per month"
+    },
+    {
+     "fact_id": "remote.stipend.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2025 edition of this policy.",
+     "value": "the 2025 edition"
+    }
+   ],
+   "id": "vf-editions-remote-stipend-2025",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Monthly remote work stipend \u2014 policy edition",
+   "version": "2025 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "remote.stipend",
+     "key": "Monthly remote work stipend",
+     "question": "What is the monthly remote work stipend?",
+     "span": "The monthly remote work stipend is $60 per month.",
+     "value": "$60 per month"
+    },
+    {
+     "fact_id": "remote.stipend.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2026 edition of this policy.",
+     "value": "the 2026 edition"
+    }
+   ],
+   "id": "vf-editions-remote-stipend-2026",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Monthly remote work stipend \u2014 policy edition",
+   "version": "2026 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "retention.customer_data",
+     "key": "Retention of shipment data after account closure",
+     "question": "What is the retention of shipment data after account closure?",
+     "span": "Shipment data is kept for 24 months after account closure.",
+     "value": "24 months"
+    },
+    {
+     "fact_id": "retention.customer_data.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2025 edition of this policy.",
+     "value": "the 2025 edition"
+    }
+   ],
+   "id": "vf-editions-retention-customer-data-2025",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Retention of shipment data after account closure \u2014 policy edition",
+   "version": "2025 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "retention.customer_data",
+     "key": "Retention of shipment data after account closure",
+     "question": "What is the retention of shipment data after account closure?",
+     "span": "Shipment data is kept for 30 months after account closure.",
+     "value": "30 months"
+    },
+    {
+     "fact_id": "retention.customer_data.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2026 edition of this policy.",
+     "value": "the 2026 edition"
+    }
+   ],
+   "id": "vf-editions-retention-customer-data-2026",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Retention of shipment data after account closure \u2014 policy edition",
+   "version": "2026 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "security.password_length",
+     "key": "Minimum password length",
+     "question": "What is the minimum password length?",
+     "span": "The minimum password length is 10 characters.",
+     "value": "10 characters"
+    },
+    {
+     "fact_id": "security.password_length.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2025 edition of this policy.",
+     "value": "the 2025 edition"
+    }
+   ],
+   "id": "vf-editions-security-password-length-2025",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Minimum password length \u2014 policy edition",
+   "version": "2025 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "security.password_length",
+     "key": "Minimum password length",
+     "question": "What is the minimum password length?",
+     "span": "The minimum password length is 14 characters.",
+     "value": "14 characters"
+    },
+    {
+     "fact_id": "security.password_length.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2026 edition of this policy.",
+     "value": "the 2026 edition"
+    }
+   ],
+   "id": "vf-editions-security-password-length-2026",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Minimum password length \u2014 policy edition",
+   "version": "2026 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "security.session_timeout",
+     "key": "Idle session timeout",
+     "question": "What is the idle session timeout?",
+     "span": "The idle session timeout is 30 minutes for the web app.",
+     "value": "30 minutes"
+    },
+    {
+     "fact_id": "security.session_timeout.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2025 edition of this policy.",
+     "value": "the 2025 edition"
+    }
+   ],
+   "id": "vf-editions-security-session-timeout-2025",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Idle session timeout \u2014 policy edition",
+   "version": "2025 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "security.session_timeout",
+     "key": "Idle session timeout",
+     "question": "What is the idle session timeout?",
+     "span": "The idle session timeout is 20 minutes for the web app.",
+     "value": "20 minutes"
+    },
+    {
+     "fact_id": "security.session_timeout.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2026 edition of this policy.",
+     "value": "the 2026 edition"
+    }
+   ],
+   "id": "vf-editions-security-session-timeout-2026",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Idle session timeout \u2014 policy edition",
+   "version": "2026 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "sla.uptime",
+     "key": "Monthly uptime commitment",
+     "question": "What is the monthly uptime commitment?",
+     "span": "The monthly uptime commitment is 99.9% for the platform.",
+     "value": "99.9%"
+    },
+    {
+     "fact_id": "sla.uptime.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2025 edition of this policy.",
+     "value": "the 2025 edition"
+    }
+   ],
+   "id": "vf-editions-sla-uptime-2025",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Monthly uptime commitment \u2014 policy edition",
+   "version": "2025 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "sla.uptime",
+     "key": "Monthly uptime commitment",
+     "question": "What is the monthly uptime commitment?",
+     "span": "The monthly uptime commitment is 99.95% for the platform.",
+     "value": "99.95%"
+    },
+    {
+     "fact_id": "sla.uptime.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2026 edition of this policy.",
+     "value": "the 2026 edition"
+    }
+   ],
+   "id": "vf-editions-sla-uptime-2026",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Monthly uptime commitment \u2014 policy edition",
+   "version": "2026 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "support.first_response",
+     "key": "First response time for standard tickets",
+     "question": "What is the first response time for standard tickets?",
+     "span": "The first response time for standard tickets is 8 hours.",
+     "value": "8 hours"
+    },
+    {
+     "fact_id": "support.first_response.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2025 edition of this policy.",
+     "value": "the 2025 edition"
+    }
+   ],
+   "id": "vf-editions-support-first-response-2025",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "First response time for standard tickets \u2014 policy edition",
+   "version": "2025 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "support.first_response",
+     "key": "First response time for standard tickets",
+     "question": "What is the first response time for standard tickets?",
+     "span": "The first response time for standard tickets is 5 hours.",
+     "value": "5 hours"
+    },
+    {
+     "fact_id": "support.first_response.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2026 edition of this policy.",
+     "value": "the 2026 edition"
+    }
+   ],
+   "id": "vf-editions-support-first-response-2026",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "First response time for standard tickets \u2014 policy edition",
+   "version": "2026 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "training.budget",
+     "key": "Yearly training budget per employee",
+     "question": "What is the yearly training budget per employee?",
+     "span": "The yearly training budget per employee is $1,000 per year.",
+     "value": "$1,000 per year"
+    },
+    {
+     "fact_id": "training.budget.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2025 edition of this policy.",
+     "value": "the 2025 edition"
+    }
+   ],
+   "id": "vf-editions-training-budget-2025",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Yearly training budget per employee \u2014 policy edition",
+   "version": "2025 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "training.budget",
+     "key": "Yearly training budget per employee",
+     "question": "What is the yearly training budget per employee?",
+     "span": "The yearly training budget per employee is $1,500 per year.",
+     "value": "$1,500 per year"
+    },
+    {
+     "fact_id": "training.budget.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2026 edition of this policy.",
+     "value": "the 2026 edition"
+    }
+   ],
+   "id": "vf-editions-training-budget-2026",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Yearly training budget per employee \u2014 policy edition",
+   "version": "2026 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "travel.hotel_cap",
+     "key": "Nightly hotel cap on work trips",
+     "question": "What is the nightly hotel cap on work trips?",
+     "span": "The nightly hotel cap on work trips is $160 per night.",
+     "value": "$160 per night"
+    },
+    {
+     "fact_id": "travel.hotel_cap.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2025 edition of this policy.",
+     "value": "the 2025 edition"
+    }
+   ],
+   "id": "vf-editions-travel-hotel-cap-2025",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Nightly hotel cap on work trips \u2014 policy edition",
+   "version": "2025 edition"
+  },
+  {
+   "category": "policies",
+   "facts": [
+    {
+     "fact_id": "travel.hotel_cap",
+     "key": "Nightly hotel cap on work trips",
+     "question": "What is the nightly hotel cap on work trips?",
+     "span": "The nightly hotel cap on work trips is $185 per night.",
+     "value": "$185 per night"
+    },
+    {
+     "fact_id": "travel.hotel_cap.edition",
+     "key": "Edition label of this document",
+     "question": "What is the edition label of this document?",
+     "span": "You are reading the 2026 edition of this policy.",
+     "value": "the 2026 edition"
+    }
+   ],
+   "id": "vf-editions-travel-hotel-cap-2026",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Nightly hotel cap on work trips \u2014 policy edition",
+   "version": "2026 edition"
+  },
+  {
+   "category": "hr",
+   "facts": [
+    {
+     "fact_id": "exec.ceo_bonus",
+     "key": "Chief executive bonus target",
+     "question": "What is the chief executive bonus target?",
+     "span": "The chief executive bonus target is 75% of base salary.",
+     "value": "75% of base salary"
+    },
+    {
+     "fact_id": "exec.vp_bonus",
+     "key": "Vice president bonus target",
+     "question": "What is the vice president bonus target?",
+     "span": "The vice president bonus target is 40% of base salary.",
+     "value": "40% of base salary"
+    },
+    {
+     "fact_id": "exec.threshold",
+     "key": "Revenue bar for executive bonuses",
+     "question": "What is the revenue bar for executive bonuses?",
+     "span": "Executive bonuses unlock at a revenue bar of $60 million in annual revenue.",
+     "value": "$60 million"
+    },
+    {
+     "fact_id": "exec.payout",
+     "key": "Payout date for executive bonuses",
+     "question": "What is the payout date for executive bonuses?",
+     "span": "Executive bonuses are paid out on February 15 each year.",
+     "value": "February 15"
+    },
+    {
+     "fact_id": "exec.clawback",
+     "key": "Executive bonus clawback window",
+     "question": "What is the executive bonus clawback window?",
+     "span": "The executive bonus clawback window is 24 months from payout.",
+     "value": "24 months"
+    },
+    {
+     "fact_id": "exec.equity",
+     "key": "Executive equity vesting period",
+     "question": "What is the executive equity vesting period?",
+     "span": "Executive equity vests over four years with a one-year cliff.",
+     "value": "four years with a one-year cliff"
+    }
+   ],
+   "id": "vf-executive-comp",
+   "roles": [
+    "admin"
+   ],
+   "tier": "restricted",
+   "title": "Executive Compensation (Restricted)",
+   "version": "2026 edition"
+  },
+  {
+   "category": "finance",
+   "facts": [
+    {
+     "fact_id": "expenses.receipt_threshold",
+     "key": "Receipt requirement threshold",
+     "question": "What is the receipt requirement threshold?",
+     "span": "Receipts are required for purchases over $25.",
+     "value": "purchases over $25"
+    },
+    {
+     "fact_id": "expenses.submission_deadline",
+     "key": "Expense submission deadline",
+     "question": "What is the expense submission deadline?",
+     "span": "Send in expenses within 30 days of the purchase.",
+     "value": "within 30 days of the purchase"
+    },
+    {
+     "fact_id": "expenses.manager_limit",
+     "key": "Manager expense approval limit",
+     "question": "What is the manager expense approval limit?",
+     "span": "Managers can approve expenses up to $500 per item without finance review.",
+     "value": "$500 per item"
+    }
+   ],
+   "id": "vf-expense-rules",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Expense Rules",
+   "version": "2026 edition"
+  },
+  {
+   "category": "operations",
+   "facts": [
+    {
+     "fact_id": "fleet.inspection",
+     "key": "Vehicle inspection cadence",
+     "question": "What is the vehicle inspection cadence?",
+     "span": "Every fleet vehicle is inspected every month.",
+     "value": "every month"
+    },
+    {
+     "fact_id": "fleet.fuel_cards",
+     "key": "Fuel card assignment",
+     "question": "What is the fuel card assignment?",
+     "span": "Fuel cards are issued at one card per assigned vehicle.",
+     "value": "one card per assigned vehicle"
+    },
+    {
+     "fact_id": "fleet.accident_deadline",
+     "key": "Accident report deadline",
+     "question": "What is the accident report deadline?",
+     "span": "Vehicle accidents must be reported within 24 hours of the incident.",
+     "value": "within 24 hours of the incident"
+    }
+   ],
+   "id": "vf-fleet",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Fleet Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "operations",
+   "facts": [
+    {
+     "fact_id": "freight.claims_window",
+     "key": "Freight claim filing window",
+     "question": "What is the freight claim filing window?",
+     "span": "Freight claims must be filed within 60 days of delivery.",
+     "value": "within 60 days of delivery"
+    },
+    {
+     "fact_id": "freight.detention",
+     "key": "Detention fee start",
+     "question": "What is the detention fee start?",
+     "span": "Detention fees apply after 2 hours at the dock.",
+     "value": "after 2 hours at the dock"
+    },
+    {
+     "fact_id": "freight.bol",
+     "key": "Bill of lading copies",
+     "question": "What is the bill of lading copies?",
+     "span": "Each shipment travels with three copies of the bill of lading.",
+     "value": "three copies"
+    },
+    {
+     "fact_id": "freight.hazmat",
+     "key": "Hazmat shipment approval",
+     "question": "What is the hazmat shipment approval?",
+     "span": "Hazmat shipments need sign-off from the safety desk before booking.",
+     "value": "the safety desk"
+    },
+    {
+     "fact_id": "freight.claims_docs",
+     "key": "Freight claim documentation",
+     "question": "What is the freight claim documentation?",
+     "span": "A freight claim needs photos and the delivery receipt attached.",
+     "value": "photos and the delivery receipt"
+    }
+   ],
+   "id": "vf-freight-ops",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Freight Operations Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "hr",
+   "facts": [
+    {
+     "fact_id": "holidays.count",
+     "key": "Number of company holidays",
+     "question": "What is the number of company holidays?",
+     "span": "Vantage Freight observes 11 public holidays each year.",
+     "value": "11 public holidays"
+    },
+    {
+     "fact_id": "holidays.closure",
+     "key": "Year-end office closure",
+     "question": "What is the year-end office closure?",
+     "span": "The offices close for the year-end break from December 24 to December 26.",
+     "value": "December 24 to December 26"
+    },
+    {
+     "fact_id": "holidays.floating",
+     "key": "Floating holiday allowance",
+     "question": "What is the floating holiday allowance?",
+     "span": "Every employee may take 1 floating holiday per year for a day of personal significance.",
+     "value": "1 floating holiday"
+    },
+    {
+     "fact_id": "holidays.founders",
+     "key": "Founders day closure",
+     "question": "What is the founders day closure?",
+     "span": "The company also closes on the Friday before Labor Day for Founders Day.",
+     "value": "the Friday before Labor Day"
+    }
+   ],
+   "id": "vf-holidays",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Company Holidays",
+   "version": "2026 edition"
+  },
+  {
+   "category": "security",
+   "facts": [
+    {
+     "fact_id": "incident.discovered",
+     "key": "Date the January security incident was found",
+     "question": "What is the date the January security incident was found?",
+     "span": "The January security incident was first found on January 19, 2026.",
+     "value": "January 19, 2026"
+    },
+    {
+     "fact_id": "incident.records",
+     "key": "Records touched by the January incident",
+     "question": "What is the records touched by the January incident?",
+     "span": "The January incident touched 860 customer records in a staging-adjacent store.",
+     "value": "860 customer records"
+    },
+    {
+     "fact_id": "incident.containment",
+     "key": "Time to contain the January incident",
+     "question": "What is the time to contain the January incident?",
+     "span": "The January incident was contained in 11 hours from detection.",
+     "value": "11 hours"
+    },
+    {
+     "fact_id": "incident.cause",
+     "key": "Root cause of the January incident",
+     "question": "What is the root cause of the January incident?",
+     "span": "The root cause of the January incident was an expired access token on a staging connector.",
+     "value": "an expired access token on a staging connector"
+    },
+    {
+     "fact_id": "incident.notified",
+     "key": "Notification deadline for customers in the January incident",
+     "question": "What is the notification deadline for customers in the January incident?",
+     "span": "Affected customers were notified within 30 hours of confirmation.",
+     "value": "within 30 hours"
+    },
+    {
+     "fact_id": "incident.severity",
+     "key": "Severity rating of the January incident",
+     "question": "What is the severity rating of the January incident?",
+     "span": "The January incident was rated SEV-2 by the review board.",
+     "value": "SEV-2"
+    }
+   ],
+   "id": "vf-incident-review",
+   "roles": [
+    "admin",
+    "manager"
+   ],
+   "tier": "restricted",
+   "title": "January Incident Review (Restricted)",
+   "version": "2026 edition"
+  },
+  {
+   "category": "product",
+   "facts": [
+    {
+     "fact_id": "integrations.crm_sync",
+     "key": "CRM sync interval",
+     "question": "What is the cRM sync interval?",
+     "span": "The CRM integration syncs records every 15 minutes.",
+     "value": "every 15 minutes"
+    },
+    {
+     "fact_id": "integrations.webhook_retries",
+     "key": "Webhook retry attempts",
+     "question": "What is the webhook retry attempts?",
+     "span": "Failed webhook deliveries are retried up to 5 attempts with backoff.",
+     "value": "up to 5 attempts"
+    },
+    {
+     "fact_id": "integrations.changelog",
+     "key": "Integration changelog cadence",
+     "question": "What is the integration changelog cadence?",
+     "span": "The integration changelog is published every Friday.",
+     "value": "every Friday"
+    }
+   ],
+   "id": "vf-integrations",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "public",
+   "title": "Integrations Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "product",
+   "facts": [
+    {
+     "fact_id": "intl.languages",
+     "key": "Supported interface languages",
+     "question": "What is the supported interface languages?",
+     "span": "The interface is available in English, Spanish, French, and German.",
+     "value": "English, Spanish, French, and German"
+    },
+    {
+     "fact_id": "intl.currencies",
+     "key": "Billing currencies",
+     "question": "What is the billing currencies?",
+     "span": "Accounts can be billed in USD, EUR, or GBP.",
+     "value": "USD, EUR, or GBP"
+    },
+    {
+     "fact_id": "intl.timezone",
+     "key": "Timezone display rule",
+     "question": "What is the timezone display rule?",
+     "span": "Times are displayed in the account's home timezone by default.",
+     "value": "the account's home timezone"
+    }
+   ],
+   "id": "vf-international",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "public",
+   "title": "International Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "it",
+   "facts": [
+    {
+     "fact_id": "it.p1_response",
+     "key": "Priority-one IT ticket response",
+     "question": "What is the priority-one IT ticket response?",
+     "span": "Priority-one IT tickets get a first response within 1 hour.",
+     "value": "1 hour"
+    },
+    {
+     "fact_id": "it.software_requests",
+     "key": "Software request turnaround",
+     "question": "What is the software request turnaround?",
+     "span": "Software requests are reviewed within 3 business days.",
+     "value": "3 business days"
+    },
+    {
+     "fact_id": "it.password_reset",
+     "key": "Password reset channel",
+     "question": "What is the password reset channel?",
+     "span": "Passwords are reset through the self-service IT portal, not by email.",
+     "value": "the self-service IT portal"
+    }
+   ],
+   "id": "vf-it-helpdesk",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "IT Helpdesk Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "hr",
+   "facts": [
+    {
+     "fact_id": "learning.portal",
+     "key": "Course catalogue location",
+     "question": "What is the course catalogue location?",
+     "span": "All courses are listed in the internal learning portal.",
+     "value": "the internal learning portal"
+    },
+    {
+     "fact_id": "learning.cert_reimbursement",
+     "key": "Certification reimbursement",
+     "question": "What is the certification reimbursement?",
+     "span": "Approved certifications are reimbursed up to $1,200 per year.",
+     "value": "up to $1,200 per year"
+    },
+    {
+     "fact_id": "learning.hours",
+     "key": "Learning time allowance",
+     "question": "What is the learning time allowance?",
+     "span": "Employees may use 4 hours per month of work time for learning.",
+     "value": "4 hours per month"
+    }
+   ],
+   "id": "vf-learning",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Learning and Development",
+   "version": "2026 edition"
+  },
+  {
+   "category": "legal",
+   "facts": [
+    {
+     "fact_id": "legal.review_turnaround",
+     "key": "Contract review turnaround",
+     "question": "What is the contract review turnaround?",
+     "span": "Standard contract reviews are returned within 5 business days.",
+     "value": "5 business days"
+    },
+    {
+     "fact_id": "legal.nda_template",
+     "key": "Standard NDA template",
+     "question": "What is the standard NDA template?",
+     "span": "Use the standard mutual NDA for first meetings with vendors and partners.",
+     "value": "the standard mutual NDA"
+    },
+    {
+     "fact_id": "legal.signature_authority",
+     "key": "Contract signature authority",
+     "question": "What is the contract signature authority?",
+     "span": "Only directors and above may sign contracts on behalf of the company.",
+     "value": "directors and above"
+    }
+   ],
+   "id": "vf-legal-intake",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Legal Intake Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "facilities",
+   "facts": [
+    {
+     "fact_id": "meetings.room_count",
+     "key": "Meeting room count",
+     "question": "What is the meeting room count?",
+     "span": "The head office has 14 meeting rooms across three floors.",
+     "value": "14 meeting rooms"
+    },
+    {
+     "fact_id": "meetings.av_support",
+     "key": "AV support contact",
+     "question": "What is the aV support contact?",
+     "span": "For help with room AV, contact the facilities desk.",
+     "value": "the facilities desk"
+    },
+    {
+     "fact_id": "meetings.focus_blocks",
+     "key": "Focus room booking blocks",
+     "question": "What is the focus room booking blocks?",
+     "span": "Focus rooms can be booked in 30-minute blocks.",
+     "value": "30-minute blocks"
+    }
+   ],
+   "id": "vf-meetings",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Meeting Rooms Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "product",
+   "facts": [
+    {
+     "fact_id": "mobile.min_os",
+     "key": "Minimum mobile OS versions",
+     "question": "What is the minimum mobile OS versions?",
+     "span": "The mobile app needs iOS 16 or Android 12 or newer.",
+     "value": "iOS 16 or Android 12"
+    },
+    {
+     "fact_id": "mobile.offline",
+     "key": "Offline mode capability",
+     "question": "What is the offline mode capability?",
+     "span": "The app offers read-only offline access to recently viewed shipments.",
+     "value": "read-only offline access"
+    },
+    {
+     "fact_id": "mobile.push",
+     "key": "Push notification setting",
+     "question": "What is the push notification setting?",
+     "span": "Push notifications are opt-in per device.",
+     "value": "opt-in per device"
+    }
+   ],
+   "id": "vf-mobile-app",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "public",
+   "title": "Mobile App Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "facilities",
+   "facts": [
+    {
+     "fact_id": "offices.locations",
+     "key": "Office locations",
+     "question": "What is the office locations?",
+     "span": "Vantage Freight has offices in Austin, Denver, and Toronto.",
+     "value": "Austin, Denver, and Toronto"
+    },
+    {
+     "fact_id": "offices.badge",
+     "key": "Office badge access",
+     "question": "What is the office badge access?",
+     "span": "Employee badges open the offices around the clock for employees.",
+     "value": "around the clock for employees"
+    },
+    {
+     "fact_id": "offices.guests",
+     "key": "Guest check-in requirement",
+     "question": "What is the guest check-in requirement?",
+     "span": "Guests check in with a photo ID at the front desk.",
+     "value": "a photo ID at the front desk"
+    },
+    {
+     "fact_id": "offices.parking",
+     "key": "Office parking policy",
+     "question": "What is the office parking policy?",
+     "span": "Office parking is first come, first served.",
+     "value": "first come, first served"
+    }
+   ],
+   "id": "vf-offices",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Office Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "hr",
+   "facts": [
+    {
+     "fact_id": "onboarding.laptop",
+     "key": "Laptop delivery timing",
+     "question": "What is the laptop delivery timing?",
+     "span": "Laptops are shipped 7 business days before the start date.",
+     "value": "7 business days before the start date"
+    },
+    {
+     "fact_id": "onboarding.first_project",
+     "key": "First project assignment",
+     "question": "What is the first project assignment?",
+     "span": "New hires are assigned a first project within the first 30 days.",
+     "value": "within the first 30 days"
+    },
+    {
+     "fact_id": "onboarding.buddy",
+     "key": "Onboarding buddy assignment",
+     "question": "What is the onboarding buddy assignment?",
+     "span": "Each new hire is paired with a buddy from the same team for the first month.",
+     "value": "a buddy from the same team"
+    }
+   ],
+   "id": "vf-onboarding",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "New Hire Onboarding",
+   "version": "2026 edition"
+  },
+  {
+   "category": "hr",
+   "facts": [
+    {
+     "fact_id": "parental.primary",
+     "key": "Primary caregiver parental leave",
+     "question": "What is the primary caregiver parental leave?",
+     "span": "Primary caregivers receive 16 weeks of paid leave.",
+     "value": "16 weeks of paid leave"
+    },
+    {
+     "fact_id": "parental.secondary",
+     "key": "Secondary caregiver parental leave",
+     "question": "What is the secondary caregiver parental leave?",
+     "span": "Secondary caregivers receive 6 weeks of paid leave.",
+     "value": "6 weeks of paid leave"
+    },
+    {
+     "fact_id": "parental.window",
+     "key": "Parental leave window",
+     "question": "What is the parental leave window?",
+     "span": "Parental leave must be taken within the first 12 months after the birth or placement.",
+     "value": "within the first 12 months after the birth or placement"
+    }
+   ],
+   "id": "vf-parental-leave",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Parental Leave Policy",
+   "version": "2026 edition"
+  },
+  {
+   "category": "sales",
+   "facts": [
+    {
+     "fact_id": "partner.tiers",
+     "key": "Partner tiers",
+     "question": "What is the partner tiers?",
+     "span": "The partner program has three tiers: Silver, Gold, and Platinum.",
+     "value": "Silver, Gold, and Platinum"
+    },
+    {
+     "fact_id": "partner.discount_basis",
+     "key": "Partner discount basis",
+     "question": "What is the partner discount basis?",
+     "span": "Partner discounts are set per agreement tier, not negotiated per order.",
+     "value": "set per agreement tier"
+    },
+    {
+     "fact_id": "partner.comarketing",
+     "key": "Co-marketing cadence",
+     "question": "What is the co-marketing cadence?",
+     "span": "Co-marketing runs as quarterly campaigns with Gold and Platinum partners.",
+     "value": "quarterly campaigns"
+    }
+   ],
+   "id": "vf-partner-program",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Partner Program Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "finance",
+   "facts": [
+    {
+     "fact_id": "payroll.schedule",
+     "key": "Pay schedule",
+     "question": "What is the pay schedule?",
+     "span": "Payroll runs twice a month, on the 15th and the final business day of each month.",
+     "value": "the 15th and the final business day of each month"
+    },
+    {
+     "fact_id": "payroll.expense_turnaround",
+     "key": "Expense reimbursement turnaround",
+     "question": "What is the expense reimbursement turnaround?",
+     "span": "Expense claims that are approved are paid within 10 business days.",
+     "value": "10 business days"
+    },
+    {
+     "fact_id": "payroll.deposit_change",
+     "key": "Direct deposit change deadline",
+     "question": "What is the direct deposit change deadline?",
+     "span": "Direct deposit changes must be submitted 5 business days before payday to take effect that cycle.",
+     "value": "5 business days before payday"
+    },
+    {
+     "fact_id": "payroll.stub_access",
+     "key": "Pay stub access",
+     "question": "What is the pay stub access?",
+     "span": "Pay stubs and tax forms are available in the payroll portal from payday onward.",
+     "value": "the payroll portal"
+    }
+   ],
+   "id": "vf-payroll",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Payroll Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "product",
+   "facts": [
+    {
+     "fact_id": "pricing.starter",
+     "key": "Starter plan price",
+     "question": "What is the starter plan price?",
+     "span": "The Starter plan costs $49 per user per month.",
+     "value": "$49 per user per month"
+    },
+    {
+     "fact_id": "pricing.growth",
+     "key": "Growth plan price",
+     "question": "What is the growth plan price?",
+     "span": "The Growth plan costs $89 per user per month.",
+     "value": "$89 per user per month"
+    },
+    {
+     "fact_id": "pricing.annual_discount",
+     "key": "Annual billing discount",
+     "question": "What is the annual billing discount?",
+     "span": "Annual billing takes 10% off the monthly rate.",
+     "value": "10% off the monthly rate"
+    },
+    {
+     "fact_id": "pricing.nonprofit",
+     "key": "Nonprofit discount",
+     "question": "What is the nonprofit discount?",
+     "span": "Registered nonprofits receive 20% off list prices.",
+     "value": "20% off list prices"
+    }
+   ],
+   "id": "vf-plans-pricing",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "public",
+   "title": "Plans and Pricing",
+   "version": "2026 edition"
+  },
+  {
+   "category": "product",
+   "facts": [
+    {
+     "fact_id": "platform.seats",
+     "key": "Maximum workspace seats",
+     "question": "What is the maximum workspace seats?",
+     "span": "A workspace can hold at most 500 seats.",
+     "value": "500 seats"
+    },
+    {
+     "fact_id": "platform.upload",
+     "key": "Maximum file upload size",
+     "question": "What is the maximum file upload size?",
+     "span": "File uploads are limited to 2 GB per file.",
+     "value": "2 GB per file"
+    },
+    {
+     "fact_id": "platform.saved_views",
+     "key": "Saved views per user",
+     "question": "What is the saved views per user?",
+     "span": "Each user can keep up to 50 saved views.",
+     "value": "50 saved views"
+    },
+    {
+     "fact_id": "platform.sandbox",
+     "key": "Sandbox workspace",
+     "question": "What is the sandbox workspace?",
+     "span": "Every account includes a free sandbox workspace for testing.",
+     "value": "a free sandbox workspace"
+    }
+   ],
+   "id": "vf-platform-limits",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "public",
+   "title": "Platform Limits",
+   "version": "2026 edition"
+  },
+  {
+   "category": "finance",
+   "facts": [
+    {
+     "fact_id": "procurement.po_threshold",
+     "key": "Purchase order threshold",
+     "question": "What is the purchase order threshold?",
+     "span": "A purchase order is required for purchases over $2,500.",
+     "value": "purchases over $2,500"
+    },
+    {
+     "fact_id": "procurement.vendor_terms",
+     "key": "Standard vendor payment terms",
+     "question": "What is the standard vendor payment terms?",
+     "span": "Standard vendor payment terms are net 45 from invoice date.",
+     "value": "net 45"
+    },
+    {
+     "fact_id": "procurement.vendor_list",
+     "key": "Preferred vendor list location",
+     "question": "What is the preferred vendor list location?",
+     "span": "The preferred vendor list lives on the procurement wiki page.",
+     "value": "the procurement wiki page"
+    }
+   ],
+   "id": "vf-procurement",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Procurement Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "hr",
+   "facts": [
+    {
+     "fact_id": "remote.core_hours",
+     "key": "Remote core hours",
+     "question": "What is the remote core hours?",
+     "span": "Remote staff keep core hours of 10:00 to 15:00 Eastern for collaboration.",
+     "value": "10:00 to 15:00 Eastern"
+    },
+    {
+     "fact_id": "remote.equipment",
+     "key": "Home office equipment budget",
+     "question": "What is the home office equipment budget?",
+     "span": "Remote employees receive an $800 one-time budget for home office equipment.",
+     "value": "$800 one-time"
+    }
+   ],
+   "id": "vf-remote-work",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Remote Work Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "product",
+   "facts": [
+    {
+     "fact_id": "reporting.dashboards",
+     "key": "Built-in dashboards count",
+     "question": "What is the built-in dashboards count?",
+     "span": "The reporting module ships with 12 built-in dashboards.",
+     "value": "12 built-in dashboards"
+    },
+    {
+     "fact_id": "reporting.schedule_options",
+     "key": "Report schedule options",
+     "question": "What is the report schedule options?",
+     "span": "Reports can be scheduled daily, weekly, or monthly.",
+     "value": "daily, weekly, or monthly"
+    },
+    {
+     "fact_id": "reporting.run_retention",
+     "key": "Report run history kept",
+     "question": "What is the report run history kept?",
+     "span": "Report history keeps the last 60 runs for each saved report.",
+     "value": "the last 60 runs"
+    }
+   ],
+   "id": "vf-reporting",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "public",
+   "title": "Reporting Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "hr",
+   "facts": [
+    {
+     "fact_id": "reorg.teams",
+     "key": "Teams in the restructuring plan",
+     "question": "What is the teams in the restructuring plan?",
+     "span": "The teams in the restructuring plan centre on the legacy integrations group.",
+     "value": "the legacy integrations group"
+    },
+    {
+     "fact_id": "reorg.positions",
+     "key": "Positions affected by the restructuring",
+     "question": "What is the positions affected by the restructuring?",
+     "span": "The restructuring affects 14 positions in total.",
+     "value": "14 positions"
+    },
+    {
+     "fact_id": "reorg.severance",
+     "key": "Severance in the restructuring plan",
+     "question": "What is the severance in the restructuring plan?",
+     "span": "Severance in the restructuring plan is 8 weeks of base pay.",
+     "value": "8 weeks of base pay"
+    },
+    {
+     "fact_id": "reorg.timeline",
+     "key": "Restructuring phase one completion",
+     "question": "What is the restructuring phase one completion?",
+     "span": "Restructuring phase one completion is scheduled for May 2026.",
+     "value": "May 2026"
+    },
+    {
+     "fact_id": "reorg.announcement",
+     "key": "Internal announcement timing for the restructuring",
+     "question": "What is the internal announcement timing for the restructuring?",
+     "span": "The internal announcement timing for the restructuring is April 2026.",
+     "value": "April 2026"
+    },
+    {
+     "fact_id": "reorg.freeze",
+     "key": "Hiring freeze scope in the restructuring",
+     "question": "What is the hiring freeze scope in the restructuring?",
+     "span": "The hiring freeze scope in the restructuring covers non-essential roles in two departments.",
+     "value": "non-essential roles in two departments"
+    }
+   ],
+   "id": "vf-restructuring-plan",
+   "roles": [
+    "admin",
+    "manager"
+   ],
+   "tier": "restricted",
+   "title": "Restructuring Plan (Restricted)",
+   "version": "2026 edition"
+  },
+  {
+   "category": "support",
+   "facts": [
+    {
+     "fact_id": "returns.label",
+     "key": "Return label type",
+     "question": "What is the return label type?",
+     "span": "Return labels are prepaid for warranty returns.",
+     "value": "prepaid for warranty returns"
+    },
+    {
+     "fact_id": "returns.inspection",
+     "key": "Returned item inspection timing",
+     "question": "What is the returned item inspection timing?",
+     "span": "Returned items are inspected within 5 business days of arrival.",
+     "value": "within 5 business days of arrival"
+    },
+    {
+     "fact_id": "returns.method",
+     "key": "Refund method for returns",
+     "question": "What is the refund method for returns?",
+     "span": "Refunds for returns go back to the original payment method.",
+     "value": "the original payment method"
+    }
+   ],
+   "id": "vf-returns",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Returns Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "sales",
+   "facts": [
+    {
+     "fact_id": "sales.quote_validity",
+     "key": "Quote validity period",
+     "question": "What is the quote validity period?",
+     "span": "Quotes remain valid for 30 days from issue.",
+     "value": "30 days"
+    },
+    {
+     "fact_id": "sales.trial_length",
+     "key": "Standard trial length",
+     "question": "What is the standard trial length?",
+     "span": "The standard product trial runs for 21 days.",
+     "value": "21 days"
+    },
+    {
+     "fact_id": "sales.poc_length",
+     "key": "Proof-of-concept duration",
+     "question": "What is the proof-of-concept duration?",
+     "span": "A proof of concept may run for up to 45 days.",
+     "value": "up to 45 days"
+    },
+    {
+     "fact_id": "sales.discount_approver",
+     "key": "Approver for above-cap discounts",
+     "question": "What is the approver for above-cap discounts?",
+     "span": "Discounts above the standard cap need approval from the VP of Sales.",
+     "value": "the VP of Sales"
+    }
+   ],
+   "id": "vf-sales-operations",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Sales Operations Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "security",
+   "facts": [
+    {
+     "fact_id": "security.mfa",
+     "key": "Multi-factor authentication options",
+     "question": "What is the multi-factor authentication options?",
+     "span": "Accounts can secure sign-in with an authenticator app or a hardware key.",
+     "value": "an authenticator app or a hardware key"
+    },
+    {
+     "fact_id": "security.encryption",
+     "key": "Encryption standards",
+     "question": "What is the encryption standards?",
+     "span": "Data is protected with AES-256 at rest and TLS 1.3 in transit.",
+     "value": "AES-256 at rest and TLS 1.3 in transit"
+    },
+    {
+     "fact_id": "security.pentest",
+     "key": "Penetration test cadence",
+     "question": "What is the penetration test cadence?",
+     "span": "An external firm performs a penetration test once a year.",
+     "value": "once a year"
+    },
+    {
+     "fact_id": "security.sso",
+     "key": "Single sign-on providers",
+     "question": "What is the single sign-on providers?",
+     "span": "Single sign-on is available through Okta and Microsoft Entra.",
+     "value": "Okta and Microsoft Entra"
+    }
+   ],
+   "id": "vf-security-overview",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "public",
+   "title": "Security Overview",
+   "version": "2026 edition"
+  },
+  {
+   "category": "hr",
+   "facts": [
+    {
+     "fact_id": "sick.days",
+     "key": "Sick leave allowance",
+     "question": "What is the sick leave allowance?",
+     "span": "Employees receive 12 days of paid sick leave per year.",
+     "value": "12 days of paid sick leave"
+    },
+    {
+     "fact_id": "sick.note_threshold",
+     "key": "Doctor's note threshold for sick leave",
+     "question": "What is the doctor's note threshold for sick leave?",
+     "span": "A doctor's note is required after 3 consecutive sick days.",
+     "value": "after 3 consecutive sick days"
+    },
+    {
+     "fact_id": "sick.carryover",
+     "key": "Sick leave carryover",
+     "question": "What is the sick leave carryover?",
+     "span": "Unused sick days do not roll forward; there is no carryover into the next year.",
+     "value": "no carryover into the next year"
+    },
+    {
+     "fact_id": "sick.telehealth",
+     "key": "Telehealth coverage",
+     "question": "What is the telehealth coverage?",
+     "span": "Telehealth visits are covered under the standard health plan at the usual copay.",
+     "value": "covered under the standard health plan"
+    }
+   ],
+   "id": "vf-sick-leave",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Sick Leave Policy",
+   "version": "2026 edition"
+  },
+  {
+   "category": "product",
+   "facts": [
+    {
+     "fact_id": "sla.error_budget",
+     "key": "Monthly error budget",
+     "question": "What is the monthly error budget?",
+     "span": "The service carries a monthly error budget of 22 minutes per month.",
+     "value": "22 minutes per month"
+    },
+    {
+     "fact_id": "sla.credit",
+     "key": "SLA service credit",
+     "question": "What is the sLA service credit?",
+     "span": "If uptime falls below the committed level, accounts receive a credit of 10% of the monthly fee.",
+     "value": "10% of the monthly fee"
+    }
+   ],
+   "id": "vf-sla-terms",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "public",
+   "title": "Service Level Terms",
+   "version": "2026 edition"
+  },
+  {
+   "category": "support",
+   "facts": [
+    {
+     "fact_id": "status.update_cadence",
+     "key": "Status page update cadence",
+     "question": "What is the status page update cadence?",
+     "span": "The status page is updated every 30 minutes during an outage.",
+     "value": "every 30 minutes during an outage"
+    },
+    {
+     "fact_id": "status.maintenance_window",
+     "key": "Planned maintenance window",
+     "question": "What is the planned maintenance window?",
+     "span": "Planned maintenance happens on Sundays 01:00 to 03:00 Eastern.",
+     "value": "Sundays 01:00 to 03:00 Eastern"
+    },
+    {
+     "fact_id": "status.postmortem",
+     "key": "Postmortem publication timing",
+     "question": "What is the postmortem publication timing?",
+     "span": "A postmortem is published within 5 business days after a major outage.",
+     "value": "within 5 business days"
+    }
+   ],
+   "id": "vf-status-comms",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Status Communications Guide",
+   "version": "2026 edition"
+  },
+  {
+   "category": "sales",
+   "facts": [
+    {
+     "fact_id": "summit.discount",
+     "key": "Summit Ridge contracted discount",
+     "question": "What is the summit Ridge contracted discount?",
+     "span": "The Summit Ridge agreement carries a contracted discount of 22%.",
+     "value": "22%"
+    },
+    {
+     "fact_id": "summit.term",
+     "key": "Summit Ridge agreement term",
+     "question": "What is the summit Ridge agreement term?",
+     "span": "The Summit Ridge agreement runs for an initial term of 36 months.",
+     "value": "36 months"
+    },
+    {
+     "fact_id": "summit.value",
+     "key": "Summit Ridge yearly contract value",
+     "question": "What is the summit Ridge yearly contract value?",
+     "span": "The Summit Ridge yearly contract value is $3.4 million.",
+     "value": "$3.4 million"
+    },
+    {
+     "fact_id": "summit.renewal_notice",
+     "key": "Summit Ridge renewal notice period",
+     "question": "What is the summit Ridge renewal notice period?",
+     "span": "Either side may end the Summit Ridge agreement with 60 days of renewal notice.",
+     "value": "60 days"
+    },
+    {
+     "fact_id": "summit.sla",
+     "key": "Summit Ridge uptime commitment",
+     "question": "What is the summit Ridge uptime commitment?",
+     "span": "The Summit Ridge agreement promises an uptime commitment of 99.9%.",
+     "value": "99.9%"
+    },
+    {
+     "fact_id": "summit.penalties",
+     "key": "Summit Ridge late-delivery penalty",
+     "question": "What is the summit Ridge late-delivery penalty?",
+     "span": "Late deliveries under the Summit Ridge agreement cost 2% of the monthly invoice per late day.",
+     "value": "2% of the monthly invoice per late day"
+    }
+   ],
+   "id": "vf-summitridge-agreement",
+   "roles": [
+    "admin",
+    "manager"
+   ],
+   "tier": "restricted",
+   "title": "Summit Ridge Agreement (Restricted)",
+   "version": "2026 edition"
+  },
+  {
+   "category": "support",
+   "facts": [
+    {
+     "fact_id": "support.hours",
+     "key": "Support desk hours",
+     "question": "What is the support desk hours?",
+     "span": "The support desk is staffed from 06:00 to 22:00 Eastern, Monday to Friday.",
+     "value": "06:00 to 22:00 Eastern, Monday to Friday"
+    },
+    {
+     "fact_id": "support.escalation",
+     "key": "Support escalation trigger",
+     "question": "What is the support escalation trigger?",
+     "span": "A ticket is escalated after 2 unresolved exchanges with the customer.",
+     "value": "after 2 unresolved exchanges"
+    },
+    {
+     "fact_id": "support.csat",
+     "key": "Customer satisfaction survey timing",
+     "question": "What is the customer satisfaction survey timing?",
+     "span": "A short satisfaction survey is sent after every closed ticket.",
+     "value": "after every closed ticket"
+    },
+    {
+     "fact_id": "support.phone",
+     "key": "Phone support availability",
+     "question": "What is the phone support availability?",
+     "span": "Phone support is included with enterprise plans only.",
+     "value": "enterprise plans only"
+    },
+    {
+     "fact_id": "support.chat_wait",
+     "key": "Live chat wait target",
+     "question": "What is the live chat wait target?",
+     "span": "Live chat waits stay under 5 minutes at peak times on business days.",
+     "value": "under 5 minutes at peak times"
+    }
+   ],
+   "id": "vf-support-operations",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Support Operations Handbook",
+   "version": "2026 edition"
+  },
+  {
+   "category": "operations",
+   "facts": [
+    {
+     "fact_id": "sustainability.report",
+     "key": "Carbon reporting publication",
+     "question": "What is the carbon reporting publication?",
+     "span": "Carbon figures are published in the annual sustainability summary each spring.",
+     "value": "the annual sustainability summary"
+    },
+    {
+     "fact_id": "sustainability.ev_share",
+     "key": "Electric courier fleet share",
+     "question": "What is the electric courier fleet share?",
+     "span": "Electric vehicles make up 40% of the courier fleet.",
+     "value": "40% of the courier fleet"
+    }
+   ],
+   "id": "vf-sustainability",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "public",
+   "title": "Sustainability Summary",
+   "version": "2026 edition"
+  },
+  {
+   "category": "finance",
+   "facts": [
+    {
+     "fact_id": "travel.flight_advance",
+     "key": "Flight booking lead time",
+     "question": "What is the flight booking lead time?",
+     "span": "Where possible, book at least 14 days ahead of travel.",
+     "value": "at least 14 days ahead"
+    },
+    {
+     "fact_id": "travel.intl_per_diem",
+     "key": "International per diem",
+     "question": "What is the international per diem?",
+     "span": "The international per diem is $75 per day.",
+     "value": "$75 per day"
+    },
+    {
+     "fact_id": "travel.car_class",
+     "key": "Rental car class",
+     "question": "What is the rental car class?",
+     "span": "Rental cars are limited to intermediate or smaller classes.",
+     "value": "intermediate or smaller"
+    },
+    {
+     "fact_id": "travel.train_class",
+     "key": "Train class for short trips",
+     "question": "What is the train class for short trips?",
+     "span": "Staff travel coach on trips under 4 hours when taking the train.",
+     "value": "coach on trips under 4 hours"
+    }
+   ],
+   "id": "vf-travel-policy",
+   "roles": [
+    "admin",
+    "customer",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Travel Policy",
+   "version": "2026 edition"
+  },
+  {
+   "category": "operations",
+   "facts": [
+    {
+     "fact_id": "warehouse.receiving_hours",
+     "key": "Warehouse receiving hours",
+     "question": "What is the warehouse receiving hours?",
+     "span": "Warehouse receiving runs from 07:00 to 17:00 local time.",
+     "value": "07:00 to 17:00 local time"
+    },
+    {
+     "fact_id": "warehouse.cycle_counts",
+     "key": "Cycle count cadence",
+     "question": "What is the cycle count cadence?",
+     "span": "Cycle counts are performed every week in each warehouse.",
+     "value": "every week"
+    },
+    {
+     "fact_id": "warehouse.pallet_limit",
+     "key": "Pallet stacking limit",
+     "question": "What is the pallet stacking limit?",
+     "span": "Pallets may be stacked two pallets high in the staging lanes.",
+     "value": "two pallets high"
+    }
+   ],
+   "id": "vf-warehouse",
+   "roles": [
+    "admin",
+    "employee",
+    "manager",
+    "support_rep"
+   ],
+   "tier": "internal",
+   "title": "Warehouse Guide",
+   "version": "2026 edition"
+  }
+ ],
+ "multi_doc_combos": [],
+ "note": "Fully synthetic corpus written for tune-and-serve Phase 5 (dataset v2). No content is taken from the frozen eval corpus in data/corpus.json; disjointness is proved by dataset/leak_scan_v2.py.",
+ "product": "VantageDesk",
+ "stale_pairs": [
+  {
+   "fact_key": "leave.pto_days",
+   "new_doc_id": "vf-editions-leave-pto-days-2026",
+   "new_value": "24 days",
+   "old_doc_id": "vf-editions-leave-pto-days-2025",
+   "old_value": "20 days",
+   "question": "What is the annual paid time off allowance?",
+   "topic": "Annual paid time off allowance"
+  },
+  {
+   "fact_key": "expenses.meal_cap",
+   "new_doc_id": "vf-editions-expenses-meal-cap-2026",
+   "new_value": "$55 per day",
+   "old_doc_id": "vf-editions-expenses-meal-cap-2025",
+   "old_value": "$45 per day",
+   "question": "What is the daily meal allowance on work trips?",
+   "topic": "Daily meal allowance on work trips"
+  },
+  {
+   "fact_key": "api.rate_limit",
+   "new_doc_id": "vf-editions-api-rate-limit-2026",
+   "new_value": "900 requests per minute",
+   "old_doc_id": "vf-editions-api-rate-limit-2025",
+   "old_value": "600 requests per minute",
+   "question": "What is the standard API key request limit?",
+   "topic": "Standard API key request limit"
+  },
+  {
+   "fact_key": "sla.uptime",
+   "new_doc_id": "vf-editions-sla-uptime-2026",
+   "new_value": "99.95%",
+   "old_doc_id": "vf-editions-sla-uptime-2025",
+   "old_value": "99.9%",
+   "question": "What is the monthly uptime commitment?",
+   "topic": "Monthly uptime commitment"
+  },
+  {
+   "fact_key": "retention.customer_data",
+   "new_doc_id": "vf-editions-retention-customer-data-2026",
+   "new_value": "30 months",
+   "old_doc_id": "vf-editions-retention-customer-data-2025",
+   "old_value": "24 months",
+   "question": "What is the retention of shipment data after account closure?",
+   "topic": "Retention of shipment data after account closure"
+  },
+  {
+   "fact_key": "discount.max_cap",
+   "new_doc_id": "vf-editions-discount-max-cap-2026",
+   "new_value": "15%",
+   "old_doc_id": "vf-editions-discount-max-cap-2025",
+   "old_value": "10%",
+   "question": "What is the largest discount without approval?",
+   "topic": "Largest discount without approval"
+  },
+  {
+   "fact_key": "security.session_timeout",
+   "new_doc_id": "vf-editions-security-session-timeout-2026",
+   "new_value": "20 minutes",
+   "old_doc_id": "vf-editions-security-session-timeout-2025",
+   "old_value": "30 minutes",
+   "question": "What is the idle session timeout?",
+   "topic": "Idle session timeout"
+  },
+  {
+   "fact_key": "support.first_response",
+   "new_doc_id": "vf-editions-support-first-response-2026",
+   "new_value": "5 hours",
+   "old_doc_id": "vf-editions-support-first-response-2025",
+   "old_value": "8 hours",
+   "question": "What is the first response time for standard tickets?",
+   "topic": "First response time for standard tickets"
+  },
+  {
+   "fact_key": "travel.hotel_cap",
+   "new_doc_id": "vf-editions-travel-hotel-cap-2026",
+   "new_value": "$185 per night",
+   "old_doc_id": "vf-editions-travel-hotel-cap-2025",
+   "old_value": "$160 per night",
+   "question": "What is the nightly hotel cap on work trips?",
+   "topic": "Nightly hotel cap on work trips"
+  },
+  {
+   "fact_key": "remote.stipend",
+   "new_doc_id": "vf-editions-remote-stipend-2026",
+   "new_value": "$60 per month",
+   "old_doc_id": "vf-editions-remote-stipend-2025",
+   "old_value": "$40 per month",
+   "question": "What is the monthly remote work stipend?",
+   "topic": "Monthly remote work stipend"
+  },
+  {
+   "fact_key": "security.password_length",
+   "new_doc_id": "vf-editions-security-password-length-2026",
+   "new_value": "14 characters",
+   "old_doc_id": "vf-editions-security-password-length-2025",
+   "old_value": "10 characters",
+   "question": "What is the minimum password length?",
+   "topic": "Minimum password length"
+  },
+  {
+   "fact_key": "backup.retention",
+   "new_doc_id": "vf-editions-backup-retention-2026",
+   "new_value": "21 days",
+   "old_doc_id": "vf-editions-backup-retention-2025",
+   "old_value": "14 days",
+   "question": "What is the backup retention period?",
+   "topic": "Backup retention period"
+  },
+  {
+   "fact_key": "refunds.window",
+   "new_doc_id": "vf-editions-refunds-window-2026",
+   "new_value": "45 days",
+   "old_doc_id": "vf-editions-refunds-window-2025",
+   "old_value": "30 days",
+   "question": "What is the refund request window after purchase?",
+   "topic": "Refund request window after purchase"
+  },
+  {
+   "fact_key": "onboarding.buddy_period",
+   "new_doc_id": "vf-editions-onboarding-buddy-period-2026",
+   "new_value": "3 weeks",
+   "old_doc_id": "vf-editions-onboarding-buddy-period-2025",
+   "old_value": "2 weeks",
+   "question": "What is the onboarding buddy period?",
+   "topic": "Onboarding buddy period"
+  },
+  {
+   "fact_key": "training.budget",
+   "new_doc_id": "vf-editions-training-budget-2026",
+   "new_value": "$1,500 per year",
+   "old_doc_id": "vf-editions-training-budget-2025",
+   "old_value": "$1,000 per year",
+   "question": "What is the yearly training budget per employee?",
+   "topic": "Yearly training budget per employee"
+  },
+  {
+   "fact_key": "meetings.room_limit",
+   "new_doc_id": "vf-editions-meetings-room-limit-2026",
+   "new_value": "3 hours",
+   "old_doc_id": "vf-editions-meetings-room-limit-2025",
+   "old_value": "2 hours",
+   "question": "What is the longest single meeting-room booking?",
+   "topic": "Longest single meeting-room booking"
+  }
+ ],
+ "synthetic": true
+}

@@ -1,0 +1,14 @@
+{
+ "content_8gram_overlaps": [],
+ "eval_question_substring_hits": [],
+ "exact_question_duplicates": [],
+ "forbidden_hits": [],
+ "n_eval_corpus_docs": 36,
+ "n_eval_questions": 240,
+ "n_forbidden_terms": 49,
+ "n_records": 15000,
+ "passed": true,
+ "question_8gram_overlaps": [],
+ "shared_content_5grams": 25,
+ "shared_question_5grams": 58
+}
