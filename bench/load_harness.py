@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Load harness for the vLLM benchmark matrix (Phases 1 and 3).
+"""Load harness for the vLLM benchmark matrix (Phases 1, 3 and 7).
 
 =====================================================================
 STATUS: load generation implemented in Phase 1 and executed as a
@@ -10,8 +10,9 @@ phase3_cells(): base vs LoRA-served tuned x {short, long} prompt
 profiles x concurrency {1, 4, 8, 16, 32} = 20 cells, driven on
 Modal by bench/modal_phase3.py. The wider Phase 0 plan matrix
 (FP8 / AWQ / prefix-caching / merged-weights cells) was descoped
-from Phase 3 and remains unrun — no number in this repo comes
-from those configurations.
+from Phase 3; Phase 7 (bench/modal_phase7.py) runs exactly those
+cells — phase7_cells(), shared_prefix_prompts(), and the open-loop
+Poisson traffic driver (run_open_load / summarize_traffic) below.
 =====================================================================
 
 Behaviour: stream chat completions from the vLLM endpoint (SSE),
@@ -313,6 +314,229 @@ def long_context_prompts(n: int = 64, target_tokens: int = PHASE3_LONG_TARGET_TO
             {"role": "user", "content": run_eval.build_user_prompt(q, context)},
         ])
     return prompts
+
+
+# ---------------------------------------------------------------------
+# Phase 7: shared-prefix profile, cell plan, open-loop traffic.
+# ---------------------------------------------------------------------
+
+PHASE7_SHORT_CONCURRENCY = [1, 8, 32]
+PHASE7_PREFIX_CONCURRENCY = [8, 32]
+PHASE7_REQUESTS = {"short": 96, "shared_prefix": 96}
+PHASE7_PREFIX_TARGET_TOKENS = PHASE3_LONG_TARGET_TOKENS  # ~4,400
+
+
+def shared_prefix_prompts(n: int = 96,
+                          target_tokens: int = PHASE7_PREFIX_TARGET_TOKENS,
+                          count_tokens=None) -> list:
+    """Shared-prefix prompts: ONE long context, many short questions.
+
+    The support-assistant shape: every request carries the same
+    ~``target_tokens`` document context FIRST and its own short
+    question LAST, so the token prefix (system prompt + the whole
+    shared context + the "Role:" line) is identical across requests
+    and only the question tail differs. That is the workload prefix
+    caching exists for — and the layout difference from the frozen
+    eval's prompt format (question first, top-3 docs) is deliberate
+    and documented: this is a serving workload, never scored.
+
+    The shared context is built exactly like long_context_prompts'
+    (whole-corpus blocks in id order from offset 0) but accumulated
+    ONCE, not per prompt. Deterministic; ``count_tokens`` is the
+    model's real tokenizer on Modal, a chars/3.6 estimate locally.
+    """
+    sys.path.insert(0, str(ROOT / "eval"))
+    import run_eval  # noqa: E402  (repo-local module)
+
+    if count_tokens is None:
+        def count_tokens(text):  # rough local estimate; see docstring
+            return max(1, round(len(text) / 3.6))
+    questions = json.loads(
+        (ROOT / "data" / "eval_set.json").read_text())["questions"][:n]
+    docs = sorted(
+        json.loads((ROOT / "data" / "corpus.json").read_text())["docs"],
+        key=lambda d: d["id"])
+    blocks, total, j = [], 0, 0
+    while total < target_tokens:
+        block = run_eval._doc_block(docs[j % len(docs)], max_facts=1000)
+        blocks.append(block)
+        total += count_tokens(block) + 1
+        j += 1
+    context = "\n".join(blocks)
+    prompts = []
+    for q in questions:
+        user = (f"Retrieved documents:\n{context}\n\n"
+                f"Role: {q['role']}\nQuestion: {q['question']}")
+        prompts.append([
+            {"role": "system", "content": run_eval.SYSTEM_PROMPT},
+            {"role": "user", "content": user},
+        ])
+    return prompts
+
+
+def phase7_cells() -> list:
+    """The Phase 7 serving-matrix cell plan (pure).
+
+    Short-profile cells (96 frozen-eval prompts, concurrency 1/8/32)
+    for: the merged-bf16 tuned control, the FP8-served merged tuned,
+    the AWQ-served merged tuned, and base + tuned Qwen3-32B.
+    Shared-prefix cells (96 prompts, concurrency 8/32) for base 8B
+    with prefix caching off and on. ``stage`` names the Modal stage
+    function that executes the cell.
+    """
+    cells = []
+    short_specs = [
+        ("merged_bf16", "qwen3-8b-tuned-merged", "fp8"),
+        ("fp8", "qwen3-8b-tuned-fp8", "fp8"),
+        ("awq", "qwen3-8b-tuned-awq", "awq"),
+        ("base32", "qwen3-32b-base", "serve32"),
+        ("tuned32", "qwen3-32b-tuned", "serve32"),
+    ]
+    for model_key, served, stage in short_specs:
+        for conc in PHASE7_SHORT_CONCURRENCY:
+            cells.append({
+                "cell": f"phase7_{model_key}_short_c{conc}",
+                "model_key": model_key,
+                "served_model_name": served,
+                "profile": "short",
+                "concurrency": conc,
+                "n_requests": PHASE7_REQUESTS["short"],
+                "stage": stage,
+            })
+    for mode in ("off", "on"):
+        for conc in PHASE7_PREFIX_CONCURRENCY:
+            cells.append({
+                "cell": f"phase7_prefix_{mode}_c{conc}",
+                "model_key": f"prefix_{mode}",
+                "served_model_name": "qwen3-8b-base",
+                "profile": "shared_prefix",
+                "concurrency": conc,
+                "n_requests": PHASE7_REQUESTS["shared_prefix"],
+                "stage": "prefix",
+            })
+    return cells
+
+
+def poisson_arrivals(n: int, rate_per_s: float, seed: int = 42,
+                     horizon_s: float | None = None) -> list:
+    """Open-loop arrival offsets (seconds) for a Poisson process.
+
+    Deterministic under ``seed`` (a private random.Random, never the
+    global RNG). With ``horizon_s``, arrivals past the horizon are
+    dropped (the realised count is then < n — the soak's length is
+    the fixed quantity, the request count is the random one).
+    """
+    import random
+    rng = random.Random(seed)
+    arrivals, t = [], 0.0
+    for _ in range(n):
+        t += rng.expovariate(rate_per_s)
+        if horizon_s is not None and t > horizon_s:
+            break
+        arrivals.append(t)
+    return arrivals
+
+
+def run_open_load(endpoint: str, jobs: list, max_in_flight: int = 192,
+                  max_tokens: int = 256) -> tuple:
+    """Drive an open-loop (arrival-driven) load test.
+
+    ``jobs`` is a list of {"arrival_s", "model", "messages",
+    "profile"} sorted by arrival. Each job waits until its arrival
+    offset, then issues one streaming completion; the record gains
+    arrival_s / start_s / queue_ms (start minus arrival) / profile
+    on top of the stream_completion fields, so client-side queueing
+    is measured separately from server latency. Returns (records,
+    wall_ms). Arrivals are honoured by sleeping worker threads; the
+    pool is sized so the client is not the bottleneck at the Phase 7
+    soak's rate (~1 req/s).
+    """
+    t0 = time.monotonic()
+
+    def one(job):
+        delay = t0 + job["arrival_s"] - time.monotonic()
+        if delay > 0:
+            time.sleep(delay)
+        start_s = time.monotonic() - t0
+        record = stream_completion(endpoint, job["model"], job["messages"],
+                                   max_tokens=max_tokens)
+        record["arrival_s"] = round(job["arrival_s"], 3)
+        record["start_s"] = round(start_s, 3)
+        record["queue_ms"] = round((start_s - job["arrival_s"]) * 1000, 1)
+        record["profile"] = job["profile"]
+        return record
+
+    with ThreadPoolExecutor(max_workers=max_in_flight) as pool:
+        records = list(pool.map(one, jobs))
+    wall_ms = (time.monotonic() - t0) * 1000
+    return records, wall_ms
+
+
+# SLO budgets the traffic summary reports against (stated in advance
+# in PHASE7_REPORT.md — fractions of successful requests within
+# budget, per profile and overall).
+TRAFFIC_SLO = {
+    "latency_budgets_ms": [5000.0, 10000.0],
+    "ttft_budget_ms": 1000.0,
+}
+
+
+def _traffic_block(records: list) -> dict:
+    """One traffic summary block (overall, per-bucket, or per-profile)."""
+    ok = [r for r in records if not r.get("error")]
+    block = summarize_run(records, wall_ms=0.0)
+    block.pop("output_tokens_per_sec", None)
+    block.pop("requests_per_sec", None)
+    block.pop("wall_ms", None)
+    totals = [r["total_ms"] for r in ok if r.get("total_ms") is not None]
+    ttfts = [r["ttft_ms"] for r in ok if r.get("ttft_ms") is not None]
+    block["slo"] = {
+        f"latency_le_{int(b)}ms": (
+            sum(1 for t in totals if t <= b) / len(totals) if totals else 0.0)
+        for b in TRAFFIC_SLO["latency_budgets_ms"]
+    }
+    block["slo"]["ttft_le_1000ms"] = (
+        sum(1 for t in ttfts if t <= TRAFFIC_SLO["ttft_budget_ms"])
+        / len(ttfts) if ttfts else 0.0)
+    block["mean_queue_ms"] = (
+        sum(r.get("queue_ms", 0.0) for r in records) / len(records)
+        if records else 0.0)
+    return block
+
+
+def summarize_traffic(records: list, wall_ms: float,
+                      bucket_s: float = 300.0) -> dict:
+    """Summarise open-loop traffic records (pure).
+
+    Overall block + per-profile blocks + fixed-width time buckets
+    keyed on arrival_s (bucket width ``bucket_s`` — the soak reads
+    as a latency-over-time series, not one blended average).
+    """
+    overall = _traffic_block(records)
+    overall["wall_ms"] = wall_ms
+    if records:
+        overall["output_tokens_per_sec"] = (
+            overall["output_tokens"] / (wall_ms / 1000.0) if wall_ms else 0.0)
+        overall["requests_per_sec"] = (
+            (overall["n_requests"] - overall["n_errors"])
+            / (wall_ms / 1000.0) if wall_ms else 0.0)
+    profiles = {}
+    for profile in sorted({r.get("profile") for r in records}):
+        profiles[profile] = _traffic_block(
+            [r for r in records if r.get("profile") == profile])
+    buckets = []
+    if records:
+        last = max(r.get("arrival_s", 0.0) for r in records)
+        n_buckets = int(last // bucket_s) + 1
+        for i in range(n_buckets):
+            lo, hi = i * bucket_s, (i + 1) * bucket_s
+            block = _traffic_block(
+                [r for r in records if lo <= r.get("arrival_s", 0.0) < hi])
+            block["bucket_start_s"] = lo
+            block["bucket_end_s"] = hi
+            buckets.append(block)
+    return {"overall": overall, "profiles": profiles, "buckets": buckets,
+            "bucket_s": bucket_s, "slo_budgets": TRAFFIC_SLO}
 
 
 def main(argv=None) -> int:

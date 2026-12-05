@@ -1,0 +1,63 @@
+{
+ "cumulative_estimate_usd": 1.7724,
+ "cumulative_gpu_s": 7086.3,
+ "entries": [
+  {
+   "estimate_usd": 0.0,
+   "gpu": "CPU",
+   "gpu_s": 125.1,
+   "mode": "phase7-stage",
+   "tag": "prepare_merged",
+   "via": "modal_call7.py + pull_results7.py"
+  },
+  {
+   "estimate_usd": 0.4669,
+   "gpu": "A100-80GB",
+   "gpu_s": 624.2,
+   "mode": "phase7-stage",
+   "tag": "serve32",
+   "via": "modal_call7.py + pull_results7.py"
+  },
+  {
+   "estimate_usd": 0.1626,
+   "gpu": "L4",
+   "gpu_s": 789.4,
+   "mode": "phase7-stage",
+   "tag": "fp8",
+   "via": "modal_call7.py + pull_results7.py"
+  },
+  {
+   "estimate_usd": 0.1598,
+   "gpu": "L4",
+   "gpu_s": 775.6,
+   "mode": "phase7-stage",
+   "tag": "prefix",
+   "via": "modal_call7.py + pull_results7.py"
+  },
+  {
+   "estimate_usd": 0.4244,
+   "gpu": "L4",
+   "gpu_s": 2060.2,
+   "mode": "phase7-stage",
+   "tag": "traffic",
+   "via": "modal_call7.py + pull_results7.py"
+  },
+  {
+   "estimate_usd": 0.4972,
+   "gpu": "L4",
+   "gpu_s": 2413.4,
+   "mode": "phase7-stage",
+   "tag": "awq_quantize",
+   "via": "modal_call7.py + pull_results7.py"
+  },
+  {
+   "estimate_usd": 0.0615,
+   "gpu": "L4",
+   "gpu_s": 298.4,
+   "mode": "phase7-stage",
+   "tag": "awq",
+   "via": "modal_call7.py + pull_results7.py"
+  }
+ ],
+ "note": "Phase 7 spend ledger. GPU-seconds measured in-container per Modal invocation; USD figures are ESTIMATES (GPU-seconds x Modal's published per-second rates \u2014 L4 $0.000206, A100-80GB $0.000748; plan \u00a78, Phase 3/6 ledgers) \u2014 not billing exports. CPU-side stages and artifact downloads are not GPU time. Image builds are billed separately by Modal at CPU rates and are not in these numbers."
+}

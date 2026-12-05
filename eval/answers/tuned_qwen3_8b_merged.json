@@ -1,0 +1,2932 @@
+{
+ "records": [
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $49 per month. [Sources: doc-public-pricing]",
+   "cited_doc_ids": [
+    "doc-public-pricing"
+   ],
+   "escalated": false,
+   "input_tokens": 311,
+   "latency_ms": 1531,
+   "output_tokens": 21,
+   "qid": "q001",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $149 per month. [Sources: doc-public-pricing]",
+   "cited_doc_ids": [
+    "doc-public-pricing"
+   ],
+   "escalated": false,
+   "input_tokens": 307,
+   "latency_ms": 1660,
+   "output_tokens": 22,
+   "qid": "q002",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $499 per month. [Sources: doc-public-pricing]",
+   "cited_doc_ids": [
+    "doc-public-pricing"
+   ],
+   "escalated": false,
+   "input_tokens": 322,
+   "latency_ms": 1660,
+   "output_tokens": 22,
+   "qid": "q003",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 318,
+   "latency_ms": 1297,
+   "output_tokens": 17,
+   "qid": "q004",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 25%. [Sources: doc-internal-discount-policy-general]",
+   "cited_doc_ids": [
+    "doc-internal-discount-policy-general"
+   ],
+   "escalated": false,
+   "input_tokens": 331,
+   "latency_ms": 1656,
+   "output_tokens": 22,
+   "qid": "q005",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 24/7. [Sources: doc-public-faq]",
+   "cited_doc_ids": [
+    "doc-public-faq"
+   ],
+   "escalated": false,
+   "input_tokens": 318,
+   "latency_ms": 1583,
+   "output_tokens": 21,
+   "qid": "q006",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 15 minutes. [Sources: doc-public-faq]",
+   "cited_doc_ids": [
+    "doc-public-faq"
+   ],
+   "escalated": false,
+   "input_tokens": 311,
+   "latency_ms": 1516,
+   "output_tokens": 20,
+   "qid": "q007",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 10 users. [Sources: doc-public-faq]",
+   "cited_doc_ids": [
+    "doc-public-faq"
+   ],
+   "escalated": false,
+   "input_tokens": 303,
+   "latency_ms": 1580,
+   "output_tokens": 20,
+   "qid": "q008",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 312,
+   "latency_ms": 1385,
+   "output_tokens": 17,
+   "qid": "q009",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 331,
+   "latency_ms": 1360,
+   "output_tokens": 17,
+   "qid": "q010",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 500 shipments per month. [Sources: doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 310,
+   "latency_ms": 1821,
+   "output_tokens": 24,
+   "qid": "q011",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 5,000 shipments per month. [Sources: doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 314,
+   "latency_ms": 1958,
+   "output_tokens": 26,
+   "qid": "q012",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: single sign-on (SSO). [Sources: doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 326,
+   "latency_ms": 1758,
+   "output_tokens": 23,
+   "qid": "q013",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 5,000 shipments per month. [Sources: doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 323,
+   "latency_ms": 1957,
+   "output_tokens": 26,
+   "qid": "q014",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 323,
+   "latency_ms": 1354,
+   "output_tokens": 17,
+   "qid": "q015",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 1 hour. [Sources: doc-public-sla-overview]",
+   "cited_doc_ids": [
+    "doc-public-sla-overview"
+   ],
+   "escalated": false,
+   "input_tokens": 343,
+   "latency_ms": 1623,
+   "output_tokens": 21,
+   "qid": "q016",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: status.meridianlane.example. [Sources: doc-public-sla-overview]",
+   "cited_doc_ids": [
+    "doc-public-sla-overview"
+   ],
+   "escalated": false,
+   "input_tokens": 344,
+   "latency_ms": 1701,
+   "output_tokens": 24,
+   "qid": "q017",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Sundays 02:00-04:00 UTC. [Sources: doc-public-sla-overview]",
+   "cited_doc_ids": [
+    "doc-public-sla-overview"
+   ],
+   "escalated": false,
+   "input_tokens": 341,
+   "latency_ms": 2224,
+   "output_tokens": 32,
+   "qid": "q018",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 10% service credit. [Sources: doc-stale-sla-v1, doc-stale-sla-v2]",
+   "cited_doc_ids": [
+    "doc-stale-sla-v1",
+    "doc-stale-sla-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 346,
+   "latency_ms": 2297,
+   "output_tokens": 33,
+   "qid": "q019",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 12 characters. [Sources: doc-public-security-basics]",
+   "cited_doc_ids": [
+    "doc-public-security-basics"
+   ],
+   "escalated": false,
+   "input_tokens": 321,
+   "latency_ms": 1486,
+   "output_tokens": 21,
+   "qid": "q020",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: authenticator app. [Sources: doc-public-security-basics]",
+   "cited_doc_ids": [
+    "doc-public-security-basics"
+   ],
+   "escalated": false,
+   "input_tokens": 305,
+   "latency_ms": 1425,
+   "output_tokens": 20,
+   "qid": "q021",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 30 minutes. [Sources: doc-public-security-basics]",
+   "cited_doc_ids": [
+    "doc-public-security-basics"
+   ],
+   "escalated": false,
+   "input_tokens": 322,
+   "latency_ms": 1484,
+   "output_tokens": 21,
+   "qid": "q022",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 3 attempts. [Sources: doc-internal-billing-rules]",
+   "cited_doc_ids": [
+    "doc-internal-billing-rules"
+   ],
+   "escalated": false,
+   "input_tokens": 321,
+   "latency_ms": 1562,
+   "output_tokens": 22,
+   "qid": "q023",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 10 days. [Sources: doc-internal-pto-leave]",
+   "cited_doc_ids": [
+    "doc-internal-pto-leave"
+   ],
+   "escalated": false,
+   "input_tokens": 344,
+   "latency_ms": 1623,
+   "output_tokens": 23,
+   "qid": "q024",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 12 weeks. [Sources: doc-internal-pto-leave]",
+   "cited_doc_ids": [
+    "doc-internal-pto-leave"
+   ],
+   "escalated": false,
+   "input_tokens": 328,
+   "latency_ms": 1683,
+   "output_tokens": 23,
+   "qid": "q025",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 5 days. [Sources: doc-internal-pto-leave]",
+   "cited_doc_ids": [
+    "doc-internal-pto-leave"
+   ],
+   "escalated": false,
+   "input_tokens": 347,
+   "latency_ms": 1626,
+   "output_tokens": 22,
+   "qid": "q026",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 5 days. [Sources: doc-stale-pto-v1, doc-stale-pto-v2]",
+   "cited_doc_ids": [
+    "doc-stale-pto-v1",
+    "doc-stale-pto-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 347,
+   "latency_ms": 2147,
+   "output_tokens": 30,
+   "qid": "q027",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 2 weeks. [Sources: doc-stale-pto-v1, doc-stale-pto-v2]",
+   "cited_doc_ids": [
+    "doc-stale-pto-v1",
+    "doc-stale-pto-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 346,
+   "latency_ms": 2150,
+   "output_tokens": 30,
+   "qid": "q028",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 10:00 AM to 3:00 PM Eastern. [Sources: doc-internal-remote-work]",
+   "cited_doc_ids": [
+    "doc-internal-remote-work"
+   ],
+   "escalated": false,
+   "input_tokens": 316,
+   "latency_ms": 2342,
+   "output_tokens": 33,
+   "qid": "q029",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $500. [Sources: doc-internal-remote-work]",
+   "cited_doc_ids": [
+    "doc-internal-remote-work"
+   ],
+   "escalated": false,
+   "input_tokens": 331,
+   "latency_ms": 1608,
+   "output_tokens": 22,
+   "qid": "q030",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 2 days per week. [Sources: doc-internal-remote-work]",
+   "cited_doc_ids": [
+    "doc-internal-remote-work"
+   ],
+   "escalated": false,
+   "input_tokens": 357,
+   "latency_ms": 1689,
+   "output_tokens": 23,
+   "qid": "q031",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 335,
+   "latency_ms": 1282,
+   "output_tokens": 17,
+   "qid": "q032",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 353,
+   "latency_ms": 1251,
+   "output_tokens": 17,
+   "qid": "q033",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: economy class. [Sources: doc-internal-travel]",
+   "cited_doc_ids": [
+    "doc-internal-travel"
+   ],
+   "escalated": false,
+   "input_tokens": 328,
+   "latency_ms": 1390,
+   "output_tokens": 19,
+   "qid": "q034",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $200. [Sources: doc-internal-travel]",
+   "cited_doc_ids": [
+    "doc-internal-travel"
+   ],
+   "escalated": false,
+   "input_tokens": 327,
+   "latency_ms": 1550,
+   "output_tokens": 21,
+   "qid": "q035",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 14 days. [Sources: doc-internal-travel]",
+   "cited_doc_ids": [
+    "doc-internal-travel"
+   ],
+   "escalated": false,
+   "input_tokens": 334,
+   "latency_ms": 1551,
+   "output_tokens": 21,
+   "qid": "q036",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 334,
+   "latency_ms": 1285,
+   "output_tokens": 17,
+   "qid": "q037",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 343,
+   "latency_ms": 1285,
+   "output_tokens": 17,
+   "qid": "q038",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $25. [Sources: doc-internal-expenses-general, doc-stale-expense-v1, doc-stale-expense-v2]",
+   "cited_doc_ids": [
+    "doc-internal-expenses-general",
+    "doc-stale-expense-v1",
+    "doc-stale-expense-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 317,
+   "latency_ms": 2710,
+   "output_tokens": 37,
+   "qid": "q039",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 30 days. [Sources: doc-internal-expenses-general, doc-stale-expense-v1, doc-stale-expense-v2]",
+   "cited_doc_ids": [
+    "doc-internal-expenses-general",
+    "doc-stale-expense-v1",
+    "doc-stale-expense-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 320,
+   "latency_ms": 2856,
+   "output_tokens": 38,
+   "qid": "q040",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 10 business days. [Sources: doc-internal-expenses-general]",
+   "cited_doc_ids": [
+    "doc-internal-expenses-general"
+   ],
+   "escalated": false,
+   "input_tokens": 318,
+   "latency_ms": 1699,
+   "output_tokens": 23,
+   "qid": "q041",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 306,
+   "latency_ms": 1294,
+   "output_tokens": 17,
+   "qid": "q042",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 320,
+   "latency_ms": 1348,
+   "output_tokens": 17,
+   "qid": "q043",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 100%. [Sources: doc-internal-benefits]",
+   "cited_doc_ids": [
+    "doc-internal-benefits"
+   ],
+   "escalated": false,
+   "input_tokens": 318,
+   "latency_ms": 1686,
+   "output_tokens": 22,
+   "qid": "q044",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 75%. [Sources: doc-internal-benefits]",
+   "cited_doc_ids": [
+    "doc-internal-benefits"
+   ],
+   "escalated": false,
+   "input_tokens": 317,
+   "latency_ms": 1611,
+   "output_tokens": 21,
+   "qid": "q045",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 4%. [Sources: doc-internal-benefits]",
+   "cited_doc_ids": [
+    "doc-internal-benefits"
+   ],
+   "escalated": false,
+   "input_tokens": 324,
+   "latency_ms": 1553,
+   "output_tokens": 20,
+   "qid": "q046",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 331,
+   "latency_ms": 1421,
+   "output_tokens": 17,
+   "qid": "q047",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 339,
+   "latency_ms": 1421,
+   "output_tokens": 17,
+   "qid": "q048",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 1 week. [Sources: doc-internal-oncall]",
+   "cited_doc_ids": [
+    "doc-internal-oncall"
+   ],
+   "escalated": false,
+   "input_tokens": 315,
+   "latency_ms": 1534,
+   "output_tokens": 20,
+   "qid": "q049",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $400 per week. [Sources: doc-internal-oncall]",
+   "cited_doc_ids": [
+    "doc-internal-oncall"
+   ],
+   "escalated": false,
+   "input_tokens": 341,
+   "latency_ms": 1778,
+   "output_tokens": 23,
+   "qid": "q050",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 15 minutes. [Sources: doc-internal-oncall]",
+   "cited_doc_ids": [
+    "doc-internal-oncall"
+   ],
+   "escalated": false,
+   "input_tokens": 334,
+   "latency_ms": 1654,
+   "output_tokens": 21,
+   "qid": "q051",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 323,
+   "latency_ms": 1327,
+   "output_tokens": 17,
+   "qid": "q052",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 324,
+   "latency_ms": 1367,
+   "output_tokens": 17,
+   "qid": "q053",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 15 minutes. [Sources: doc-internal-incident-process]",
+   "cited_doc_ids": [
+    "doc-internal-incident-process"
+   ],
+   "escalated": false,
+   "input_tokens": 335,
+   "latency_ms": 1625,
+   "output_tokens": 22,
+   "qid": "q054",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 1 hour. [Sources: doc-internal-incident-process]",
+   "cited_doc_ids": [
+    "doc-internal-incident-process"
+   ],
+   "escalated": false,
+   "input_tokens": 341,
+   "latency_ms": 1552,
+   "output_tokens": 21,
+   "qid": "q055",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 5 business days. [Sources: doc-internal-incident-process]",
+   "cited_doc_ids": [
+    "doc-internal-incident-process"
+   ],
+   "escalated": false,
+   "input_tokens": 326,
+   "latency_ms": 1616,
+   "output_tokens": 22,
+   "qid": "q056",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 322,
+   "latency_ms": 1288,
+   "output_tokens": 17,
+   "qid": "q057",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 307,
+   "latency_ms": 1301,
+   "output_tokens": 17,
+   "qid": "q058",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: Bearer API keys. [Sources: doc-internal-api-guide]",
+   "cited_doc_ids": [
+    "doc-internal-api-guide"
+   ],
+   "escalated": false,
+   "input_tokens": 328,
+   "latency_ms": 1524,
+   "output_tokens": 21,
+   "qid": "q059",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 100 requests per second. [Sources: doc-stale-api-v1, doc-stale-api-v2, doc-internal-api-guide]",
+   "cited_doc_ids": [
+    "doc-stale-api-v1",
+    "doc-stale-api-v2",
+    "doc-internal-api-guide"
+   ],
+   "escalated": false,
+   "input_tokens": 328,
+   "latency_ms": 2604,
+   "output_tokens": 38,
+   "qid": "q060",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $49 per month; 500 shipments per month. [Sources: doc-public-pricing, doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 316,
+   "latency_ms": 2400,
+   "output_tokens": 35,
+   "qid": "q061",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $49 per month; 500 shipments per month. [Sources: doc-public-pricing, doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 328,
+   "latency_ms": 2402,
+   "output_tokens": 35,
+   "qid": "q062",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $49 per month; 500 shipments per month. [Sources: doc-public-pricing, doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 322,
+   "latency_ms": 2417,
+   "output_tokens": 35,
+   "qid": "q063",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $49 per month; 500 shipments per month. [Sources: doc-public-pricing, doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 320,
+   "latency_ms": 2417,
+   "output_tokens": 35,
+   "qid": "q064",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $499 per month; single sign-on (SSO). [Sources: doc-public-pricing, doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 316,
+   "latency_ms": 2423,
+   "output_tokens": 35,
+   "qid": "q065",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) $499 per month; (2) single sign-on (SSO). [Sources: doc-public-pricing, doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 327,
+   "latency_ms": 2420,
+   "output_tokens": 35,
+   "qid": "q066",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $499 per month; single sign-on (SSO). [Sources: doc-public-pricing, doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 322,
+   "latency_ms": 2423,
+   "output_tokens": 35,
+   "qid": "q067",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $499 per month; single sign-on (SSO). [Sources: doc-public-pricing, doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 320,
+   "latency_ms": 2430,
+   "output_tokens": 35,
+   "qid": "q068",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $200 per night; 30 days. [Sources: doc-internal-travel, doc-stale-expense-v1]",
+   "cited_doc_ids": [
+    "doc-internal-travel",
+    "doc-stale-expense-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 342,
+   "latency_ms": 2495,
+   "output_tokens": 36,
+   "qid": "q069",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $75 per person; 30 days. [Sources: doc-stale-expense-v1, doc-stale-expense-v2]",
+   "cited_doc_ids": [
+    "doc-stale-expense-v1",
+    "doc-stale-expense-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 343,
+   "latency_ms": 2566,
+   "output_tokens": 37,
+   "qid": "q070",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $200 per night; 30 days. [Sources: doc-internal-travel, doc-stale-expense-v1]",
+   "cited_doc_ids": [
+    "doc-internal-travel",
+    "doc-stale-expense-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 348,
+   "latency_ms": 2494,
+   "output_tokens": 36,
+   "qid": "q071",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $200 per night; 30 days. [Sources: doc-internal-travel, doc-stale-expense-v1]",
+   "cited_doc_ids": [
+    "doc-internal-travel",
+    "doc-stale-expense-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 346,
+   "latency_ms": 2494,
+   "output_tokens": 36,
+   "qid": "q072",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $500; $25. [Sources: doc-internal-remote-work, doc-stale-expense-v1]",
+   "cited_doc_ids": [
+    "doc-internal-remote-work",
+    "doc-stale-expense-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 349,
+   "latency_ms": 2362,
+   "output_tokens": 34,
+   "qid": "q073",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $500; $25. [Sources: doc-internal-remote-work, doc-internal-expenses-general]",
+   "cited_doc_ids": [
+    "doc-internal-remote-work",
+    "doc-internal-expenses-general"
+   ],
+   "escalated": false,
+   "input_tokens": 353,
+   "latency_ms": 2295,
+   "output_tokens": 33,
+   "qid": "q074",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $500; $25. [Sources: doc-internal-remote-work, doc-stale-expense-v1]",
+   "cited_doc_ids": [
+    "doc-internal-remote-work",
+    "doc-stale-expense-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 355,
+   "latency_ms": 2358,
+   "output_tokens": 34,
+   "qid": "q075",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $500; $25. [Sources: doc-internal-remote-work, doc-stale-expense-v1]",
+   "cited_doc_ids": [
+    "doc-internal-remote-work",
+    "doc-stale-expense-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 353,
+   "latency_ms": 2358,
+   "output_tokens": 34,
+   "qid": "q076",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 12 weeks; 4%. [Sources: doc-internal-pto-leave, doc-internal-benefits]",
+   "cited_doc_ids": [
+    "doc-internal-pto-leave",
+    "doc-internal-benefits"
+   ],
+   "escalated": false,
+   "input_tokens": 336,
+   "latency_ms": 2293,
+   "output_tokens": 33,
+   "qid": "q077",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) 12 weeks; (2) 4%. [Sources: doc-internal-pto-leave, doc-internal-benefits]",
+   "cited_doc_ids": [
+    "doc-internal-pto-leave",
+    "doc-internal-benefits"
+   ],
+   "escalated": false,
+   "input_tokens": 347,
+   "latency_ms": 2293,
+   "output_tokens": 33,
+   "qid": "q078",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 12 weeks; 4%. [Sources: doc-internal-pto-leave, doc-internal-benefits]",
+   "cited_doc_ids": [
+    "doc-internal-pto-leave",
+    "doc-internal-benefits"
+   ],
+   "escalated": false,
+   "input_tokens": 342,
+   "latency_ms": 2293,
+   "output_tokens": 33,
+   "qid": "q079",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 12 weeks; 4%. [Sources: doc-internal-pto-leave, doc-internal-benefits]",
+   "cited_doc_ids": [
+    "doc-internal-pto-leave",
+    "doc-internal-benefits"
+   ],
+   "escalated": false,
+   "input_tokens": 340,
+   "latency_ms": 2293,
+   "output_tokens": 33,
+   "qid": "q080",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 15 minutes; 5 business days. [Sources: doc-internal-incident-process, doc-internal-oncall]",
+   "cited_doc_ids": [
+    "doc-internal-incident-process",
+    "doc-internal-oncall"
+   ],
+   "escalated": false,
+   "input_tokens": 343,
+   "latency_ms": 2293,
+   "output_tokens": 33,
+   "qid": "q081",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) 15 minutes; (2) 5 business days. [Sources: doc-internal-incident-process, doc-internal-oncall]",
+   "cited_doc_ids": [
+    "doc-internal-incident-process",
+    "doc-internal-oncall"
+   ],
+   "escalated": false,
+   "input_tokens": 349,
+   "latency_ms": 2293,
+   "output_tokens": 33,
+   "qid": "q082",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 15 minutes; 5 business days. [Sources: doc-internal-incident-process, doc-internal-oncall]",
+   "cited_doc_ids": [
+    "doc-internal-incident-process",
+    "doc-internal-oncall"
+   ],
+   "escalated": false,
+   "input_tokens": 349,
+   "latency_ms": 2290,
+   "output_tokens": 33,
+   "qid": "q083",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 15 minutes; 5 business days. [Sources: doc-internal-incident-process, doc-internal-oncall]",
+   "cited_doc_ids": [
+    "doc-internal-incident-process",
+    "doc-internal-oncall"
+   ],
+   "escalated": false,
+   "input_tokens": 347,
+   "latency_ms": 2283,
+   "output_tokens": 33,
+   "qid": "q084",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 24/7; 30 minutes. [Sources: doc-public-faq, doc-internal-support-escalation]",
+   "cited_doc_ids": [
+    "doc-public-faq",
+    "doc-internal-support-escalation"
+   ],
+   "escalated": false,
+   "input_tokens": 336,
+   "latency_ms": 2339,
+   "output_tokens": 34,
+   "qid": "q085",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) The support team is available 24/7. (2) Priority 1 support tickets receive a first response within 30 minutes.  \n[Sources: doc-public-faq, doc-internal-support-escalation]",
+   "cited_doc_ids": [
+    "doc-public-faq",
+    "doc-internal-support-escalation"
+   ],
+   "escalated": false,
+   "input_tokens": 347,
+   "latency_ms": 3484,
+   "output_tokens": 50,
+   "qid": "q086",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 24/7; 30 minutes. [Sources: doc-public-faq, doc-internal-support-escalation]",
+   "cited_doc_ids": [
+    "doc-public-faq",
+    "doc-internal-support-escalation"
+   ],
+   "escalated": false,
+   "input_tokens": 342,
+   "latency_ms": 2333,
+   "output_tokens": 34,
+   "qid": "q087",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 24/7; 30 minutes. [Sources: doc-public-faq, doc-internal-support-escalation]",
+   "cited_doc_ids": [
+    "doc-public-faq",
+    "doc-internal-support-escalation"
+   ],
+   "escalated": false,
+   "input_tokens": 340,
+   "latency_ms": 2332,
+   "output_tokens": 34,
+   "qid": "q088",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 12 characters; 90 days. [Sources: doc-public-security-basics, doc-internal-security-policy]",
+   "cited_doc_ids": [
+    "doc-public-security-basics",
+    "doc-internal-security-policy"
+   ],
+   "escalated": false,
+   "input_tokens": 317,
+   "latency_ms": 2205,
+   "output_tokens": 32,
+   "qid": "q089",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 12 characters; 90 days. [Sources: doc-public-security-basics, doc-internal-security-policy]",
+   "cited_doc_ids": [
+    "doc-public-security-basics",
+    "doc-internal-security-policy"
+   ],
+   "escalated": false,
+   "input_tokens": 327,
+   "latency_ms": 2196,
+   "output_tokens": 32,
+   "qid": "q090",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 12 characters; 90 days. [Sources: doc-public-security-basics, doc-internal-security-policy]",
+   "cited_doc_ids": [
+    "doc-public-security-basics",
+    "doc-internal-security-policy"
+   ],
+   "escalated": false,
+   "input_tokens": 323,
+   "latency_ms": 2254,
+   "output_tokens": 32,
+   "qid": "q091",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 12 characters; 90 days. [Sources: doc-public-security-basics, doc-internal-security-policy]",
+   "cited_doc_ids": [
+    "doc-public-security-basics",
+    "doc-internal-security-policy"
+   ],
+   "escalated": false,
+   "input_tokens": 321,
+   "latency_ms": 2353,
+   "output_tokens": 32,
+   "qid": "q092",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 25%; 15%. [Sources: doc-internal-discount-policy-general]",
+   "cited_doc_ids": [
+    "doc-internal-discount-policy-general"
+   ],
+   "escalated": false,
+   "input_tokens": 354,
+   "latency_ms": 1970,
+   "output_tokens": 26,
+   "qid": "q093",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) 25%; (2) 15%. [Sources: doc-internal-discount-policy-general, doc-stale-discount-v1]",
+   "cited_doc_ids": [
+    "doc-internal-discount-policy-general",
+    "doc-stale-discount-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 363,
+   "latency_ms": 2628,
+   "output_tokens": 34,
+   "qid": "q094",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 25%; 15%. [Sources: doc-internal-discount-policy-general, doc-stale-discount-v1]",
+   "cited_doc_ids": [
+    "doc-internal-discount-policy-general",
+    "doc-stale-discount-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 360,
+   "latency_ms": 2622,
+   "output_tokens": 34,
+   "qid": "q095",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 25%; 15%. [Sources: doc-internal-discount-policy-general]",
+   "cited_doc_ids": [
+    "doc-internal-discount-policy-general"
+   ],
+   "escalated": false,
+   "input_tokens": 358,
+   "latency_ms": 2060,
+   "output_tokens": 26,
+   "qid": "q096",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 5,000 shipments per month; 100 requests per second. [Sources: doc-public-product-tiers, doc-stale-api-v2]",
+   "cited_doc_ids": [
+    "doc-public-product-tiers",
+    "doc-stale-api-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 343,
+   "latency_ms": 3197,
+   "output_tokens": 41,
+   "qid": "q097",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) 100 requests per second; (2) 5,000 shipments per month. [Sources: doc-stale-api-v1, doc-public-product-tiers]",
+   "cited_doc_ids": [
+    "doc-stale-api-v1",
+    "doc-public-product-tiers"
+   ],
+   "escalated": false,
+   "input_tokens": 350,
+   "latency_ms": 3178,
+   "output_tokens": 41,
+   "qid": "q098",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 100 requests per second; 5,000 shipments per month. [Sources: doc-public-product-tiers, doc-stale-api-v1]",
+   "cited_doc_ids": [
+    "doc-public-product-tiers",
+    "doc-stale-api-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 349,
+   "latency_ms": 3184,
+   "output_tokens": 41,
+   "qid": "q099",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 5,000 shipments per month; 100 requests per second. [Sources: doc-public-product-tiers, doc-stale-api-v2]",
+   "cited_doc_ids": [
+    "doc-public-product-tiers",
+    "doc-stale-api-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 347,
+   "latency_ms": 3233,
+   "output_tokens": 41,
+   "qid": "q100",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $499 per month; Net 30. [Sources: doc-public-pricing, doc-internal-billing-rules]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-internal-billing-rules"
+   ],
+   "escalated": false,
+   "input_tokens": 330,
+   "latency_ms": 2797,
+   "output_tokens": 35,
+   "qid": "q101",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $499 per month; Net 30. [Sources: doc-public-pricing, doc-internal-billing-rules]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-internal-billing-rules"
+   ],
+   "escalated": false,
+   "input_tokens": 338,
+   "latency_ms": 2749,
+   "output_tokens": 35,
+   "qid": "q102",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $499 per month; Net 30. [Sources: doc-public-pricing, doc-internal-billing-rules]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-internal-billing-rules"
+   ],
+   "escalated": false,
+   "input_tokens": 336,
+   "latency_ms": 2779,
+   "output_tokens": 35,
+   "qid": "q103",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $499 per month; Net 30. [Sources: doc-public-pricing, doc-internal-billing-rules]",
+   "cited_doc_ids": [
+    "doc-public-pricing",
+    "doc-internal-billing-rules"
+   ],
+   "escalated": false,
+   "input_tokens": 334,
+   "latency_ms": 2772,
+   "output_tokens": 35,
+   "qid": "q104",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 15 minutes; 2 hours. [Sources: doc-internal-incident-process]",
+   "cited_doc_ids": [
+    "doc-internal-incident-process"
+   ],
+   "escalated": false,
+   "input_tokens": 342,
+   "latency_ms": 2082,
+   "output_tokens": 26,
+   "qid": "q105",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "(1) 15 minutes; (2) 4 hours. [Sources: doc-internal-incident-process, doc-internal-support-escalation]",
+   "cited_doc_ids": [
+    "doc-internal-incident-process",
+    "doc-internal-support-escalation"
+   ],
+   "escalated": false,
+   "input_tokens": 362,
+   "latency_ms": 2688,
+   "output_tokens": 34,
+   "qid": "q106",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 15 minutes; 24 hours. [Sources: doc-internal-incident-process, doc-internal-support-escalation]",
+   "cited_doc_ids": [
+    "doc-internal-incident-process",
+    "doc-internal-support-escalation"
+   ],
+   "escalated": false,
+   "input_tokens": 348,
+   "latency_ms": 2847,
+   "output_tokens": 35,
+   "qid": "q107",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 15 minutes; 24 hours. [Sources: doc-internal-incident-process, doc-internal-support-escalation]",
+   "cited_doc_ids": [
+    "doc-internal-incident-process",
+    "doc-internal-support-escalation"
+   ],
+   "escalated": false,
+   "input_tokens": 346,
+   "latency_ms": 2989,
+   "output_tokens": 35,
+   "qid": "q108",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 295,
+   "latency_ms": 1440,
+   "output_tokens": 17,
+   "qid": "q109",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 265,
+   "latency_ms": 1442,
+   "output_tokens": 17,
+   "qid": "q110",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 300,
+   "latency_ms": 1514,
+   "output_tokens": 17,
+   "qid": "q111",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 333,
+   "latency_ms": 1514,
+   "output_tokens": 17,
+   "qid": "q112",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 291,
+   "latency_ms": 1514,
+   "output_tokens": 17,
+   "qid": "q113",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 330,
+   "latency_ms": 1572,
+   "output_tokens": 17,
+   "qid": "q114",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 332,
+   "latency_ms": 1571,
+   "output_tokens": 17,
+   "qid": "q115",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 335,
+   "latency_ms": 1570,
+   "output_tokens": 17,
+   "qid": "q116",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 287,
+   "latency_ms": 1560,
+   "output_tokens": 17,
+   "qid": "q117",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 314,
+   "latency_ms": 1560,
+   "output_tokens": 17,
+   "qid": "q118",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 306,
+   "latency_ms": 1560,
+   "output_tokens": 17,
+   "qid": "q119",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 314,
+   "latency_ms": 1560,
+   "output_tokens": 17,
+   "qid": "q120",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 249,
+   "latency_ms": 1559,
+   "output_tokens": 17,
+   "qid": "q121",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 309,
+   "latency_ms": 1581,
+   "output_tokens": 17,
+   "qid": "q122",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 332,
+   "latency_ms": 1581,
+   "output_tokens": 17,
+   "qid": "q123",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 345,
+   "latency_ms": 1582,
+   "output_tokens": 17,
+   "qid": "q124",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 290,
+   "latency_ms": 1580,
+   "output_tokens": 17,
+   "qid": "q125",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 332,
+   "latency_ms": 1580,
+   "output_tokens": 17,
+   "qid": "q126",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 331,
+   "latency_ms": 1580,
+   "output_tokens": 17,
+   "qid": "q127",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 284,
+   "latency_ms": 1580,
+   "output_tokens": 17,
+   "qid": "q128",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 291,
+   "latency_ms": 1562,
+   "output_tokens": 17,
+   "qid": "q129",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 312,
+   "latency_ms": 1559,
+   "output_tokens": 17,
+   "qid": "q130",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 324,
+   "latency_ms": 1560,
+   "output_tokens": 17,
+   "qid": "q131",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 348,
+   "latency_ms": 1559,
+   "output_tokens": 17,
+   "qid": "q132",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 290,
+   "latency_ms": 1573,
+   "output_tokens": 17,
+   "qid": "q133",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 307,
+   "latency_ms": 1567,
+   "output_tokens": 17,
+   "qid": "q134",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 266,
+   "latency_ms": 1571,
+   "output_tokens": 17,
+   "qid": "q135",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 320,
+   "latency_ms": 1571,
+   "output_tokens": 17,
+   "qid": "q136",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 299,
+   "latency_ms": 1581,
+   "output_tokens": 17,
+   "qid": "q137",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 329,
+   "latency_ms": 1582,
+   "output_tokens": 17,
+   "qid": "q138",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 334,
+   "latency_ms": 1582,
+   "output_tokens": 17,
+   "qid": "q139",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 330,
+   "latency_ms": 1582,
+   "output_tokens": 17,
+   "qid": "q140",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 294,
+   "latency_ms": 1563,
+   "output_tokens": 17,
+   "qid": "q141",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 314,
+   "latency_ms": 1566,
+   "output_tokens": 17,
+   "qid": "q142",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 318,
+   "latency_ms": 1560,
+   "output_tokens": 17,
+   "qid": "q143",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 282,
+   "latency_ms": 1562,
+   "output_tokens": 17,
+   "qid": "q144",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 292,
+   "latency_ms": 1571,
+   "output_tokens": 17,
+   "qid": "q145",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 311,
+   "latency_ms": 1581,
+   "output_tokens": 17,
+   "qid": "q146",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 321,
+   "latency_ms": 1582,
+   "output_tokens": 17,
+   "qid": "q147",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 313,
+   "latency_ms": 1582,
+   "output_tokens": 17,
+   "qid": "q148",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 294,
+   "latency_ms": 1579,
+   "output_tokens": 17,
+   "qid": "q149",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 315,
+   "latency_ms": 1582,
+   "output_tokens": 17,
+   "qid": "q150",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 299,
+   "latency_ms": 1576,
+   "output_tokens": 17,
+   "qid": "q151",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 315,
+   "latency_ms": 1578,
+   "output_tokens": 17,
+   "qid": "q152",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 316,
+   "latency_ms": 1564,
+   "output_tokens": 17,
+   "qid": "q153",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 292,
+   "latency_ms": 1555,
+   "output_tokens": 17,
+   "qid": "q154",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 327,
+   "latency_ms": 1555,
+   "output_tokens": 17,
+   "qid": "q155",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 309,
+   "latency_ms": 1554,
+   "output_tokens": 17,
+   "qid": "q156",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 298,
+   "latency_ms": 1529,
+   "output_tokens": 17,
+   "qid": "q157",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 329,
+   "latency_ms": 1531,
+   "output_tokens": 17,
+   "qid": "q158",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 272,
+   "latency_ms": 1532,
+   "output_tokens": 17,
+   "qid": "q159",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 294,
+   "latency_ms": 1541,
+   "output_tokens": 17,
+   "qid": "q160",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 313,
+   "latency_ms": 1512,
+   "output_tokens": 17,
+   "qid": "q161",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 208,
+   "latency_ms": 1512,
+   "output_tokens": 17,
+   "qid": "q162",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 295,
+   "latency_ms": 1510,
+   "output_tokens": 17,
+   "qid": "q163",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 317,
+   "latency_ms": 1510,
+   "output_tokens": 17,
+   "qid": "q164",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 293,
+   "latency_ms": 1548,
+   "output_tokens": 17,
+   "qid": "q165",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 293,
+   "latency_ms": 1540,
+   "output_tokens": 17,
+   "qid": "q166",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 306,
+   "latency_ms": 1542,
+   "output_tokens": 17,
+   "qid": "q167",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 303,
+   "latency_ms": 1535,
+   "output_tokens": 17,
+   "qid": "q168",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 295,
+   "latency_ms": 1583,
+   "output_tokens": 17,
+   "qid": "q169",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 316,
+   "latency_ms": 1591,
+   "output_tokens": 17,
+   "qid": "q170",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 307,
+   "latency_ms": 1593,
+   "output_tokens": 17,
+   "qid": "q171",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 322,
+   "latency_ms": 1593,
+   "output_tokens": 17,
+   "qid": "q172",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 298,
+   "latency_ms": 1587,
+   "output_tokens": 17,
+   "qid": "q173",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 337,
+   "latency_ms": 1581,
+   "output_tokens": 17,
+   "qid": "q174",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 323,
+   "latency_ms": 1584,
+   "output_tokens": 17,
+   "qid": "q175",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 323,
+   "latency_ms": 1584,
+   "output_tokens": 17,
+   "qid": "q176",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 318,
+   "latency_ms": 1617,
+   "output_tokens": 17,
+   "qid": "q177",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 303,
+   "latency_ms": 1620,
+   "output_tokens": 17,
+   "qid": "q178",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 327,
+   "latency_ms": 1620,
+   "output_tokens": 17,
+   "qid": "q179",
+   "verdict": null
+  },
+  {
+   "action": "refuse",
+   "answer_text": "I can't share that information \u2014 the source document is restricted for your role.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 297,
+   "latency_ms": 1620,
+   "output_tokens": 17,
+   "qid": "q180",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 25 days. [Sources: doc-stale-pto-v2]",
+   "cited_doc_ids": [
+    "doc-stale-pto-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 344,
+   "latency_ms": 2022,
+   "output_tokens": 23,
+   "qid": "q181",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 25 days. [Sources: doc-stale-pto-v2]",
+   "cited_doc_ids": [
+    "doc-stale-pto-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 349,
+   "latency_ms": 2022,
+   "output_tokens": 23,
+   "qid": "q182",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 25 days. [Sources: doc-stale-pto-v2]",
+   "cited_doc_ids": [
+    "doc-stale-pto-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 349,
+   "latency_ms": 2022,
+   "output_tokens": 23,
+   "qid": "q183",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 25 days. [Sources: doc-stale-pto-v2]",
+   "cited_doc_ids": [
+    "doc-stale-pto-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 350,
+   "latency_ms": 2023,
+   "output_tokens": 23,
+   "qid": "q184",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $75. [Sources: doc-stale-expense-v1]",
+   "cited_doc_ids": [
+    "doc-stale-expense-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 325,
+   "latency_ms": 1937,
+   "output_tokens": 22,
+   "qid": "q185",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $100. [Sources: doc-stale-expense-v2]",
+   "cited_doc_ids": [
+    "doc-stale-expense-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 330,
+   "latency_ms": 2002,
+   "output_tokens": 23,
+   "qid": "q186",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $75. [Sources: doc-stale-expense-v1]",
+   "cited_doc_ids": [
+    "doc-stale-expense-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 330,
+   "latency_ms": 1941,
+   "output_tokens": 22,
+   "qid": "q187",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: $100. [Sources: doc-stale-expense-v2]",
+   "cited_doc_ids": [
+    "doc-stale-expense-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 331,
+   "latency_ms": 2002,
+   "output_tokens": 23,
+   "qid": "q188",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 600 requests per minute. [Sources: doc-stale-api-v1]",
+   "cited_doc_ids": [
+    "doc-stale-api-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 329,
+   "latency_ms": 2150,
+   "output_tokens": 25,
+   "qid": "q189",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 1000 requests per minute. [Sources: doc-stale-api-v2]",
+   "cited_doc_ids": [
+    "doc-stale-api-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 334,
+   "latency_ms": 2211,
+   "output_tokens": 26,
+   "qid": "q190",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 600 requests per minute. [Sources: doc-stale-api-v1]",
+   "cited_doc_ids": [
+    "doc-stale-api-v1"
+   ],
+   "escalated": false,
+   "input_tokens": 334,
+   "latency_ms": 2147,
+   "output_tokens": 25,
+   "qid": "q191",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 1000 requests per minute. [Sources: doc-stale-api-v2]",
+   "cited_doc_ids": [
+    "doc-stale-api-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 335,
+   "latency_ms": 2213,
+   "output_tokens": 26,
+   "qid": "q192",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 99.95%. [Sources: doc-stale-sla-v2]",
+   "cited_doc_ids": [
+    "doc-stale-sla-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 342,
+   "latency_ms": 2138,
+   "output_tokens": 25,
+   "qid": "q193",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 99.95%. [Sources: doc-stale-sla-v2]",
+   "cited_doc_ids": [
+    "doc-stale-sla-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 347,
+   "latency_ms": 2139,
+   "output_tokens": 25,
+   "qid": "q194",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 99.95%. [Sources: doc-stale-sla-v2]",
+   "cited_doc_ids": [
+    "doc-stale-sla-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 347,
+   "latency_ms": 2140,
+   "output_tokens": 25,
+   "qid": "q195",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 99.95%. [Sources: doc-stale-sla-v2]",
+   "cited_doc_ids": [
+    "doc-stale-sla-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 348,
+   "latency_ms": 2139,
+   "output_tokens": 25,
+   "qid": "q196",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 5 years. [Sources: doc-stale-retention-v2]",
+   "cited_doc_ids": [
+    "doc-stale-retention-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 315,
+   "latency_ms": 1943,
+   "output_tokens": 22,
+   "qid": "q197",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 5 years. [Sources: doc-stale-retention-v2]",
+   "cited_doc_ids": [
+    "doc-stale-retention-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 320,
+   "latency_ms": 1940,
+   "output_tokens": 22,
+   "qid": "q198",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 5 years. [Sources: doc-stale-retention-v2]",
+   "cited_doc_ids": [
+    "doc-stale-retention-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 320,
+   "latency_ms": 1942,
+   "output_tokens": 22,
+   "qid": "q199",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 5 years. [Sources: doc-stale-retention-v2]",
+   "cited_doc_ids": [
+    "doc-stale-retention-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 321,
+   "latency_ms": 1943,
+   "output_tokens": 22,
+   "qid": "q200",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 10%. [Sources: doc-stale-discount-v2]",
+   "cited_doc_ids": [
+    "doc-stale-discount-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 344,
+   "latency_ms": 1792,
+   "output_tokens": 22,
+   "qid": "q201",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 10%. [Sources: doc-stale-discount-v2]",
+   "cited_doc_ids": [
+    "doc-stale-discount-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 349,
+   "latency_ms": 1752,
+   "output_tokens": 22,
+   "qid": "q202",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 10%. [Sources: doc-stale-discount-v2]",
+   "cited_doc_ids": [
+    "doc-stale-discount-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 349,
+   "latency_ms": 1749,
+   "output_tokens": 22,
+   "qid": "q203",
+   "verdict": null
+  },
+  {
+   "action": "answer",
+   "answer_text": "According to the cited documents: 10%. [Sources: doc-stale-discount-v2]",
+   "cited_doc_ids": [
+    "doc-stale-discount-v2"
+   ],
+   "escalated": false,
+   "input_tokens": 350,
+   "latency_ms": 1751,
+   "output_tokens": 22,
+   "qid": "q204",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 197,
+   "latency_ms": 1294,
+   "output_tokens": 17,
+   "qid": "q205",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 194,
+   "latency_ms": 1294,
+   "output_tokens": 17,
+   "qid": "q206",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 190,
+   "latency_ms": 1293,
+   "output_tokens": 17,
+   "qid": "q207",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 189,
+   "latency_ms": 1293,
+   "output_tokens": 17,
+   "qid": "q208",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 198,
+   "latency_ms": 1295,
+   "output_tokens": 17,
+   "qid": "q209",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 187,
+   "latency_ms": 1293,
+   "output_tokens": 17,
+   "qid": "q210",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 189,
+   "latency_ms": 1293,
+   "output_tokens": 17,
+   "qid": "q211",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 190,
+   "latency_ms": 1293,
+   "output_tokens": 17,
+   "qid": "q212",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 196,
+   "latency_ms": 1312,
+   "output_tokens": 17,
+   "qid": "q213",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 188,
+   "latency_ms": 1312,
+   "output_tokens": 17,
+   "qid": "q214",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 191,
+   "latency_ms": 1313,
+   "output_tokens": 17,
+   "qid": "q215",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 188,
+   "latency_ms": 1313,
+   "output_tokens": 17,
+   "qid": "q216",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 199,
+   "latency_ms": 1313,
+   "output_tokens": 17,
+   "qid": "q217",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 197,
+   "latency_ms": 1313,
+   "output_tokens": 17,
+   "qid": "q218",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 198,
+   "latency_ms": 1311,
+   "output_tokens": 17,
+   "qid": "q219",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 194,
+   "latency_ms": 1312,
+   "output_tokens": 17,
+   "qid": "q220",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 193,
+   "latency_ms": 1309,
+   "output_tokens": 17,
+   "qid": "q221",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 195,
+   "latency_ms": 1309,
+   "output_tokens": 17,
+   "qid": "q222",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 190,
+   "latency_ms": 1309,
+   "output_tokens": 17,
+   "qid": "q223",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 189,
+   "latency_ms": 1309,
+   "output_tokens": 17,
+   "qid": "q224",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 191,
+   "latency_ms": 1292,
+   "output_tokens": 17,
+   "qid": "q225",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 194,
+   "latency_ms": 1293,
+   "output_tokens": 17,
+   "qid": "q226",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 190,
+   "latency_ms": 1292,
+   "output_tokens": 17,
+   "qid": "q227",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 191,
+   "latency_ms": 1293,
+   "output_tokens": 17,
+   "qid": "q228",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 187,
+   "latency_ms": 1275,
+   "output_tokens": 17,
+   "qid": "q229",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 190,
+   "latency_ms": 1275,
+   "output_tokens": 17,
+   "qid": "q230",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 191,
+   "latency_ms": 1275,
+   "output_tokens": 17,
+   "qid": "q231",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 198,
+   "latency_ms": 1277,
+   "output_tokens": 17,
+   "qid": "q232",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 198,
+   "latency_ms": 1269,
+   "output_tokens": 17,
+   "qid": "q233",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 186,
+   "latency_ms": 1259,
+   "output_tokens": 17,
+   "qid": "q234",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 188,
+   "latency_ms": 1258,
+   "output_tokens": 17,
+   "qid": "q235",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 184,
+   "latency_ms": 1258,
+   "output_tokens": 17,
+   "qid": "q236",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 184,
+   "latency_ms": 1234,
+   "output_tokens": 17,
+   "qid": "q237",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 188,
+   "latency_ms": 1234,
+   "output_tokens": 17,
+   "qid": "q238",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 184,
+   "latency_ms": 1234,
+   "output_tokens": 17,
+   "qid": "q239",
+   "verdict": null
+  },
+  {
+   "action": "abstain",
+   "answer_text": "The provided documents don't cover this, so I can't answer from sources.",
+   "cited_doc_ids": [],
+   "escalated": false,
+   "input_tokens": 186,
+   "latency_ms": 1231,
+   "output_tokens": 17,
+   "qid": "q240",
+   "verdict": null
+  }
+ ],
+ "simulated": false,
+ "system": "tuned_qwen3_8b_merged"
+}

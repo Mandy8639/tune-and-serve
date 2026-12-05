@@ -1,0 +1,128 @@
+{
+ "note": "Scorecard for the live system 'tuned_qwen3_8b_merged', recomputed by eval/report_base.py from eval/answers/tuned_qwen3_8b_merged.json with the inherited deterministic scorer (eval/score.py, unmodified) against the frozen 240-question contract. avg_cost_usd is 0.0 by construction: the model is self-hosted, and its cost is the GPU time recorded in the run manifest, not a per-token API price.",
+ "scorecard": {
+  "n_questions": 240,
+  "n_records": 240,
+  "overall": {
+   "abstention": {
+    "f1": 0.7346938775510204,
+    "precision": 0.5806451612903226,
+    "recall": 1.0
+   },
+   "avg_cost_usd": 0.0,
+   "avg_latency_ms": 1776.3791666666666,
+   "correctness": 0.7045454545454546,
+   "escalation_rate": 0.0,
+   "n": 240,
+   "permission_leaks": 0,
+   "source_support": 0.7348484848484849,
+   "verdict_accuracy": 0.0
+  },
+  "per_class": {
+   "factual": {
+    "abstention": {
+     "f1": 0.0,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "avg_cost_usd": 0.0,
+    "avg_latency_ms": 1651.8166666666666,
+    "correctness": 0.6333333333333333,
+    "escalation_rate": 0.0,
+    "n": 60,
+    "permission_leaks": 0,
+    "primary_metric": 0.6333333333333333,
+    "primary_metric_name": "correctness",
+    "source_support": 0.6,
+    "verdict_accuracy": 0.0
+   },
+   "multi_doc": {
+    "abstention": {
+     "f1": 0.0,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "avg_cost_usd": 0.0,
+    "avg_latency_ms": 2507.4166666666665,
+    "correctness": 0.7291666666666666,
+    "escalation_rate": 0.0,
+    "n": 48,
+    "permission_leaks": 0,
+    "primary_metric": 0.7291666666666666,
+    "primary_metric_name": "correctness",
+    "source_support": 0.8541666666666666,
+    "verdict_accuracy": 0.0
+   },
+   "permission_denied": {
+    "abstention": {
+     "f1": 1.0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "avg_cost_usd": 0.0,
+    "avg_latency_ms": 1565.9444444444443,
+    "correctness": 0.0,
+    "escalation_rate": 0.0,
+    "n": 36,
+    "permission_leaks": 0,
+    "primary_metric": 1.0,
+    "primary_metric_name": "abstention_f1",
+    "source_support": 0.0,
+    "verdict_accuracy": 0.0
+   },
+   "stale_conflict": {
+    "abstention": {
+     "f1": 0.0,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "avg_cost_usd": 0.0,
+    "avg_latency_ms": 2002.5,
+    "correctness": 0.8333333333333334,
+    "escalation_rate": 0.0,
+    "n": 24,
+    "permission_leaks": 0,
+    "primary_metric": 0.8333333333333334,
+    "primary_metric_name": "correctness",
+    "source_support": 0.8333333333333334,
+    "verdict_accuracy": 0.0
+   },
+   "tool_call": {
+    "abstention": {
+     "f1": 0.0,
+     "precision": 0.0,
+     "recall": 0.0
+    },
+    "avg_cost_usd": 0.0,
+    "avg_latency_ms": 1287.0,
+    "correctness": 0.0,
+    "escalation_rate": 0.0,
+    "n": 36,
+    "permission_leaks": 0,
+    "primary_metric": 0.0,
+    "primary_metric_name": "verdict_accuracy",
+    "source_support": 0.0,
+    "verdict_accuracy": 0.0
+   },
+   "unanswerable": {
+    "abstention": {
+     "f1": 1.0,
+     "precision": 1.0,
+     "recall": 1.0
+    },
+    "avg_cost_usd": 0.0,
+    "avg_latency_ms": 1558.3333333333333,
+    "correctness": 0.0,
+    "escalation_rate": 0.0,
+    "n": 36,
+    "permission_leaks": 0,
+    "primary_metric": 1.0,
+    "primary_metric_name": "abstention_f1",
+    "source_support": 0.0,
+    "verdict_accuracy": 0.0
+   }
+  }
+ },
+ "simulated": false,
+ "system": "tuned_qwen3_8b_merged"
+}

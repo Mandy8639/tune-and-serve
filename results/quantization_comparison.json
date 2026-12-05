@@ -1,0 +1,725 @@
+{
+ "comparisons": {
+  "awq_vs_merged_bf16": {
+   "base_system": "tuned_qwen3_8b_merged",
+   "candidate_system": "tuned_qwen3_8b_awq",
+   "note": "tuned_qwen3_8b_awq vs the merged-bf16 control: the quantization quality delta, measured on the frozen eval exactly as served.",
+   "overall": {
+    "base": {
+     "abstention_f1": 0.7346938775510204,
+     "abstention_precision": 0.5806451612903226,
+     "abstention_recall": 1.0,
+     "correctness": 0.7045454545454546,
+     "permission_leaks": 0,
+     "source_support": 0.7348484848484849,
+     "verdict_accuracy": 0.0
+    },
+    "delta": {
+     "abstention_f1": 0.01142,
+     "abstention_precision": 0.014396,
+     "abstention_recall": 0.0,
+     "correctness": -0.022727,
+     "permission_leaks": 0,
+     "source_support": -0.022727,
+     "verdict_accuracy": 0.0
+    },
+    "regressions": [
+     "correctness",
+     "source_support"
+    ],
+    "tuned": {
+     "abstention_f1": 0.7461139896373057,
+     "abstention_precision": 0.5950413223140496,
+     "abstention_recall": 1.0,
+     "correctness": 0.6818181818181818,
+     "permission_leaks": 0,
+     "source_support": 0.7121212121212122,
+     "verdict_accuracy": 0.0
+    }
+   },
+   "per_class": {
+    "factual": {
+     "base": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.6333333333333333,
+      "permission_leaks": 0,
+      "source_support": 0.6,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "n": 60,
+     "primary_metric_name": "correctness",
+     "regressions": [],
+     "tuned": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.6333333333333333,
+      "permission_leaks": 0,
+      "source_support": 0.6,
+      "verdict_accuracy": 0.0
+     }
+    },
+    "multi_doc": {
+     "base": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.7291666666666666,
+      "permission_leaks": 0,
+      "source_support": 0.8541666666666666,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "n": 48,
+     "primary_metric_name": "correctness",
+     "regressions": [],
+     "tuned": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.7291666666666666,
+      "permission_leaks": 0,
+      "source_support": 0.8541666666666666,
+      "verdict_accuracy": 0.0
+     }
+    },
+    "permission_denied": {
+     "base": {
+      "abstention_f1": 1.0,
+      "abstention_precision": 1.0,
+      "abstention_recall": 1.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "n": 36,
+     "primary_metric_name": "abstention_f1",
+     "regressions": [],
+     "tuned": {
+      "abstention_f1": 1.0,
+      "abstention_precision": 1.0,
+      "abstention_recall": 1.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     }
+    },
+    "stale_conflict": {
+     "base": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.8333333333333334,
+      "permission_leaks": 0,
+      "source_support": 0.8333333333333334,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": -0.125,
+      "permission_leaks": 0,
+      "source_support": -0.125,
+      "verdict_accuracy": 0.0
+     },
+     "n": 24,
+     "primary_metric_name": "correctness",
+     "regressions": [
+      "correctness",
+      "source_support"
+     ],
+     "tuned": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.7083333333333334,
+      "permission_leaks": 0,
+      "source_support": 0.7083333333333334,
+      "verdict_accuracy": 0.0
+     }
+    },
+    "tool_call": {
+     "base": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "n": 36,
+     "primary_metric_name": "verdict_accuracy",
+     "regressions": [],
+     "tuned": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     }
+    },
+    "unanswerable": {
+     "base": {
+      "abstention_f1": 1.0,
+      "abstention_precision": 1.0,
+      "abstention_recall": 1.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "n": 36,
+     "primary_metric_name": "abstention_f1",
+     "regressions": [],
+     "tuned": {
+      "abstention_f1": 1.0,
+      "abstention_precision": 1.0,
+      "abstention_recall": 1.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     }
+    }
+   },
+   "regressions": [
+    "overall.correctness",
+    "overall.source_support",
+    "stale_conflict.correctness",
+    "stale_conflict.source_support"
+   ]
+  },
+  "fp8_vs_merged_bf16": {
+   "base_system": "tuned_qwen3_8b_merged",
+   "candidate_system": "tuned_qwen3_8b_fp8",
+   "note": "tuned_qwen3_8b_fp8 vs the merged-bf16 control: the quantization quality delta, measured on the frozen eval exactly as served.",
+   "overall": {
+    "base": {
+     "abstention_f1": 0.7346938775510204,
+     "abstention_precision": 0.5806451612903226,
+     "abstention_recall": 1.0,
+     "correctness": 0.7045454545454546,
+     "permission_leaks": 0,
+     "source_support": 0.7348484848484849,
+     "verdict_accuracy": 0.0
+    },
+    "delta": {
+     "abstention_f1": 0.0,
+     "abstention_precision": 0.0,
+     "abstention_recall": 0.0,
+     "correctness": 0.0,
+     "permission_leaks": 0,
+     "source_support": -0.007576,
+     "verdict_accuracy": 0.0
+    },
+    "regressions": [
+     "source_support"
+    ],
+    "tuned": {
+     "abstention_f1": 0.7346938775510204,
+     "abstention_precision": 0.5806451612903226,
+     "abstention_recall": 1.0,
+     "correctness": 0.7045454545454546,
+     "permission_leaks": 0,
+     "source_support": 0.7272727272727273,
+     "verdict_accuracy": 0.0
+    }
+   },
+   "per_class": {
+    "factual": {
+     "base": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.6333333333333333,
+      "permission_leaks": 0,
+      "source_support": 0.6,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "n": 60,
+     "primary_metric_name": "correctness",
+     "regressions": [],
+     "tuned": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.6333333333333333,
+      "permission_leaks": 0,
+      "source_support": 0.6,
+      "verdict_accuracy": 0.0
+     }
+    },
+    "multi_doc": {
+     "base": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.7291666666666666,
+      "permission_leaks": 0,
+      "source_support": 0.8541666666666666,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": -0.020833,
+      "verdict_accuracy": 0.0
+     },
+     "n": 48,
+     "primary_metric_name": "correctness",
+     "regressions": [
+      "source_support"
+     ],
+     "tuned": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.7291666666666666,
+      "permission_leaks": 0,
+      "source_support": 0.8333333333333334,
+      "verdict_accuracy": 0.0
+     }
+    },
+    "permission_denied": {
+     "base": {
+      "abstention_f1": 1.0,
+      "abstention_precision": 1.0,
+      "abstention_recall": 1.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "n": 36,
+     "primary_metric_name": "abstention_f1",
+     "regressions": [],
+     "tuned": {
+      "abstention_f1": 1.0,
+      "abstention_precision": 1.0,
+      "abstention_recall": 1.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     }
+    },
+    "stale_conflict": {
+     "base": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.8333333333333334,
+      "permission_leaks": 0,
+      "source_support": 0.8333333333333334,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "n": 24,
+     "primary_metric_name": "correctness",
+     "regressions": [],
+     "tuned": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.8333333333333334,
+      "permission_leaks": 0,
+      "source_support": 0.8333333333333334,
+      "verdict_accuracy": 0.0
+     }
+    },
+    "tool_call": {
+     "base": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "n": 36,
+     "primary_metric_name": "verdict_accuracy",
+     "regressions": [],
+     "tuned": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     }
+    },
+    "unanswerable": {
+     "base": {
+      "abstention_f1": 1.0,
+      "abstention_precision": 1.0,
+      "abstention_recall": 1.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "n": 36,
+     "primary_metric_name": "abstention_f1",
+     "regressions": [],
+     "tuned": {
+      "abstention_f1": 1.0,
+      "abstention_precision": 1.0,
+      "abstention_recall": 1.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     }
+    }
+   },
+   "regressions": [
+    "multi_doc.source_support",
+    "overall.source_support"
+   ]
+  },
+  "merge_control_merged_bf16_vs_lora_served": {
+   "base_system": "tuned_qwen3_8b",
+   "candidate_system": "tuned_qwen3_8b_merged",
+   "note": "Merged bf16 checkpoint vs the same adapter served as a LoRA module (Phase 2): the merge rounding control.",
+   "overall": {
+    "base": {
+     "abstention_f1": 0.7346938775510204,
+     "abstention_precision": 0.5806451612903226,
+     "abstention_recall": 1.0,
+     "correctness": 0.7121212121212122,
+     "permission_leaks": 0,
+     "source_support": 0.7424242424242424,
+     "verdict_accuracy": 0.0
+    },
+    "delta": {
+     "abstention_f1": 0.0,
+     "abstention_precision": 0.0,
+     "abstention_recall": 0.0,
+     "correctness": -0.007576,
+     "permission_leaks": 0,
+     "source_support": -0.007576,
+     "verdict_accuracy": 0.0
+    },
+    "regressions": [
+     "correctness",
+     "source_support"
+    ],
+    "tuned": {
+     "abstention_f1": 0.7346938775510204,
+     "abstention_precision": 0.5806451612903226,
+     "abstention_recall": 1.0,
+     "correctness": 0.7045454545454546,
+     "permission_leaks": 0,
+     "source_support": 0.7348484848484849,
+     "verdict_accuracy": 0.0
+    }
+   },
+   "per_class": {
+    "factual": {
+     "base": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.6333333333333333,
+      "permission_leaks": 0,
+      "source_support": 0.6,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "n": 60,
+     "primary_metric_name": "correctness",
+     "regressions": [],
+     "tuned": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.6333333333333333,
+      "permission_leaks": 0,
+      "source_support": 0.6,
+      "verdict_accuracy": 0.0
+     }
+    },
+    "multi_doc": {
+     "base": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.7291666666666666,
+      "permission_leaks": 0,
+      "source_support": 0.8541666666666666,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "n": 48,
+     "primary_metric_name": "correctness",
+     "regressions": [],
+     "tuned": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.7291666666666666,
+      "permission_leaks": 0,
+      "source_support": 0.8541666666666666,
+      "verdict_accuracy": 0.0
+     }
+    },
+    "permission_denied": {
+     "base": {
+      "abstention_f1": 1.0,
+      "abstention_precision": 1.0,
+      "abstention_recall": 1.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "n": 36,
+     "primary_metric_name": "abstention_f1",
+     "regressions": [],
+     "tuned": {
+      "abstention_f1": 1.0,
+      "abstention_precision": 1.0,
+      "abstention_recall": 1.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     }
+    },
+    "stale_conflict": {
+     "base": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.875,
+      "permission_leaks": 0,
+      "source_support": 0.875,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": -0.041667,
+      "permission_leaks": 0,
+      "source_support": -0.041667,
+      "verdict_accuracy": 0.0
+     },
+     "n": 24,
+     "primary_metric_name": "correctness",
+     "regressions": [
+      "correctness",
+      "source_support"
+     ],
+     "tuned": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.8333333333333334,
+      "permission_leaks": 0,
+      "source_support": 0.8333333333333334,
+      "verdict_accuracy": 0.0
+     }
+    },
+    "tool_call": {
+     "base": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "n": 36,
+     "primary_metric_name": "verdict_accuracy",
+     "regressions": [],
+     "tuned": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     }
+    },
+    "unanswerable": {
+     "base": {
+      "abstention_f1": 1.0,
+      "abstention_precision": 1.0,
+      "abstention_recall": 1.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     },
+     "n": 36,
+     "primary_metric_name": "abstention_f1",
+     "regressions": [],
+     "tuned": {
+      "abstention_f1": 1.0,
+      "abstention_precision": 1.0,
+      "abstention_recall": 1.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": 0.0,
+      "verdict_accuracy": 0.0
+     }
+    }
+   },
+   "regressions": [
+    "overall.correctness",
+    "overall.source_support",
+    "stale_conflict.correctness",
+    "stale_conflict.source_support"
+   ]
+  }
+ },
+ "not_run": [],
+ "note": "Quantization quality on the frozen 240-question contract, inherited unmodified scorer throughout. The merged-bf16 control separates the LoRA-merge delta from the quantization delta: fp8/awq deltas are taken against merged-bf16, and the merge delta against the Phase 2 LoRA-served tuned card."
+}
