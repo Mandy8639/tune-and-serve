@@ -4,10 +4,14 @@
 =====================================================================
 STATUS: load generation implemented in Phase 1 and executed as a
 SMOKE benchmark (base bf16 config, concurrency 1 and 8, 16 prompts)
-against the live endpoint — see PHASE1_REPORT.md. The full Phase 3
-matrix (6 configurations x concurrency 1/8/32/64) has NOT run; every
-cell becomes a claim only after its raw log lands in bench/raw/ with
-its environment manifest (plan §3).
+against the live endpoint — see PHASE1_REPORT.md. Phase 3 (executed
+Dec 5, 2026 — see PHASE3_REPORT.md) runs the matrix defined by
+phase3_cells(): base vs LoRA-served tuned x {short, long} prompt
+profiles x concurrency {1, 4, 8, 16, 32} = 20 cells, driven on
+Modal by bench/modal_phase3.py. The wider Phase 0 plan matrix
+(FP8 / AWQ / prefix-caching / merged-weights cells) was descoped
+from Phase 3 and remains unrun — no number in this repo comes
+from those configurations.
 =====================================================================
 
 Behaviour: stream chat completions from the vLLM endpoint (SSE),
@@ -85,17 +89,21 @@ def extract_stream_metrics(events, total_ms: float) -> dict:
     ``events`` is a list of (elapsed_ms, payload-or-None) in arrival
     order. TTFT is the arrival time of the first chunk carrying
     content; output tokens come from the final usage block when the
-    server provides one, else from counting content chunks.
+    server provides one, else from counting content chunks. Prompt
+    tokens come from the same usage block (None when absent).
     """
     ttft_ms = None
     content_chunks = 0
     usage_tokens = None
+    prompt_tokens = None
     for elapsed, payload in events:
         if not payload:
             continue
         usage = payload.get("usage") or {}
         if usage.get("completion_tokens"):
             usage_tokens = int(usage["completion_tokens"])
+        if usage.get("prompt_tokens"):
+            prompt_tokens = int(usage["prompt_tokens"])
         choices = payload.get("choices") or []
         if choices:
             delta = choices[0].get("delta") or {}
@@ -107,6 +115,7 @@ def extract_stream_metrics(events, total_ms: float) -> dict:
         "ttft_ms": ttft_ms,
         "total_ms": total_ms,
         "output_tokens": usage_tokens if usage_tokens is not None else content_chunks,
+        "prompt_tokens": prompt_tokens,
     }
 
 
@@ -115,15 +124,20 @@ def summarize_run(records: list, wall_ms: float) -> dict:
 
     TPOT is the mean over successful requests with >1 output token of
     (total - TTFT) / (tokens - 1). Throughput uses the run's wall
-    clock, so concurrency is priced in honestly.
+    clock, so concurrency is priced in honestly. Latency percentiles
+    are over successful requests' end-to-end total_ms; prompt-token
+    stats cover successful requests whose usage block reported them.
     """
     ok = [r for r in records if not r.get("error")]
     ttfts = [r["ttft_ms"] for r in ok if r.get("ttft_ms") is not None]
+    totals = [r["total_ms"] for r in ok if r.get("total_ms") is not None]
     tpots = [
         (r["total_ms"] - r["ttft_ms"]) / (r["output_tokens"] - 1)
         for r in ok
         if r.get("ttft_ms") is not None and r.get("output_tokens", 0) > 1
     ]
+    prompt_toks = [r["prompt_tokens"] for r in ok
+                   if r.get("prompt_tokens") is not None]
     total_tokens = sum(r.get("output_tokens", 0) for r in ok)
     wall_s = wall_ms / 1000.0
     return {
@@ -132,8 +146,13 @@ def summarize_run(records: list, wall_ms: float) -> dict:
         "error_rate": (len(records) - len(ok)) / len(records) if records else 0.0,
         "ttft_p50_ms": percentile(ttfts, 50),
         "ttft_p95_ms": percentile(ttfts, 95),
+        "latency_p50_ms": percentile(totals, 50),
+        "latency_p95_ms": percentile(totals, 95),
         "tpot_ms": sum(tpots) / len(tpots) if tpots else 0.0,
         "output_tokens": total_tokens,
+        "prompt_tokens": sum(prompt_toks),
+        "prompt_tokens_mean": (sum(prompt_toks) / len(prompt_toks)
+                               if prompt_toks else 0.0),
         "output_tokens_per_sec": total_tokens / wall_s if wall_s else 0.0,
         "requests_per_sec": len(ok) / wall_s if wall_s else 0.0,
         "wall_ms": wall_ms,
@@ -180,6 +199,7 @@ def stream_completion(endpoint: str, model: str, messages: list,
             "ttft_ms": None,
             "total_ms": (time.monotonic() - started) * 1000,
             "output_tokens": 0,
+            "prompt_tokens": None,
             "error": f"{type(exc).__name__}: {exc}",
         }
 
@@ -218,6 +238,83 @@ def eval_prompts(n: int = 16) -> list:
     return prompts
 
 
+# ---------------------------------------------------------------------
+# Phase 3 matrix: prompt profiles + cell plan.
+# ---------------------------------------------------------------------
+
+PHASE3_CONCURRENCY = [1, 4, 8, 16, 32]
+PHASE3_REQUESTS = {"short": 96, "long": 64}
+PHASE3_LONG_TARGET_TOKENS = 4400
+PHASE3_MODELS = {"base": "qwen3-8b-base", "tuned": "qwen3-8b-tuned"}
+
+
+def phase3_cells() -> list:
+    """The executed Phase 3 matrix as concrete cell descriptors (pure).
+
+    2 models (base, LoRA-served tuned) x 2 prompt profiles (short =
+    frozen-eval prompt shape, long = multi-document context) x 5
+    concurrency levels = 20 cells. Cell order pairs base and tuned
+    adjacently at each (profile, concurrency) for a fair comparison.
+    """
+    cells = []
+    for profile in ("short", "long"):
+        for conc in PHASE3_CONCURRENCY:
+            for model_key in ("base", "tuned"):
+                cells.append({
+                    "cell": f"phase3_{model_key}_{profile}_c{conc}",
+                    "model_key": model_key,
+                    "served_model_name": PHASE3_MODELS[model_key],
+                    "profile": profile,
+                    "concurrency": conc,
+                    "n_requests": PHASE3_REQUESTS[profile],
+                })
+    return cells
+
+
+def long_context_prompts(n: int = 64, target_tokens: int = PHASE3_LONG_TARGET_TOKENS,
+                         count_tokens=None) -> list:
+    """Long-context prompts: eval questions over a stuffed corpus context.
+
+    Same system prompt and user-prompt shape as the frozen eval, but
+    the Retrieved-documents section carries whole-corpus document
+    blocks (every fact, not the retriever's top-3) accumulated in a
+    deterministic per-prompt rotation until the context reaches
+    ``target_tokens``. This is a serving workload (the RAG
+    long-context shape), NOT a scored eval — completions are never
+    graded. ``count_tokens`` maps text -> token count; the Modal
+    driver passes the model's real tokenizer, the default is a
+    chars/3.6 estimate used only by local tests.
+    """
+    sys.path.insert(0, str(ROOT / "eval"))
+    import run_eval  # noqa: E402  (repo-local module)
+
+    if count_tokens is None:
+        def count_tokens(text):  # rough local estimate; see docstring
+            return max(1, round(len(text) / 3.6))
+    questions = json.loads(
+        (ROOT / "data" / "eval_set.json").read_text())["questions"][:n]
+    docs = sorted(
+        json.loads((ROOT / "data" / "corpus.json").read_text())["docs"],
+        key=lambda d: d["id"])
+    prompts = []
+    for i, q in enumerate(questions):
+        offset = (i * 5) % len(docs)
+        ordered = docs[offset:] + docs[:offset]
+        blocks, total, j = [], 0, 0
+        while total < target_tokens:
+            block = run_eval._doc_block(ordered[j % len(ordered)],
+                                        max_facts=1000)
+            blocks.append(block)
+            total += count_tokens(block) + 1  # +1 for the joining newline
+            j += 1
+        context = "\n".join(blocks)
+        prompts.append([
+            {"role": "system", "content": run_eval.SYSTEM_PROMPT},
+            {"role": "user", "content": run_eval.build_user_prompt(q, context)},
+        ])
+    return prompts
+
+
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", default=str(HERE / "configs" / "benchmark_matrix.yaml"))
@@ -226,29 +323,54 @@ def main(argv=None) -> int:
     parser.add_argument("--model", default="qwen3-8b-base")
     parser.add_argument("--smoke", action="store_true",
                         help="Smoke subset: base bf16 at concurrency 1 and 8, "
-                             "16 eval prompts. The full matrix is Phase 3.")
+                             "16 eval prompts.")
+    parser.add_argument("--phase3", action="store_true",
+                        help="Run the executed Phase 3 matrix (phase3_cells(): "
+                             "base + tuned x short/long x concurrency "
+                             "1/4/8/16/32) against --endpoint, which must "
+                             "serve both qwen3-8b-base and qwen3-8b-tuned.")
     parser.add_argument("--out-dir", default=str(HERE / "raw"))
     args = parser.parse_args(argv)
 
     matrix = load_matrix(Path(args.config))
     plan = run_plan(matrix)
-    print(f"benchmark plan: {len(matrix['configurations'])} configurations "
-          f"x {len(matrix['concurrency_sweep'])} concurrency levels "
-          f"= {len(plan)} runs")
-    for r in plan:
-        print(f"  {r['config']:26s} concurrency={r['concurrency']}")
+    print(f"benchmark plan (config file): {len(matrix['configurations'])} "
+          f"configurations x {len(matrix['concurrency_sweep'])} concurrency "
+          f"levels = {len(plan)} runs")
     if not args.endpoint:
         print("DRY RUN: no endpoint given. No benchmark run is claimed "
               "without --endpoint.")
         return 0
-    if not args.smoke:
-        raise SystemExit(
-            "Only --smoke is implemented in Phase 1; the full matrix "
-            "driver is Phase 3 work."
-        )
-    prompts = eval_prompts(16)
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
+    if args.phase3:
+        prompts_by_profile = {
+            "short": eval_prompts(PHASE3_REQUESTS["short"]),
+            "long": long_context_prompts(PHASE3_REQUESTS["long"]),
+        }
+        for cell in phase3_cells():
+            records, summary = run_load(
+                args.endpoint, cell["served_model_name"],
+                prompts_by_profile[cell["profile"]], cell["concurrency"])
+            payload = dict(cell)
+            payload.update({
+                "label": "Phase 3 matrix cell — see PHASE3_REPORT.md",
+                "summary": summary, "records": records,
+            })
+            (out_dir / f"{cell['cell']}.json").write_text(json.dumps(
+                payload, indent=1, sort_keys=True) + "\n")
+            print(f"{cell['cell']}: ttft_p50={summary['ttft_p50_ms']:.0f}ms "
+                  f"ttft_p95={summary['ttft_p95_ms']:.0f}ms "
+                  f"tpot={summary['tpot_ms']:.1f}ms "
+                  f"out_tok/s={summary['output_tokens_per_sec']:.1f} "
+                  f"errors={summary['n_errors']}")
+        return 0
+    if not args.smoke:
+        raise SystemExit(
+            "Pass --smoke (Phase 1 subset) or --phase3 (the executed "
+            "Phase 3 matrix) with --endpoint."
+        )
+    prompts = eval_prompts(16)
     for conc in (1, 8):
         records, summary = run_load(args.endpoint, args.model, prompts, conc)
         name = f"smoke_base_bf16_c{conc}"

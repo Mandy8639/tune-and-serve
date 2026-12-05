@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-05",
+ "environment": {
+  "adapter": {
+   "mode": "LoRA module served alongside the base model (--enable-lora); weights NOT merged",
+   "name": "qwen3-8b-qlora-v1",
+   "served_as": "qwen3-8b-tuned",
+   "volume_path": "phase2_out/full-v1/adapter"
+  },
+  "generation": {
+   "chat_template_kwargs": {
+    "enable_thinking": false
+   },
+   "max_tokens": 256,
+   "note": "Identical generation settings for every cell; completions are a serving workload, never scored.",
+   "seed": 42,
+   "temperature": 0.0
+  },
+  "gpu": "NVIDIA L4, 620.70.06, 23034 MiB",
+  "gpu_memory_used_mib_after_cells": 19694,
+  "gpu_memory_used_mib_after_start": 19392,
+  "gpu_requested": "L4",
+  "model": "Qwen/Qwen3-8B",
+  "prompt_profiles": {
+   "long": {
+    "n_prompts": 64,
+    "prompt_tokens_max": 4601,
+    "prompt_tokens_mean": 4555.6,
+    "prompt_tokens_min": 4514
+   },
+   "short": {
+    "n_prompts": 96,
+    "prompt_tokens_max": 356,
+    "prompt_tokens_mean": 324.3,
+    "prompt_tokens_min": 296
+   }
+  },
+  "provider": "Modal",
+  "serve_command": "/usr/local/bin/vllm serve Qwen/Qwen3-8B --served-model-name qwen3-8b-base --host 0.0.0.0 --port 8000 --dtype bfloat16 --max-model-len 8192 --gpu-memory-utilization 0.9 --seed 42 --enable-lora --lora-modules qwen3-8b-tuned=/hf-cache/phase2_out/full-v1/adapter",
+  "server_log_tail": ") INFO 12-05 09:45:37 [loggers.py:335] Engine 000: Avg prompt throughput: 1777.3 tokens/s, Avg generation throughput: 14.2 tokens/s, Running: 1 reqs, Waiting: 0 reqs, GPU KV cache usage: 34.8%, Prefix cache hit rate: 4.2%\n(APIServer pid=24) INFO 12-05 09:45:40 [launcher.py:256] [shutdown] API server: shutdown triggered\n(APIServer pid=24) INFO 12-05 09:45:40 [launcher.py:269] [shutdown] API server: stopping engine client mode=abort timeout=0s\n(APIServer pid=24) INFO 12-05 09:45:40 [core_client.py:822] [shutdown] MPClient: start timeout=0s\n(APIServer pid=24) INFO 12-05 09:45:40 [core_client.py:824] [shutdown] MPClient: stopping engine manager\n(APIServer pid=24) INFO 12-05 09:45:40 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore\n(APIServer pid=24) WARNING 12-05 09:45:40 [utils.py:648] [shutdown] Process manager: force killing remaining processes count=1\n(APIServer pid=24) WARNING 12-05 09:45:40 [utils.py:653] [shutdown] Process manager: force killing remaining process EngineCore pid 49\n(APIServer pid=24) INFO 12-05 09:45:40 [core_client.py:826] [shutdown] MPClient: engine manager stopped\n(APIServer pid=24) INFO 12-05 09:45:40 [core_client.py:827] [shutdown] MPClient: cleaning up background resources\n(APIServer pid=24) INFO 12-05 09:45:40 [core_client.py:829] [shutdown] MPClient: complete\n(APIServer pid=24) INFO 12-05 09:45:40 [launcher.py:278] [shutdown] API server: engine client stopped\n(APIServer pid=24) INFO 12-05 09:45:40 [launcher.py:281] [shutdown] API server: signalling HTTP server shutdown\n(APIServer pid=24) INFO 12-05 09:45:40 [launcher.py:304] [shutdown] API server: shutting down FastAPI HTTP server\nINFO:     Shutting down\nINFO:     Waiting for application shutdown.\nINFO:     Application shutdown complete.\n/usr/local/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown\n  warnings.warn('resource_tracker: There appear to be %d '\n",
+  "torch_version": "2.14.0+cu130",
+  "vllm_version": "0.34.0"
+ },
+ "gpu_seconds_billed_basis": 2617.0,
+ "phase": 3,
+ "spend_basis": "GPU-seconds x Modal's published L4 rate $0.000206/s (plan \u00a78, checked Dec 4, 2026). ESTIMATE \u2014 not a Modal billing figure. Image builds are billed separately by Modal at CPU rates and are not in this number.",
+ "spend_estimate_usd": 0.5391,
+ "timings": {
+  "cells_s": 2372.8,
+  "server_start_s": 220.1,
+  "total_container_s": 2617.0,
+  "warmup_s": 6.6
+ }
+}

@@ -17,6 +17,17 @@
 - `smoke_benchmark.json` — Phase 1 smoke benchmark summaries (base bf16,
   concurrency 1 and 8), lifted from `bench/raw/smoke_*.json`. NOT the
   Phase 3 matrix.
+- `benchmarks.json` — Phase 3 (2026-12-05): the 20-cell serving
+  benchmark matrix (base vs LoRA-served tuned × short/long prompt
+  profiles × concurrency 1–32), recomputed from `bench/raw/phase3_*.json`
+  by `bench/summarize_benchmarks.py`, with the base-vs-tuned comparison
+  rows. See `PHASE3_REPORT.md`.
+- `phase3_run_manifest.json` — the Phase 3 run's environment manifest
+  (GPU, versions, serve command, prompt-profile measurements, GPU
+  memory, timings, GPU-seconds, spend estimate).
+- `phase3_spend_ledger.json` — Phase 3 spend ledger (measured matrix
+  run + an explicitly unmeasured estimate for the killed attempts and
+  diagnostic probe; see `PHASE3_REPORT.md` §5).
 
 Future files (`base_vs_tuned_scorecard.json`, `benchmarks.json`, the
 cost model) are produced by the later GPU phases and are always

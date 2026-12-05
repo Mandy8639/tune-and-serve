@@ -1,0 +1,22 @@
+{
+ "cumulative_estimate_usd": 0.7307,
+ "cumulative_gpu_s": 3547.0,
+ "entries": [
+  {
+   "estimate_usd": 0.5391,
+   "gpu_s": 2617.0,
+   "mode": "bench-matrix",
+   "tag": "phase3",
+   "via": "modal_call.py + pull_results.py"
+  },
+  {
+   "estimate_usd": 0.1916,
+   "gpu_s": 930,
+   "measured": false,
+   "mode": "killed-attempts-and-probe",
+   "note": "UNMEASURED estimate (app lifetimes) for Phase 3 attempt 1 (killed during server start after the prompt-stats bug was spotted), attempt 2 (killed on a misreading of polling elapsed times; it was progressing normally), and the diagnostic probe run \u2014 see PHASE3_REPORT.md. No benchmark data from any of the three is used anywhere.",
+   "tag": "phase3"
+  }
+ ],
+ "note": "Phase 3 spend ledger. GPU-seconds measured in-container per Modal invocation; USD figures are ESTIMATES (GPU-seconds x Modal's published L4 rate $0.000206/s, plan \u00a78) \u2014 not billing exports. CPU-side artifact downloads are not GPU time and are excluded."
+}

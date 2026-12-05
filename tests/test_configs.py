@@ -35,13 +35,21 @@ def test_serve_config_renders_expected_command():
     assert serve_vllm.main(["--config", str(ROOT / "serve" / "configs" / "base_qwen3_8b.yaml")]) == 0
 
 
-def test_bench_matrix_expands_to_24_runs():
+def test_bench_matrix_expands_to_phase3_runs():
     import load_harness
     matrix = load_harness.load_matrix(ROOT / "bench" / "configs" / "benchmark_matrix.yaml")
     plan = load_harness.run_plan(matrix)
-    assert len(matrix["configurations"]) == 6
-    assert matrix["concurrency_sweep"] == [1, 8, 32, 64]
-    assert len(plan) == 24
+    assert len(matrix["configurations"]) == 4
+    assert matrix["concurrency_sweep"] == [1, 4, 8, 16, 32]
+    assert len(plan) == 20
+    # The YAML mirrors the executable plan in load_harness.phase3_cells().
+    cells = load_harness.phase3_cells()
+    assert len(cells) == 20
+    assert {(c["model_key"], c["profile"]) for c in cells} == {
+        ("base", "short"), ("base", "long"),
+        ("tuned", "short"), ("tuned", "long")}
+    assert {c["concurrency"] for c in cells} == {1, 4, 8, 16, 32}
+    assert all(64 <= c["n_requests"] <= 128 for c in cells)
 
 
 def test_eval_runner_parsing():
