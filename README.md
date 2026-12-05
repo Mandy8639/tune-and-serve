@@ -1,9 +1,11 @@
 # Tune & Serve — a measured open-weights fine-tune and vLLM serving loop
 
-**Status: Phases 0–3 complete (contract + dataset, base served and
-scored, QLoRA fine-tune trained and scored base-vs-tuned, benchmark
-matrix executed). The cost analysis/dashboard (Phase 4) has not
-run — see the honesty section and the claim map.**
+**Status: all phases complete (0–4).** Contract + dataset, base
+served and scored, QLoRA fine-tune trained and scored base-vs-tuned,
+benchmark matrix executed, and the cost analysis + static dashboard
+(Phase 4) shipped in `docs/`. Every claim below points at the
+artifact that proves it; configurations that never ran are marked
+NOT RUN and claimed nowhere.
 
 One coherent industry-shaped loop, built to close two specific gaps
 with measured, reproducible, project-level evidence:
@@ -27,7 +29,7 @@ SERVE BOTH  vLLM, base + LoRA adapter side by side             ← Phases 1–2 
 BENCHMARK  TTFT/TPOT/throughput, base vs LoRA-served tuned       ← Phase 3 ✅
         │
         ▼
-COST ANALYSIS + static dashboard from the frozen result JSON   ← Phase 4 ⬜
+COST ANALYSIS + static dashboard from the frozen result JSON   ← Phase 4 ✅
 ```
 
 The fine-tuning task is **grounded answering with exact citation
@@ -39,7 +41,7 @@ support: right answers, almost no citations — exactly the
 format-and-discipline failure SFT is used to fix). Every dimension is
 scored by a deterministic scorer. No LLM judge.
 
-## Phase 0 deliverables (this commit)
+## Phase 0 deliverables (the foundation the GPU phases built on)
 
 - `data/` — the frozen corpus + 240-question contract + deterministic
   scorer, copied byte-for-byte from
@@ -54,10 +56,13 @@ scored by a deterministic scorer. No LLM judge.
   0 duplicate questions, 0 shared question 8-grams
   (`dataset/DATASET.md`, `dataset/leak_scan.py`).
 - `train/`, `serve/`, `bench/`, `eval/run_eval.py` — configs and
-  entry points for the GPU phases, written and locally tested,
-  **deliberately unimplemented past the dry-run point** and marked
-  NOT YET RUN in every file.
-- `tests/` — 19 local tests, all passing, no GPU required:
+  entry points for the GPU phases. In Phase 0 these were written and
+  locally tested but deliberately unimplemented past the dry-run
+  point; Phases 1–3 executed them as designed (see the phase
+  reports).
+- `tests/` — 19 local tests at Phase 0, all passing, no GPU required
+  (the suite has grown with each phase; current count in
+  `PHASE4_REPORT.md`):
   `python3 -m venv .venv && .venv/bin/pip install pyyaml pytest &&
   .venv/bin/python -m pytest tests/ -q`
 
@@ -75,7 +80,7 @@ table is the plan's map with each row's current status.
 | "Served base and tuned models with vLLM" | `serve/` configs + eval/benchmark raw logs against the live endpoint | ✅ Both halves — Phase 1: base served + evaluated (`results/phase1_run_manifest.json`). Phase 2: base + adapter served side by side in one vLLM server, tuned model evaluated on the full frozen 240 (`results/phase2_frozen_eval_full-v1.json`) |
 | "Measured LoRA-serving trade-offs (base vs adapter-served)" | Benchmark matrix with per-cell raw logs (`bench/raw/phase3_*.json`, recomputed into `results/benchmarks.json`) | ✅ Phase 3 — 20 cells (short ~324 tok / long ~4,556 tok prompts × concurrency 1–32), 1,600 requests, 0 errors: LoRA TPOT overhead ~+5% at concurrency 1 → +12–20% under load, outweighed in end-to-end latency by the tuned model's shorter outputs (26 vs 39 tok/req short); long-context throughput is KV-bound on the L4 from concurrency 4 (`PHASE3_REPORT.md`) |
 | "Measured FP8/AWQ quantization, prefix caching" | Benchmark matrix cells for those configurations | ⬜ NOT RUN — descoped from Phase 3 (see `PHASE3_REPORT.md` §5); no claim |
-| "Self-hosting costs $Y/1M tokens; break-even at W% utilisation" | Cost model from measured throughput + logged GPU bills | ⬜ Phase 4 |
+| "Self-hosting costs $Y/1M tokens; break-even at W% utilisation" | Cost model derived from the measured Phase 3 cells + phase ledgers (`bench/cost_analysis.py` → `results/cost_analysis.json`) | ✅ Phase 4 — total reproduce cost **≈ $1.67 estimated** (8,082 GPU-s; ≈ $1.76 at the Phase 1 worst case). Self-host blended cost at peak cells: short $0.081 (tuned) / $0.101 (base) per 1M tokens, long $0.106 / $0.113. Vs OpenRouter's list price for hosted Qwen3-8B (external price reference, retrieved 2026-12-05 — not a measurement): break-even utilisation **57% (tuned) / 66% (base)** on the short mix, **89% / 94%** on the long mix — the KV-bound L4 barely wins on long-context traffic |
 
 ## Stack (pinned in `requirements.txt`)
 
@@ -89,9 +94,10 @@ table is the plan's map with each row's current status.
   Silicon — vLLM does not run natively on it) nor the dev VM has a
   CUDA GPU. Everything so far ran on a Modal L4 (serving *and*
   training — measured GPU-seconds justified it over a 40 GB card,
-  see `PHASE2_REPORT.md`); cumulative spend after Phase 3 is
-  **≈ $1.67–1.73 estimated** against the owner's rule that the
-  whole build finish within the $30 free Modal credits.
+  see `PHASE2_REPORT.md`); the whole build's final spend is
+  **≈ $1.67 estimated** (Phase 4 added $0 — local compute only)
+  against the owner's rule that the whole build finish within the
+  $30 free Modal credits.
 
 ## Honesty section — what this project is and is not
 
@@ -108,9 +114,9 @@ table is the plan's map with each row's current status.
   contract is the author's own — a real measurement, disclosed as such,
   same as the predecessor repos.
 - **The endpoint is not live 24/7.** Serving runs on rented GPUs on
-  recorded dates. When the dashboard ships (Phase 4) it will say so
-  plainly and include the one-command launch script instead of
-  pretending to be a live demo.
+  recorded dates. The dashboard in `docs/` says so plainly at the
+  top and prints the exact serve command instead of pretending to
+  be a live demo.
 - **Phase 0's inherited answer files are simulator outputs** (see
   `data/ATTRIBUTION.md`). They prove the scorer is intact; they are
   not results for any real model, and no number from them describes
@@ -125,9 +131,10 @@ train/     QLoRA training (executed, Phase 2) + Modal drivers + published adapte
 eval/      inherited scorer, reproduction report, endpoint runner, dev metrics, comparison
 serve/     vLLM launch configs (base + tuned) + renderer (Phases 1–3)
 bench/     benchmark matrix + load harness (Phase 3)
-results/   published source scorecard + Phase 0 reproduction
-docs/      GitHub Pages dashboard (Phase 4 — placeholder)
-tests/     19 local tests, no GPU required
+results/   published source scorecard + per-phase result JSON (scorecards, benchmarks, ledgers, cost analysis)
+dashboard/ Vite source for the dashboard (data snapshot generated from results/ by bench/build_dashboard_data.py)
+docs/      built GitHub Pages dashboard (Phase 4) — static, data bundled at build time, no runtime requests
+tests/     local tests, no GPU required (count in PHASE4_REPORT.md)
 ```
 
 ## Cost log
@@ -138,6 +145,8 @@ tests/     19 local tests, no GPU required
 | 1 | Modal | L4 | ~4.8 GPU-min (290.6 s successful attempt; one preempted attempt adds an unmeasured partial — estimate covers $0.06–0.12) | ~$0.06 (estimate) |
 | 2 | Modal | L4 | ~70.7 GPU-min (4,244.5 s: smoke train + dev-eval, full train 3,133.5 s, dev-eval, frozen eval — per-run ledger in `results/phase2_spend_ledger.json`) | ~$0.87 (estimate) |
 | 3 | Modal | L4 | ~59.1 GPU-min (3,547.0 s: measured matrix run 2,617.0 s + ~930 s unmeasured estimate for two killed attempts and a diagnostic probe — ledger in `results/phase3_spend_ledger.json`) | ~$0.73 (estimate) |
+| 4 | local | — | — | $0 |
+| **Total** | | | **~134.7 GPU-min (8,082.1 s)** | **~$1.67 (estimate; ≈ $1.76 at the Phase 1 worst case)** |
 
 (GPU phases append rows as they run. Spend figures are estimates from
 GPU-seconds × the provider's published per-second rate — see

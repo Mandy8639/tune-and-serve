@@ -2,9 +2,12 @@
 """vLLM serving launcher — tune-and-serve Phases 1 and 3.
 
 =====================================================================
-STATUS: SCAFFOLD — NOT YET RUN. No vLLM server has been started from
-this repo; there is no live endpoint. In Phase 0 this script only
-renders the exact `vllm serve` command from a YAML config (dry run).
+STATUS: EXECUTED — Phases 1–3. This launcher's rendered command is
+the exact one the Phase 1 run served the base model with (see
+results/phase1_run_manifest.json); Phases 2–3 served base + the
+LoRA adapter side by side in one server via the Modal drivers.
+There is still no live endpoint: serving exists only inside the
+recorded runs.
 =====================================================================
 
 Phase 1 usage (on the rented GPU box / Modal function):

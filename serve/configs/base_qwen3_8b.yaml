@@ -1,4 +1,4 @@
-# vLLM serving config — base Qwen3-8B (Phase 1, NOT YET RUN)
+# vLLM serving config — base Qwen3-8B (Phase 1, EXECUTED 2026-12-05)
 # =====================================================================
 # STATUS: scaffold only. No vLLM server has been started from this
 # repo. Phase 1 runs this on a rented GPU (Modal L4 recommended —

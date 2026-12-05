@@ -2,8 +2,11 @@
 __pycache__/
 .pytest_cache/
 *.pyc
-# Phase 2+ run outputs (adapters are published to HF Hub + repo releases)
+# Phase 2+ run outputs (adapter weights are published via repo releases; HF Hub pending)
 train/runs/
 train/adapters/
 bench/raw/
 /answers/
+
+# Dashboard build artifacts
+dashboard/node_modules/

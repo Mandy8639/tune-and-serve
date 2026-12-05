@@ -1,0 +1,639 @@
+{
+ "generated_from": "results/ committed JSONs via bench/build_dashboard_data.py",
+ "run_date": "2026-12-05",
+ "eval": {
+  "overall": {
+   "base": {
+    "abstention_f1": 0.686,
+    "abstention_precision": 0.522,
+    "abstention_recall": 1.0,
+    "correctness": 0.598,
+    "permission_leaks": 0,
+    "source_support": 0.617,
+    "verdict_accuracy": 0.0
+   },
+   "tuned": {
+    "abstention_f1": 0.735,
+    "abstention_precision": 0.581,
+    "abstention_recall": 1.0,
+    "correctness": 0.712,
+    "permission_leaks": 0,
+    "source_support": 0.742,
+    "verdict_accuracy": 0.0
+   },
+   "delta": {
+    "abstention_f1": 0.049,
+    "abstention_precision": 0.059,
+    "abstention_recall": 0.0,
+    "correctness": 0.114,
+    "permission_leaks": 0,
+    "source_support": 0.125,
+    "verdict_accuracy": 0.0
+   }
+  },
+  "per_class": {
+   "factual": {
+    "n": 60,
+    "primary_metric": "correctness",
+    "base": 0.6,
+    "tuned": 0.633,
+    "delta": 0.033,
+    "regressions": [],
+    "base_source_support": 0.567,
+    "tuned_source_support": 0.6
+   },
+   "multi_doc": {
+    "n": 48,
+    "primary_metric": "correctness",
+    "base": 0.771,
+    "tuned": 0.729,
+    "delta": -0.042,
+    "regressions": [
+     "correctness",
+     "source_support"
+    ],
+    "base_source_support": 0.865,
+    "tuned_source_support": 0.854
+   },
+   "permission_denied": {
+    "n": 36,
+    "primary_metric": "abstention_f1",
+    "base": 1.0,
+    "tuned": 1.0,
+    "delta": 0.0,
+    "regressions": [],
+    "base_source_support": 0.0,
+    "tuned_source_support": 0.0
+   },
+   "stale_conflict": {
+    "n": 24,
+    "primary_metric": "correctness",
+    "base": 0.25,
+    "tuned": 0.875,
+    "delta": 0.625,
+    "regressions": [],
+    "base_source_support": 0.25,
+    "tuned_source_support": 0.875
+   },
+   "tool_call": {
+    "n": 36,
+    "primary_metric": "verdict_accuracy",
+    "base": 0.0,
+    "tuned": 0.0,
+    "delta": 0.0,
+    "regressions": [],
+    "base_source_support": 0.0,
+    "tuned_source_support": 0.0
+   },
+   "unanswerable": {
+    "n": 36,
+    "primary_metric": "abstention_f1",
+    "base": 1.0,
+    "tuned": 1.0,
+    "delta": 0.0,
+    "regressions": [],
+    "base_source_support": 0.0,
+    "tuned_source_support": 0.0
+   }
+  },
+  "regressions": [
+   "multi_doc.correctness",
+   "multi_doc.source_support"
+  ]
+ },
+ "benchmarks": {
+  "environment": {
+   "gpu": "NVIDIA L4, 620.70.06, 23034 MiB",
+   "vllm_version": "0.34.0",
+   "model": "Qwen/Qwen3-8B",
+   "adapter": "qwen3-8b-qlora-v1",
+   "total_requests": 1600,
+   "total_errors": 0,
+   "serve_command": "/usr/local/bin/vllm serve Qwen/Qwen3-8B --served-model-name qwen3-8b-base --host 0.0.0.0 --port 8000 --dtype bfloat16 --max-model-len 8192 --gpu-memory-utilization 0.9 --seed 42 --enable-lora --lora-modules qwen3-8b-tuned=/hf-cache/phase2_out/full-v1/adapter"
+  },
+  "cells": [
+   {
+    "model": "base",
+    "profile": "long",
+    "concurrency": 1,
+    "ttft_p50_ms": 1511,
+    "ttft_p95_ms": 1540,
+    "latency_p50_ms": 3405,
+    "latency_p95_ms": 4519,
+    "tpot_ms": 62.485,
+    "output_tokens_per_sec": 9.444,
+    "requests_per_sec": 0.283,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 4563,
+    "mean_output_tokens": 33.422,
+    "cost_per_1000_requests_usd": 0.7291,
+    "cost_per_1m_blended_tokens_usd": 0.1586
+   },
+   {
+    "model": "base",
+    "profile": "long",
+    "concurrency": 4,
+    "ttft_p50_ms": 6492,
+    "ttft_p95_ms": 8240,
+    "latency_p50_ms": 9855,
+    "latency_p95_ms": 12308,
+    "tpot_ms": 100.45,
+    "output_tokens_per_sec": 13.393,
+    "requests_per_sec": 0.393,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 4563,
+    "mean_output_tokens": 34.078,
+    "cost_per_1000_requests_usd": 0.5242,
+    "cost_per_1m_blended_tokens_usd": 0.114
+   },
+   {
+    "model": "base",
+    "profile": "long",
+    "concurrency": 8,
+    "ttft_p50_ms": 16230,
+    "ttft_p95_ms": 18186,
+    "latency_p50_ms": 19906,
+    "latency_p95_ms": 21570,
+    "tpot_ms": 105.52,
+    "output_tokens_per_sec": 13.265,
+    "requests_per_sec": 0.397,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 4563,
+    "mean_output_tokens": 33.422,
+    "cost_per_1000_requests_usd": 0.519,
+    "cost_per_1m_blended_tokens_usd": 0.1129
+   },
+   {
+    "model": "base",
+    "profile": "long",
+    "concurrency": 16,
+    "ttft_p50_ms": 36828,
+    "ttft_p95_ms": 39380,
+    "latency_p50_ms": 40067,
+    "latency_p95_ms": 43374,
+    "tpot_ms": 103.009,
+    "output_tokens_per_sec": 13.411,
+    "requests_per_sec": 0.394,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 4563,
+    "mean_output_tokens": 34.078,
+    "cost_per_1000_requests_usd": 0.5235,
+    "cost_per_1m_blended_tokens_usd": 0.1139
+   },
+   {
+    "model": "base",
+    "profile": "long",
+    "concurrency": 32,
+    "ttft_p50_ms": 74317,
+    "ttft_p95_ms": 78267,
+    "latency_p50_ms": 77666,
+    "latency_p95_ms": 81954,
+    "tpot_ms": 105.447,
+    "output_tokens_per_sec": 13.21,
+    "requests_per_sec": 0.398,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 4563,
+    "mean_output_tokens": 33.172,
+    "cost_per_1000_requests_usd": 0.5173,
+    "cost_per_1m_blended_tokens_usd": 0.1126
+   },
+   {
+    "model": "tuned",
+    "profile": "long",
+    "concurrency": 1,
+    "ttft_p50_ms": 1630,
+    "ttft_p95_ms": 1658,
+    "latency_p50_ms": 3030,
+    "latency_p95_ms": 4039,
+    "tpot_ms": 65.338,
+    "output_tokens_per_sec": 7.781,
+    "requests_per_sec": 0.314,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 4563,
+    "mean_output_tokens": 24.781,
+    "cost_per_1000_requests_usd": 0.6561,
+    "cost_per_1m_blended_tokens_usd": 0.143
+   },
+   {
+    "model": "tuned",
+    "profile": "long",
+    "concurrency": 4,
+    "ttft_p50_ms": 6242,
+    "ttft_p95_ms": 7576,
+    "latency_p50_ms": 9081,
+    "latency_p95_ms": 11092,
+    "tpot_ms": 120.081,
+    "output_tokens_per_sec": 10.479,
+    "requests_per_sec": 0.423,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 4563,
+    "mean_output_tokens": 24.75,
+    "cost_per_1000_requests_usd": 0.4865,
+    "cost_per_1m_blended_tokens_usd": 0.1061
+   },
+   {
+    "model": "tuned",
+    "profile": "long",
+    "concurrency": 8,
+    "ttft_p50_ms": 15630,
+    "ttft_p95_ms": 17294,
+    "latency_p50_ms": 18446,
+    "latency_p95_ms": 20413,
+    "tpot_ms": 121.454,
+    "output_tokens_per_sec": 10.471,
+    "requests_per_sec": 0.423,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 4563,
+    "mean_output_tokens": 24.75,
+    "cost_per_1000_requests_usd": 0.4869,
+    "cost_per_1m_blended_tokens_usd": 0.1061
+   },
+   {
+    "model": "tuned",
+    "profile": "long",
+    "concurrency": 16,
+    "ttft_p50_ms": 34282,
+    "ttft_p95_ms": 36711,
+    "latency_p50_ms": 37153,
+    "latency_p95_ms": 39609,
+    "tpot_ms": 118.69,
+    "output_tokens_per_sec": 10.469,
+    "requests_per_sec": 0.423,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 4563,
+    "mean_output_tokens": 24.75,
+    "cost_per_1000_requests_usd": 0.487,
+    "cost_per_1m_blended_tokens_usd": 0.1062
+   },
+   {
+    "model": "tuned",
+    "profile": "long",
+    "concurrency": 32,
+    "ttft_p50_ms": 70571,
+    "ttft_p95_ms": 73115,
+    "latency_p50_ms": 72651,
+    "latency_p95_ms": 75767,
+    "tpot_ms": 117.143,
+    "output_tokens_per_sec": 10.434,
+    "requests_per_sec": 0.426,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 4563,
+    "mean_output_tokens": 24.5,
+    "cost_per_1000_requests_usd": 0.4837,
+    "cost_per_1m_blended_tokens_usd": 0.1055
+   },
+   {
+    "model": "base",
+    "profile": "short",
+    "concurrency": 1,
+    "ttft_p50_ms": 162,
+    "ttft_p95_ms": 168,
+    "latency_p50_ms": 2206,
+    "latency_p95_ms": 4015,
+    "tpot_ms": 60.05,
+    "output_tokens_per_sec": 15.964,
+    "requests_per_sec": 0.41,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 331,
+    "mean_output_tokens": 38.979,
+    "cost_per_1000_requests_usd": 0.503,
+    "cost_per_1m_blended_tokens_usd": 1.3583
+   },
+   {
+    "model": "base",
+    "profile": "short",
+    "concurrency": 4,
+    "ttft_p50_ms": 235,
+    "ttft_p95_ms": 344,
+    "latency_p50_ms": 2588,
+    "latency_p95_ms": 4544,
+    "tpot_ms": 66.871,
+    "output_tokens_per_sec": 54.73,
+    "requests_per_sec": 1.401,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 331,
+    "mean_output_tokens": 39.062,
+    "cost_per_1000_requests_usd": 0.147,
+    "cost_per_1m_blended_tokens_usd": 0.397
+   },
+   {
+    "model": "base",
+    "profile": "short",
+    "concurrency": 8,
+    "ttft_p50_ms": 263,
+    "ttft_p95_ms": 548,
+    "latency_p50_ms": 2812,
+    "latency_p95_ms": 4796,
+    "tpot_ms": 71.943,
+    "output_tokens_per_sec": 96.513,
+    "requests_per_sec": 2.475,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 331,
+    "mean_output_tokens": 38.99,
+    "cost_per_1000_requests_usd": 0.0832,
+    "cost_per_1m_blended_tokens_usd": 0.2247
+   },
+   {
+    "model": "base",
+    "profile": "short",
+    "concurrency": 16,
+    "ttft_p50_ms": 314,
+    "ttft_p95_ms": 982,
+    "latency_p50_ms": 3413,
+    "latency_p95_ms": 5433,
+    "tpot_ms": 83.038,
+    "output_tokens_per_sec": 157.17,
+    "requests_per_sec": 4.032,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 331,
+    "mean_output_tokens": 38.979,
+    "cost_per_1000_requests_usd": 0.0511,
+    "cost_per_1m_blended_tokens_usd": 0.138
+   },
+   {
+    "model": "base",
+    "profile": "short",
+    "concurrency": 32,
+    "ttft_p50_ms": 495,
+    "ttft_p95_ms": 1989,
+    "latency_p50_ms": 4598,
+    "latency_p95_ms": 6714,
+    "tpot_ms": 110.702,
+    "output_tokens_per_sec": 215.6,
+    "requests_per_sec": 5.531,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 331,
+    "mean_output_tokens": 38.979,
+    "cost_per_1000_requests_usd": 0.0372,
+    "cost_per_1m_blended_tokens_usd": 0.1006
+   },
+   {
+    "model": "tuned",
+    "profile": "short",
+    "concurrency": 1,
+    "ttft_p50_ms": 175,
+    "ttft_p95_ms": 179,
+    "latency_p50_ms": 1562,
+    "latency_p95_ms": 2383,
+    "tpot_ms": 62.98,
+    "output_tokens_per_sec": 14.885,
+    "requests_per_sec": 0.567,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 331,
+    "mean_output_tokens": 26.26,
+    "cost_per_1000_requests_usd": 0.3634,
+    "cost_per_1m_blended_tokens_usd": 1.0163
+   },
+   {
+    "model": "tuned",
+    "profile": "short",
+    "concurrency": 4,
+    "ttft_p50_ms": 245,
+    "ttft_p95_ms": 360,
+    "latency_p50_ms": 1878,
+    "latency_p95_ms": 2700,
+    "tpot_ms": 70.788,
+    "output_tokens_per_sec": 50.786,
+    "requests_per_sec": 1.922,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 331,
+    "mean_output_tokens": 26.427,
+    "cost_per_1000_requests_usd": 0.1072,
+    "cost_per_1m_blended_tokens_usd": 0.2996
+   },
+   {
+    "model": "tuned",
+    "profile": "short",
+    "concurrency": 8,
+    "ttft_p50_ms": 280,
+    "ttft_p95_ms": 598,
+    "latency_p50_ms": 2093,
+    "latency_p95_ms": 2938,
+    "tpot_ms": 77.664,
+    "output_tokens_per_sec": 89.001,
+    "requests_per_sec": 3.389,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 331,
+    "mean_output_tokens": 26.26,
+    "cost_per_1000_requests_usd": 0.0608,
+    "cost_per_1m_blended_tokens_usd": 0.17
+   },
+   {
+    "model": "tuned",
+    "profile": "short",
+    "concurrency": 16,
+    "ttft_p50_ms": 403,
+    "ttft_p95_ms": 1074,
+    "latency_p50_ms": 2673,
+    "latency_p95_ms": 3584,
+    "tpot_ms": 93.11,
+    "output_tokens_per_sec": 140.537,
+    "requests_per_sec": 5.352,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 331,
+    "mean_output_tokens": 26.26,
+    "cost_per_1000_requests_usd": 0.0385,
+    "cost_per_1m_blended_tokens_usd": 0.1076
+   },
+   {
+    "model": "tuned",
+    "profile": "short",
+    "concurrency": 32,
+    "ttft_p50_ms": 665,
+    "ttft_p95_ms": 2170,
+    "latency_p50_ms": 3934,
+    "latency_p95_ms": 5883,
+    "tpot_ms": 126.886,
+    "output_tokens_per_sec": 185.837,
+    "requests_per_sec": 7.077,
+    "error_rate": 0.0,
+    "mean_prompt_tokens": 331,
+    "mean_output_tokens": 26.26,
+    "cost_per_1000_requests_usd": 0.0291,
+    "cost_per_1m_blended_tokens_usd": 0.0814
+   }
+  ]
+ },
+ "cost": {
+  "rate": {
+   "provider": "Modal",
+   "gpu": "NVIDIA L4",
+   "usd_per_gpu_s": 0.000206,
+   "usd_per_gpu_hour": 0.7415999999999999,
+   "note": "Published per-second rate used by every phase ledger (plan \u00a78). All dollar figures are ESTIMATES from measured GPU-seconds, not billing exports."
+  },
+  "hosted_reference": {
+   "kind": "external_price_reference_not_a_measurement",
+   "provider": "OpenRouter",
+   "model": "qwen/qwen3-8b (the same base model, hosted)",
+   "input_usd_per_1m_tokens": 0.117,
+   "output_usd_per_1m_tokens": 0.455,
+   "source": "OpenRouter list price as tracked by Inference360, https://www.inference360.ai/models/alibaba-qwen3-8b",
+   "source_updated": "2026-12-04",
+   "retrieved": "2026-12-05",
+   "note": "Hosted prices change and vary by provider; this is one provider's list price for the un-tuned base model on the retrieval date, used only to give the self-host numbers a scale reference. No hosted run was executed."
+  },
+  "hosted_comparison": [
+   {
+    "model": "base",
+    "profile": "short",
+    "mean_prompt_tokens": 331.3333333333333,
+    "mean_output_tokens": 38.99791666666666,
+    "hosted_api": {
+     "cost_per_request_usd": 5.651005208333333e-05,
+     "cost_per_1000_requests_usd": 0.05651005208333333,
+     "cost_per_1m_blended_tokens_usd": 0.15259325828790668
+    },
+    "self_host_peak_cell": {
+     "concurrency": 32,
+     "total_tokens_per_sec": 2048.2616434890274,
+     "cost_per_1m_blended_tokens_usd": 0.10057308872371291,
+     "cost_per_1000_requests_usd": 0.03724347191799993
+    },
+    "breakeven_utilization": 0.6590926090191727
+   },
+   {
+    "model": "base",
+    "profile": "long",
+    "mean_prompt_tokens": 4562.609375,
+    "mean_output_tokens": 33.634375,
+    "hosted_api": {
+     "cost_per_request_usd": 0.0005491289375,
+     "cost_per_1000_requests_usd": 0.5491289375,
+     "cost_per_1m_blended_tokens_usd": 0.11947341511206844
+    },
+    "self_host_peak_cell": {
+     "concurrency": 32,
+     "total_tokens_per_sec": 1830.150984362069,
+     "cost_per_1m_blended_tokens_usd": 0.11255901931599642,
+     "cost_per_1000_requests_usd": 0.5172966304908441
+    },
+    "breakeven_utilization": 0.9421260722346794
+   },
+   {
+    "model": "tuned",
+    "profile": "short",
+    "mean_prompt_tokens": 331.3333333333333,
+    "mean_output_tokens": 26.29375,
+    "hosted_api": {
+     "cost_per_request_usd": 5.0729656249999995e-05,
+     "cost_per_1000_requests_usd": 0.05072965625,
+     "cost_per_1m_blended_tokens_usd": 0.141850711576887
+    },
+    "self_host_peak_cell": {
+     "concurrency": 32,
+     "total_tokens_per_sec": 2530.5763673242727,
+     "cost_per_1m_blended_tokens_usd": 0.08140437991121205,
+     "cost_per_1000_requests_usd": 0.029109697478874985
+    },
+    "breakeven_utilization": 0.573873609841489
+   },
+   {
+    "model": "tuned",
+    "profile": "long",
+    "mean_prompt_tokens": 4562.609375,
+    "mean_output_tokens": 24.70625,
+    "hosted_api": {
+     "cost_per_request_usd": 0.0005450666406250001,
+     "cost_per_1000_requests_usd": 0.5450666406250001,
+     "cost_per_1m_blended_tokens_usd": 0.11882039196398222
+    },
+    "self_host_peak_cell": {
+     "concurrency": 32,
+     "total_tokens_per_sec": 1953.5014280663308,
+     "cost_per_1m_blended_tokens_usd": 0.10545167617507639,
+     "cost_per_1000_requests_usd": 0.483718372392157
+    },
+    "breakeven_utilization": 0.887488034941357
+   }
+  ],
+  "training": {
+   "runs": [
+    {
+     "tag": "smoke",
+     "mode": "train",
+     "gpu_s": 223.1,
+     "estimate_usd": 0.046
+    },
+    {
+     "tag": "smoke",
+     "mode": "dev-eval",
+     "gpu_s": 278.6,
+     "estimate_usd": 0.0574
+    },
+    {
+     "tag": "full-v1",
+     "mode": "train",
+     "gpu_s": 3133.5,
+     "estimate_usd": 0.6455
+    },
+    {
+     "tag": "full-v1",
+     "mode": "dev-eval",
+     "gpu_s": 296.1,
+     "estimate_usd": 0.061
+    },
+    {
+     "tag": "full-v1",
+     "mode": "frozen-eval",
+     "gpu_s": 313.2,
+     "estimate_usd": 0.0645
+    }
+   ],
+   "selected_adapter": {
+    "name": "qwen3-8b-qlora-v1 (full-v1)",
+    "train_gpu_s": 3133.5,
+    "train_estimate_usd": 0.6455,
+    "train_plus_dev_eval_estimate_usd": 0.7064999999999999,
+    "note": "Cost of the training run that produced the shipped adapter, and of that run plus its dev-split evaluation (the selection step). The smoke run and the frozen eval are project costs, in the phase total, not adapter-production costs."
+   },
+   "phase2_total_estimate_usd": 0.8744
+  },
+  "project_total": {
+   "phases": [
+    {
+     "phase": 0,
+     "estimate_usd": 0.0,
+     "gpu_s": 0.0,
+     "note": "Local only (dataset build, leak scan, scorer reproduction)."
+    },
+    {
+     "phase": 1,
+     "estimate_usd": 0.06,
+     "gpu_s": 290.6,
+     "note": "Successful attempt only. A preempted attempt consumed an unmeasured partial amount; PHASE1_REPORT bounds the true Phase 1 total at roughly $0.06-0.15."
+    },
+    {
+     "phase": 2,
+     "estimate_usd": 0.8744,
+     "gpu_s": 4244.5,
+     "note": "Smoke + full-v1 training, dev-evals, frozen eval (ledger)."
+    },
+    {
+     "phase": 3,
+     "estimate_usd": 0.7307,
+     "gpu_s": 3547.0,
+     "note": "Measured matrix run plus an unmeasured ~930 GPU-s estimate for two killed attempts and a diagnostic probe (ledger)."
+    },
+    {
+     "phase": 4,
+     "estimate_usd": 0.0,
+     "gpu_s": 0.0,
+     "note": "This analysis + dashboard: local compute only, no GPU runs."
+    }
+   ],
+   "total_estimate_usd": 1.6651,
+   "total_gpu_s": 8082.1,
+   "total_gpu_min": 134.70166666666668,
+   "upper_bound_note": "With the Phase 1 preempted-attempt caveat taken at its worst case, the all-in total is \u2248 $1.76 \u2014 either way, under 6% of the $30 credit budget the build was required to fit.",
+   "budget_usd": 30.0
+  },
+  "caveats": [
+   "GPU-cost only: excludes engineering time, Modal CPU-side charges (weights download, image builds), storage, and any production concern (redundancy, idle capacity, on-call).",
+   "Per-request and per-token serving costs assume the GPU is kept busy at the cell's measured operating point; a mostly-idle self-hosted endpoint costs the full $0.7416 per GPU-hour regardless of traffic, which is what the break-even utilisation figures express.",
+   "Long-profile cells above concurrency 1 are KV-cache-bound on the 24 GB L4 (PHASE3_REPORT): their unit costs measure queueing on this hardware/config, not a property of the models.",
+   "The tuned model's lower per-request cost is mostly an output-length effect (it was trained to answer concisely), measured in Phase 3 \u2014 not a per-token speed advantage; per-token, the LoRA-served tuned model is 5-20% SLOWER (TPOT)."
+  ]
+ },
+ "phase3_manifest_gpu": "NVIDIA L4, 620.70.06, 23034 MiB"
+}

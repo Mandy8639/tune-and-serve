@@ -1,0 +1,1 @@
+{"devDependencies":{"vite":"^7.0.0"},"name":"tune-and-serve-dashboard","private":true,"scripts":{"build":"vite build","dev":"vite","preview":"vite preview"},"type":"module","version":"1.0.0"}

@@ -1,0 +1,486 @@
+{
+ "kind": "cost_analysis",
+ "phase": 4,
+ "date": "2026-12-05",
+ "rate_basis": {
+  "provider": "Modal",
+  "gpu": "NVIDIA L4",
+  "usd_per_gpu_s": 0.000206,
+  "usd_per_gpu_hour": 0.7415999999999999,
+  "note": "Published per-second rate used by every phase ledger (plan \u00a78). All dollar figures are ESTIMATES from measured GPU-seconds, not billing exports."
+ },
+ "serving_cells": [
+  {
+   "model": "base",
+   "profile": "long",
+   "concurrency": 1,
+   "n_requests": 64,
+   "mean_prompt_tokens": 4562.609375,
+   "mean_output_tokens": 33.421875,
+   "requests_per_sec": 0.28255892040359143,
+   "output_tokens_per_sec": 9.443648917863783,
+   "total_tokens_per_sec": 1298.649628141169,
+   "cost_per_1000_requests_usd": 0.7290514831588436,
+   "cost_per_1m_output_tokens_usd": 21.8136021141496,
+   "cost_per_1m_blended_tokens_usd": 0.15862631115896866,
+   "requests_per_gpu_hour": 1017.2121134529291
+  },
+  {
+   "model": "base",
+   "profile": "long",
+   "concurrency": 4,
+   "n_requests": 64,
+   "mean_prompt_tokens": 4562.609375,
+   "mean_output_tokens": 34.078125,
+   "requests_per_sec": 0.392999501737387,
+   "output_tokens_per_sec": 13.392686145144392,
+   "total_tokens_per_sec": 1806.495897142475,
+   "cost_per_1000_requests_usd": 0.5241736925601875,
+   "cost_per_1m_output_tokens_usd": 15.381529722077946,
+   "cost_per_1m_blended_tokens_usd": 0.11403291882691342,
+   "requests_per_gpu_hour": 1414.7982062545932
+  },
+  {
+   "model": "base",
+   "profile": "long",
+   "concurrency": 8,
+   "n_requests": 64,
+   "mean_prompt_tokens": 4562.609375,
+   "mean_output_tokens": 33.421875,
+   "requests_per_sec": 0.3968933032565711,
+   "output_tokens_per_sec": 13.26491836977821,
+   "total_tokens_per_sec": 1824.1340246829272,
+   "cost_per_1000_requests_usd": 0.5190311812009375,
+   "cost_per_1m_output_tokens_usd": 15.529684711014497,
+   "cost_per_1m_blended_tokens_usd": 0.11293029854854394,
+   "requests_per_gpu_hour": 1428.8158917236558
+  },
+  {
+   "model": "base",
+   "profile": "long",
+   "concurrency": 16,
+   "n_requests": 64,
+   "mean_prompt_tokens": 4562.609375,
+   "mean_output_tokens": 34.078125,
+   "requests_per_sec": 0.3935228306983708,
+   "output_tokens_per_sec": 13.410520214892918,
+   "total_tokens_per_sec": 1808.9014768358174,
+   "cost_per_1000_requests_usd": 0.5234766166791879,
+   "cost_per_1m_output_tokens_usd": 15.361074492190747,
+   "cost_per_1m_blended_tokens_usd": 0.11388127138927495,
+   "requests_per_gpu_hour": 1416.6821905141348
+  },
+  {
+   "model": "base",
+   "profile": "long",
+   "concurrency": 32,
+   "n_requests": 64,
+   "mean_prompt_tokens": 4562.609375,
+   "mean_output_tokens": 33.171875,
+   "requests_per_sec": 0.39822412878377733,
+   "output_tokens_per_sec": 13.209841021999363,
+   "total_tokens_per_sec": 1830.150984362069,
+   "cost_per_1000_requests_usd": 0.5172966304908441,
+   "cost_per_1m_output_tokens_usd": 15.594434456624601,
+   "cost_per_1m_blended_tokens_usd": 0.11255901931599642,
+   "requests_per_gpu_hour": 1433.6068636215984
+  },
+  {
+   "model": "base",
+   "profile": "short",
+   "concurrency": 1,
+   "n_requests": 96,
+   "mean_prompt_tokens": 331.3333333333333,
+   "mean_output_tokens": 38.979166666666664,
+   "requests_per_sec": 0.4095432818664319,
+   "output_tokens_per_sec": 15.963655841085293,
+   "total_tokens_per_sec": 151.65899656616307,
+   "cost_per_1000_requests_usd": 0.5029993388273541,
+   "cost_per_1m_output_tokens_usd": 12.90431227349706,
+   "cost_per_1m_blended_tokens_usd": 1.3583104508418002,
+   "requests_per_gpu_hour": 1474.355814719155
+  },
+  {
+   "model": "base",
+   "profile": "short",
+   "concurrency": 4,
+   "n_requests": 96,
+   "mean_prompt_tokens": 331.3333333333333,
+   "mean_output_tokens": 39.0625,
+   "requests_per_sec": 1.4010869971519941,
+   "output_tokens_per_sec": 54.72996082624977,
+   "total_tokens_per_sec": 518.9567858826106,
+   "cost_per_1000_requests_usd": 0.1470287001583332,
+   "cost_per_1m_output_tokens_usd": 3.76393472405333,
+   "cost_per_1m_blended_tokens_usd": 0.3969502001012426,
+   "requests_per_gpu_hour": 5043.913189747179
+  },
+  {
+   "model": "base",
+   "profile": "short",
+   "concurrency": 8,
+   "n_requests": 96,
+   "mean_prompt_tokens": 331.3333333333333,
+   "mean_output_tokens": 38.989583333333336,
+   "requests_per_sec": 2.4753516125091304,
+   "output_tokens_per_sec": 96.51292797522578,
+   "total_tokens_per_sec": 916.6794289199177,
+   "cost_per_1000_requests_usd": 0.08322050045697908,
+   "cost_per_1m_output_tokens_usd": 2.134429079313383,
+   "cost_per_1m_blended_tokens_usd": 0.2247241440147954,
+   "requests_per_gpu_hour": 8911.26580503287
+  },
+  {
+   "model": "base",
+   "profile": "short",
+   "concurrency": 16,
+   "n_requests": 96,
+   "mean_prompt_tokens": 331.3333333333333,
+   "mean_output_tokens": 38.979166666666664,
+   "requests_per_sec": 4.032142486423804,
+   "output_tokens_per_sec": 157.16955400206118,
+   "total_tokens_per_sec": 1493.1527645038148,
+   "cost_per_1000_requests_usd": 0.05108946439606254,
+   "cost_per_1m_output_tokens_usd": 1.310686419567612,
+   "cost_per_1m_blended_tokens_usd": 0.13796311060540095,
+   "requests_per_gpu_hour": 14515.712951125694
+  },
+  {
+   "model": "base",
+   "profile": "short",
+   "concurrency": 32,
+   "n_requests": 96,
+   "mean_prompt_tokens": 331.3333333333333,
+   "mean_output_tokens": 38.979166666666664,
+   "requests_per_sec": 5.531170682839568,
+   "output_tokens_per_sec": 215.600423908184,
+   "total_tokens_per_sec": 2048.2616434890274,
+   "cost_per_1000_requests_usd": 0.03724347191799993,
+   "cost_per_1m_output_tokens_usd": 0.955471219702831,
+   "cost_per_1m_blended_tokens_usd": 0.10057308872371291,
+   "requests_per_gpu_hour": 19912.214458222446
+  },
+  {
+   "model": "tuned",
+   "profile": "long",
+   "concurrency": 1,
+   "n_requests": 64,
+   "mean_prompt_tokens": 4562.609375,
+   "mean_output_tokens": 24.78125,
+   "requests_per_sec": 0.31397520433236054,
+   "output_tokens_per_sec": 7.780698032361309,
+   "total_tokens_per_sec": 1440.3269088367301,
+   "cost_per_1000_requests_usd": 0.6561027659430625,
+   "cost_per_1m_output_tokens_usd": 26.475773657223204,
+   "cost_per_1m_blended_tokens_usd": 0.1430230864508214,
+   "requests_per_gpu_hour": 1130.310735596498
+  },
+  {
+   "model": "tuned",
+   "profile": "long",
+   "concurrency": 4,
+   "n_requests": 64,
+   "mean_prompt_tokens": 4562.609375,
+   "mean_output_tokens": 24.75,
+   "requests_per_sec": 0.42339508831994016,
+   "output_tokens_per_sec": 10.479028435918519,
+   "total_tokens_per_sec": 1942.2654277334304,
+   "cost_per_1000_requests_usd": 0.48654319731818735,
+   "cost_per_1m_output_tokens_usd": 19.658311002755045,
+   "cost_per_1m_blended_tokens_usd": 0.10606171384124169,
+   "requests_per_gpu_hour": 1524.2223179517846
+  },
+  {
+   "model": "tuned",
+   "profile": "long",
+   "concurrency": 8,
+   "n_requests": 64,
+   "mean_prompt_tokens": 4562.609375,
+   "mean_output_tokens": 24.75,
+   "requests_per_sec": 0.4230711496057157,
+   "output_tokens_per_sec": 10.471010952741462,
+   "total_tokens_per_sec": 1940.7794044358075,
+   "cost_per_1000_requests_usd": 0.48691573554940637,
+   "cost_per_1m_output_tokens_usd": 19.67336305250127,
+   "cost_per_1m_blended_tokens_usd": 0.10614292357450332,
+   "requests_per_gpu_hour": 1523.0561385805765
+  },
+  {
+   "model": "tuned",
+   "profile": "long",
+   "concurrency": 16,
+   "n_requests": 64,
+   "mean_prompt_tokens": 4562.609375,
+   "mean_output_tokens": 24.75,
+   "requests_per_sec": 0.4229919023474278,
+   "output_tokens_per_sec": 10.469049583098837,
+   "total_tokens_per_sec": 1940.4158687825573,
+   "cost_per_1000_requests_usd": 0.48700695889634366,
+   "cost_per_1m_output_tokens_usd": 19.677048844296717,
+   "cost_per_1m_blended_tokens_usd": 0.10616280938232438,
+   "requests_per_gpu_hour": 1522.77084845074
+  },
+  {
+   "model": "tuned",
+   "profile": "long",
+   "concurrency": 32,
+   "n_requests": 64,
+   "mean_prompt_tokens": 4562.609375,
+   "mean_output_tokens": 24.5,
+   "requests_per_sec": 0.4258676365366437,
+   "output_tokens_per_sec": 10.43375709514777,
+   "total_tokens_per_sec": 1953.5014280663308,
+   "cost_per_1000_requests_usd": 0.483718372392157,
+   "cost_per_1m_output_tokens_usd": 19.743607036414573,
+   "cost_per_1m_blended_tokens_usd": 0.10545167617507639,
+   "requests_per_gpu_hour": 1533.1234915319174
+  },
+  {
+   "model": "tuned",
+   "profile": "short",
+   "concurrency": 1,
+   "n_requests": 96,
+   "mean_prompt_tokens": 331.3333333333333,
+   "mean_output_tokens": 26.260416666666668,
+   "requests_per_sec": 0.5668226634579682,
+   "output_tokens_per_sec": 14.884999318516018,
+   "total_tokens_per_sec": 202.6922418109228,
+   "cost_per_1000_requests_usd": 0.36342936385654173,
+   "cost_per_1m_output_tokens_usd": 13.839436307111464,
+   "cost_per_1m_blended_tokens_usd": 1.0163191159144747,
+   "requests_per_gpu_hour": 2040.5615884486854
+  },
+  {
+   "model": "tuned",
+   "profile": "short",
+   "concurrency": 4,
+   "n_requests": 96,
+   "mean_prompt_tokens": 331.3333333333333,
+   "mean_output_tokens": 26.427083333333332,
+   "requests_per_sec": 1.9217267975159786,
+   "output_tokens_per_sec": 50.78563422185456,
+   "total_tokens_per_sec": 687.5177797988155,
+   "cost_per_1000_requests_usd": 0.10719525807012491,
+   "cost_per_1m_output_tokens_usd": 4.056265185152538,
+   "cost_per_1m_blended_tokens_usd": 0.299628614783287,
+   "requests_per_gpu_hour": 6918.216471057523
+  },
+  {
+   "model": "tuned",
+   "profile": "short",
+   "concurrency": 8,
+   "n_requests": 96,
+   "mean_prompt_tokens": 331.3333333333333,
+   "mean_output_tokens": 26.260416666666668,
+   "requests_per_sec": 3.389161139575606,
+   "output_tokens_per_sec": 89.00078367573023,
+   "total_tokens_per_sec": 1211.9428412551142,
+   "cost_per_1000_requests_usd": 0.060782002246666716,
+   "cost_per_1m_output_tokens_usd": 2.314586360840938,
+   "cost_per_1m_blended_tokens_usd": 0.16997501283696015,
+   "requests_per_gpu_hour": 12200.980102472182
+  },
+  {
+   "model": "tuned",
+   "profile": "short",
+   "concurrency": 16,
+   "n_requests": 96,
+   "mean_prompt_tokens": 331.3333333333333,
+   "mean_output_tokens": 26.260416666666668,
+   "requests_per_sec": 5.351654415396272,
+   "output_tokens_per_sec": 140.53667480431253,
+   "total_tokens_per_sec": 1913.7181711056107,
+   "cost_per_1000_requests_usd": 0.038492769526999884,
+   "cost_per_1m_output_tokens_usd": 1.4658095496199874,
+   "cost_per_1m_blended_tokens_usd": 0.10764385430953388,
+   "requests_per_gpu_hour": 19265.955895426578
+  },
+  {
+   "model": "tuned",
+   "profile": "short",
+   "concurrency": 32,
+   "n_requests": 96,
+   "mean_prompt_tokens": 331.3333333333333,
+   "mean_output_tokens": 26.260416666666668,
+   "requests_per_sec": 7.076679520613189,
+   "output_tokens_per_sec": 185.83655282776928,
+   "total_tokens_per_sec": 2530.5763673242727,
+   "cost_per_1000_requests_usd": 0.029109697478874985,
+   "cost_per_1m_output_tokens_usd": 1.1085009749988093,
+   "cost_per_1m_blended_tokens_usd": 0.08140437991121205,
+   "requests_per_gpu_hour": 25476.04627420748
+  }
+ ],
+ "hosted_reference": {
+  "kind": "external_price_reference_not_a_measurement",
+  "provider": "OpenRouter",
+  "model": "qwen/qwen3-8b (the same base model, hosted)",
+  "input_usd_per_1m_tokens": 0.117,
+  "output_usd_per_1m_tokens": 0.455,
+  "source": "OpenRouter list price as tracked by Inference360, https://www.inference360.ai/models/alibaba-qwen3-8b",
+  "source_updated": "2026-12-04",
+  "retrieved": "2026-12-05",
+  "note": "Hosted prices change and vary by provider; this is one provider's list price for the un-tuned base model on the retrieval date, used only to give the self-host numbers a scale reference. No hosted run was executed."
+ },
+ "hosted_comparison": [
+  {
+   "model": "base",
+   "profile": "short",
+   "mean_prompt_tokens": 331.3333333333333,
+   "mean_output_tokens": 38.99791666666666,
+   "hosted_api": {
+    "cost_per_request_usd": 5.651005208333333e-05,
+    "cost_per_1000_requests_usd": 0.05651005208333333,
+    "cost_per_1m_blended_tokens_usd": 0.15259325828790668
+   },
+   "self_host_peak_cell": {
+    "concurrency": 32,
+    "total_tokens_per_sec": 2048.2616434890274,
+    "cost_per_1m_blended_tokens_usd": 0.10057308872371291,
+    "cost_per_1000_requests_usd": 0.03724347191799993
+   },
+   "breakeven_utilization": 0.6590926090191727
+  },
+  {
+   "model": "base",
+   "profile": "long",
+   "mean_prompt_tokens": 4562.609375,
+   "mean_output_tokens": 33.634375,
+   "hosted_api": {
+    "cost_per_request_usd": 0.0005491289375,
+    "cost_per_1000_requests_usd": 0.5491289375,
+    "cost_per_1m_blended_tokens_usd": 0.11947341511206844
+   },
+   "self_host_peak_cell": {
+    "concurrency": 32,
+    "total_tokens_per_sec": 1830.150984362069,
+    "cost_per_1m_blended_tokens_usd": 0.11255901931599642,
+    "cost_per_1000_requests_usd": 0.5172966304908441
+   },
+   "breakeven_utilization": 0.9421260722346794
+  },
+  {
+   "model": "tuned",
+   "profile": "short",
+   "mean_prompt_tokens": 331.3333333333333,
+   "mean_output_tokens": 26.29375,
+   "hosted_api": {
+    "cost_per_request_usd": 5.0729656249999995e-05,
+    "cost_per_1000_requests_usd": 0.05072965625,
+    "cost_per_1m_blended_tokens_usd": 0.141850711576887
+   },
+   "self_host_peak_cell": {
+    "concurrency": 32,
+    "total_tokens_per_sec": 2530.5763673242727,
+    "cost_per_1m_blended_tokens_usd": 0.08140437991121205,
+    "cost_per_1000_requests_usd": 0.029109697478874985
+   },
+   "breakeven_utilization": 0.573873609841489
+  },
+  {
+   "model": "tuned",
+   "profile": "long",
+   "mean_prompt_tokens": 4562.609375,
+   "mean_output_tokens": 24.70625,
+   "hosted_api": {
+    "cost_per_request_usd": 0.0005450666406250001,
+    "cost_per_1000_requests_usd": 0.5450666406250001,
+    "cost_per_1m_blended_tokens_usd": 0.11882039196398222
+   },
+   "self_host_peak_cell": {
+    "concurrency": 32,
+    "total_tokens_per_sec": 1953.5014280663308,
+    "cost_per_1m_blended_tokens_usd": 0.10545167617507639,
+    "cost_per_1000_requests_usd": 0.483718372392157
+   },
+   "breakeven_utilization": 0.887488034941357
+  }
+ ],
+ "training": {
+  "runs": [
+   {
+    "tag": "smoke",
+    "mode": "train",
+    "gpu_s": 223.1,
+    "estimate_usd": 0.046
+   },
+   {
+    "tag": "smoke",
+    "mode": "dev-eval",
+    "gpu_s": 278.6,
+    "estimate_usd": 0.0574
+   },
+   {
+    "tag": "full-v1",
+    "mode": "train",
+    "gpu_s": 3133.5,
+    "estimate_usd": 0.6455
+   },
+   {
+    "tag": "full-v1",
+    "mode": "dev-eval",
+    "gpu_s": 296.1,
+    "estimate_usd": 0.061
+   },
+   {
+    "tag": "full-v1",
+    "mode": "frozen-eval",
+    "gpu_s": 313.2,
+    "estimate_usd": 0.0645
+   }
+  ],
+  "selected_adapter": {
+   "name": "qwen3-8b-qlora-v1 (full-v1)",
+   "train_gpu_s": 3133.5,
+   "train_estimate_usd": 0.6455,
+   "train_plus_dev_eval_estimate_usd": 0.7064999999999999,
+   "note": "Cost of the training run that produced the shipped adapter, and of that run plus its dev-split evaluation (the selection step). The smoke run and the frozen eval are project costs, in the phase total, not adapter-production costs."
+  },
+  "phase2_total_estimate_usd": 0.8744
+ },
+ "project_reproduce_total": {
+  "phases": [
+   {
+    "phase": 0,
+    "estimate_usd": 0.0,
+    "gpu_s": 0.0,
+    "note": "Local only (dataset build, leak scan, scorer reproduction)."
+   },
+   {
+    "phase": 1,
+    "estimate_usd": 0.06,
+    "gpu_s": 290.6,
+    "note": "Successful attempt only. A preempted attempt consumed an unmeasured partial amount; PHASE1_REPORT bounds the true Phase 1 total at roughly $0.06-0.15."
+   },
+   {
+    "phase": 2,
+    "estimate_usd": 0.8744,
+    "gpu_s": 4244.5,
+    "note": "Smoke + full-v1 training, dev-evals, frozen eval (ledger)."
+   },
+   {
+    "phase": 3,
+    "estimate_usd": 0.7307,
+    "gpu_s": 3547.0,
+    "note": "Measured matrix run plus an unmeasured ~930 GPU-s estimate for two killed attempts and a diagnostic probe (ledger)."
+   },
+   {
+    "phase": 4,
+    "estimate_usd": 0.0,
+    "gpu_s": 0.0,
+    "note": "This analysis + dashboard: local compute only, no GPU runs."
+   }
+  ],
+  "total_estimate_usd": 1.6651,
+  "total_gpu_s": 8082.1,
+  "total_gpu_min": 134.70166666666668,
+  "upper_bound_note": "With the Phase 1 preempted-attempt caveat taken at its worst case, the all-in total is \u2248 $1.76 \u2014 either way, under 6% of the $30 credit budget the build was required to fit.",
+  "budget_usd": 30.0
+ },
+ "caveats": [
+  "GPU-cost only: excludes engineering time, Modal CPU-side charges (weights download, image builds), storage, and any production concern (redundancy, idle capacity, on-call).",
+  "Per-request and per-token serving costs assume the GPU is kept busy at the cell's measured operating point; a mostly-idle self-hosted endpoint costs the full $0.7416 per GPU-hour regardless of traffic, which is what the break-even utilisation figures express.",
+  "Long-profile cells above concurrency 1 are KV-cache-bound on the 24 GB L4 (PHASE3_REPORT): their unit costs measure queueing on this hardware/config, not a property of the models.",
+  "The tuned model's lower per-request cost is mostly an output-length effect (it was trained to answer concisely), measured in Phase 3 \u2014 not a per-token speed advantage; per-token, the LoRA-served tuned model is 5-20% SLOWER (TPOT)."
+ ]
+}
