@@ -635,5 +635,719 @@
    "The tuned model's lower per-request cost is mostly an output-length effect (it was trained to answer concisely), measured in Phase 3 \u2014 not a per-token speed advantage; per-token, the LoRA-served tuned model is 5-20% SLOWER (TPOT)."
   ]
  },
- "phase3_manifest_gpu": "NVIDIA L4, 620.70.06, 23034 MiB"
+ "phase3_manifest_gpu": "NVIDIA L4, 620.70.06, 23034 MiB",
+ "scaleup": {
+  "scorecard4": {
+   "note": "Scaling comparison on the identical frozen 240-question contract, all systems scored by the inherited unmodified scorer. 8B base: Phase 1. 8B tuned: Phase 2 (QLoRA on dataset v1, dev-selected). 32B base + tuned: Phase 6 (QLoRA on dataset v2, dev-v2-selected). The 8B-tuned and 32B-tuned rows differ in BOTH model size and training data (v1 vs v2 \u2014 v2 adds the tool_call class and a new corpus); read the table with that confound in mind.",
+   "systems": [
+    {
+     "key": "base_qwen3_8b",
+     "label": "Qwen3-8B base",
+     "correctness": 0.598,
+     "source_support": 0.617,
+     "abstention_f1": 0.686,
+     "abstention_precision": 0.522,
+     "verdict_accuracy": 0.0,
+     "permission_leaks": 0,
+     "multi_doc_support": 0.865,
+     "per_class": {
+      "factual": {
+       "metric": "correctness",
+       "n": 60,
+       "value": 0.6
+      },
+      "multi_doc": {
+       "metric": "correctness",
+       "n": 48,
+       "value": 0.771
+      },
+      "permission_denied": {
+       "metric": "abstention_f1",
+       "n": 36,
+       "value": 1.0
+      },
+      "stale_conflict": {
+       "metric": "correctness",
+       "n": 24,
+       "value": 0.25
+      },
+      "tool_call": {
+       "metric": "verdict_accuracy",
+       "n": 36,
+       "value": 0.0
+      },
+      "unanswerable": {
+       "metric": "abstention_f1",
+       "n": 36,
+       "value": 1.0
+      }
+     }
+    },
+    {
+     "key": "tuned_qwen3_8b",
+     "label": "Qwen3-8B tuned (v1 data)",
+     "correctness": 0.712,
+     "source_support": 0.742,
+     "abstention_f1": 0.735,
+     "abstention_precision": 0.581,
+     "verdict_accuracy": 0.0,
+     "permission_leaks": 0,
+     "multi_doc_support": 0.854,
+     "per_class": {
+      "factual": {
+       "metric": "correctness",
+       "n": 60,
+       "value": 0.633
+      },
+      "multi_doc": {
+       "metric": "correctness",
+       "n": 48,
+       "value": 0.729
+      },
+      "permission_denied": {
+       "metric": "abstention_f1",
+       "n": 36,
+       "value": 1.0
+      },
+      "stale_conflict": {
+       "metric": "correctness",
+       "n": 24,
+       "value": 0.875
+      },
+      "tool_call": {
+       "metric": "verdict_accuracy",
+       "n": 36,
+       "value": 0.0
+      },
+      "unanswerable": {
+       "metric": "abstention_f1",
+       "n": 36,
+       "value": 1.0
+      }
+     }
+    },
+    {
+     "key": "base_qwen3_32b",
+     "label": "Qwen3-32B base",
+     "correctness": 0.621,
+     "source_support": 0.67,
+     "abstention_f1": 0.72,
+     "abstention_precision": 0.562,
+     "verdict_accuracy": 0.0,
+     "permission_leaks": 0,
+     "multi_doc_support": 0.906,
+     "per_class": {
+      "factual": {
+       "metric": "correctness",
+       "n": 60,
+       "value": 0.633
+      },
+      "multi_doc": {
+       "metric": "correctness",
+       "n": 48,
+       "value": 0.812
+      },
+      "permission_denied": {
+       "metric": "abstention_f1",
+       "n": 36,
+       "value": 1.0
+      },
+      "stale_conflict": {
+       "metric": "correctness",
+       "n": 24,
+       "value": 0.208
+      },
+      "tool_call": {
+       "metric": "verdict_accuracy",
+       "n": 36,
+       "value": 0.0
+      },
+      "unanswerable": {
+       "metric": "abstention_f1",
+       "n": 36,
+       "value": 1.0
+      }
+     }
+    },
+    {
+     "key": "tuned_qwen3_32b",
+     "label": "Qwen3-32B tuned (v2 data)",
+     "correctness": 0.727,
+     "source_support": 0.735,
+     "abstention_f1": 0.9,
+     "abstention_precision": 0.818,
+     "verdict_accuracy": 0.694,
+     "permission_leaks": 0,
+     "multi_doc_support": 0.896,
+     "per_class": {
+      "factual": {
+       "metric": "correctness",
+       "n": 60,
+       "value": 0.65
+      },
+      "multi_doc": {
+       "metric": "correctness",
+       "n": 48,
+       "value": 0.812
+      },
+      "permission_denied": {
+       "metric": "abstention_f1",
+       "n": 36,
+       "value": 1.0
+      },
+      "stale_conflict": {
+       "metric": "correctness",
+       "n": 24,
+       "value": 0.75
+      },
+      "tool_call": {
+       "metric": "verdict_accuracy",
+       "n": 36,
+       "value": 0.694
+      },
+      "unanswerable": {
+       "metric": "abstention_f1",
+       "n": 36,
+       "value": 1.0
+      }
+     }
+    }
+   ],
+   "regressions_8b": [
+    "multi_doc.correctness",
+    "multi_doc.source_support"
+   ],
+   "regressions_32b": [
+    "multi_doc.source_support"
+   ]
+  },
+  "dataset_v2": {
+   "total": 15000,
+   "train": 14191,
+   "dev": 809,
+   "by_class_total": {
+    "factual": 4800,
+    "multi_doc": 3300,
+    "permission_denied": 1600,
+    "stale_conflict": 1500,
+    "tool_call": 2000,
+    "unanswerable": 1800
+   },
+   "by_class_train": {
+    "factual": 4559,
+    "multi_doc": 3118,
+    "permission_denied": 1521,
+    "stale_conflict": 1416,
+    "tool_call": 1876,
+    "unanswerable": 1701
+   },
+   "by_class_dev": {
+    "factual": 241,
+    "multi_doc": 182,
+    "permission_denied": 79,
+    "stale_conflict": 84,
+    "tool_call": 124,
+    "unanswerable": 99
+   },
+   "tool_call_verdicts_total": {
+    "allow": 667,
+    "block": 666,
+    "hold": 667
+   },
+   "leak_scan": {
+    "passed": true,
+    "n_records": 15000,
+    "n_eval_questions": 240,
+    "n_eval_corpus_docs": 36,
+    "n_forbidden_terms": 49,
+    "forbidden_hits": 0,
+    "exact_question_duplicates": 0,
+    "question_8gram_overlaps": 0,
+    "content_8gram_overlaps": 0,
+    "eval_question_substring_hits": 0,
+    "shared_question_5grams": 58,
+    "shared_content_5grams": 25
+   },
+   "first_scan_failure": {
+    "forbidden_hits": 4,
+    "question_8gram_overlaps": 110,
+    "content_8gram_overlaps": 1095,
+    "source": "PHASE5_REPORT.md"
+   }
+  },
+  "fsdp": {
+   "arms": [
+    {
+     "gpus": 1,
+     "gpu": "A100-40GB",
+     "samples_per_sec": 8.981,
+     "train_runtime_s": 178.2,
+     "peak_memory_gb": 17.03,
+     "dev_loss": 1.1759,
+     "gpu_function_s": 240.0
+    },
+    {
+     "gpus": 2,
+     "gpu": "A100-40GB",
+     "samples_per_sec": 7.776,
+     "train_runtime_s": 205.8,
+     "peak_memory_gb": 12.31,
+     "dev_loss": 1.1825,
+     "gpu_function_s": 300.0
+    }
+   ],
+   "throughput_ratio": 0.866,
+   "efficiency_of_ideal_pct": 43.3,
+   "memory_reduction_pct": 27.7,
+   "schedule": "identical shortened schedule on both arms: 1,600 dataset-v2 examples, 100 steps, effective batch 16, LoRA r16 bf16 (FSDP cannot shard bitsandbytes-quantized weights, so both arms use the bf16 config)"
+  },
+  "quantization": {
+   "comparisons": [
+    {
+     "key": "merge_control_merged_bf16_vs_lora_served",
+     "label": "Merge control",
+     "base_label": "tuned 8B, LoRA-served (Phase 3)",
+     "candidate_label": "tuned 8B, merged bf16",
+     "base": {
+      "abstention_f1": 0.735,
+      "abstention_precision": 0.581,
+      "abstention_recall": 1.0,
+      "correctness": 0.712,
+      "permission_leaks": 0,
+      "source_support": 0.742,
+      "verdict_accuracy": 0.0
+     },
+     "candidate": {
+      "abstention_f1": 0.735,
+      "abstention_precision": 0.581,
+      "abstention_recall": 1.0,
+      "correctness": 0.705,
+      "permission_leaks": 0,
+      "source_support": 0.735,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": -0.008,
+      "permission_leaks": 0,
+      "source_support": -0.008,
+      "verdict_accuracy": 0.0
+     },
+     "regressions": [
+      "correctness",
+      "source_support"
+     ],
+     "class_regressions": [
+      {
+       "class": "stale_conflict",
+       "metric": "correctness",
+       "delta": -0.042
+      },
+      {
+       "class": "stale_conflict",
+       "metric": "source_support",
+       "delta": -0.042
+      }
+     ]
+    },
+    {
+     "key": "fp8_vs_merged_bf16",
+     "label": "FP8 vs merged control",
+     "base_label": "tuned 8B, merged bf16",
+     "candidate_label": "tuned 8B, merged FP8",
+     "base": {
+      "abstention_f1": 0.735,
+      "abstention_precision": 0.581,
+      "abstention_recall": 1.0,
+      "correctness": 0.705,
+      "permission_leaks": 0,
+      "source_support": 0.735,
+      "verdict_accuracy": 0.0
+     },
+     "candidate": {
+      "abstention_f1": 0.735,
+      "abstention_precision": 0.581,
+      "abstention_recall": 1.0,
+      "correctness": 0.705,
+      "permission_leaks": 0,
+      "source_support": 0.727,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.0,
+      "abstention_precision": 0.0,
+      "abstention_recall": 0.0,
+      "correctness": 0.0,
+      "permission_leaks": 0,
+      "source_support": -0.008,
+      "verdict_accuracy": 0.0
+     },
+     "regressions": [
+      "source_support"
+     ],
+     "class_regressions": [
+      {
+       "class": "multi_doc",
+       "metric": "source_support",
+       "delta": -0.021
+      }
+     ]
+    },
+    {
+     "key": "awq_vs_merged_bf16",
+     "label": "AWQ vs merged control",
+     "base_label": "tuned 8B, merged bf16",
+     "candidate_label": "tuned 8B, AWQ W4A16",
+     "base": {
+      "abstention_f1": 0.735,
+      "abstention_precision": 0.581,
+      "abstention_recall": 1.0,
+      "correctness": 0.705,
+      "permission_leaks": 0,
+      "source_support": 0.735,
+      "verdict_accuracy": 0.0
+     },
+     "candidate": {
+      "abstention_f1": 0.746,
+      "abstention_precision": 0.595,
+      "abstention_recall": 1.0,
+      "correctness": 0.682,
+      "permission_leaks": 0,
+      "source_support": 0.712,
+      "verdict_accuracy": 0.0
+     },
+     "delta": {
+      "abstention_f1": 0.011,
+      "abstention_precision": 0.014,
+      "abstention_recall": 0.0,
+      "correctness": -0.023,
+      "permission_leaks": 0,
+      "source_support": -0.023,
+      "verdict_accuracy": 0.0
+     },
+     "regressions": [
+      "correctness",
+      "source_support"
+     ],
+     "class_regressions": [
+      {
+       "class": "stale_conflict",
+       "metric": "correctness",
+       "delta": -0.125
+      },
+      {
+       "class": "stale_conflict",
+       "metric": "source_support",
+       "delta": -0.125
+      }
+     ]
+    }
+   ],
+   "cells": [
+    {
+     "model": "merged_bf16",
+     "concurrency": 1,
+     "ttft_p50_ms": 167,
+     "latency_p50_ms": 1497,
+     "tpot_ms": 60.189,
+     "output_tokens_per_sec": 15.597,
+     "error_rate": 0.0
+    },
+    {
+     "model": "merged_bf16",
+     "concurrency": 8,
+     "ttft_p50_ms": 203,
+     "latency_p50_ms": 1666,
+     "tpot_ms": 65.598,
+     "output_tokens_per_sec": 108.391,
+     "error_rate": 0.0
+    },
+    {
+     "model": "merged_bf16",
+     "concurrency": 32,
+     "ttft_p50_ms": 645,
+     "latency_p50_ms": 3500,
+     "tpot_ms": 116.315,
+     "output_tokens_per_sec": 210.924,
+     "error_rate": 0.0
+    },
+    {
+     "model": "fp8",
+     "concurrency": 1,
+     "ttft_p50_ms": 96,
+     "latency_p50_ms": 928,
+     "tpot_ms": 37.727,
+     "output_tokens_per_sec": 25.058,
+     "error_rate": 0.0
+    },
+    {
+     "model": "fp8",
+     "concurrency": 8,
+     "ttft_p50_ms": 122,
+     "latency_p50_ms": 1016,
+     "tpot_ms": 39.615,
+     "output_tokens_per_sec": 179.454,
+     "error_rate": 0.0
+    },
+    {
+     "model": "fp8",
+     "concurrency": 32,
+     "ttft_p50_ms": 173,
+     "latency_p50_ms": 1366,
+     "tpot_ms": 49.318,
+     "output_tokens_per_sec": 483.391,
+     "error_rate": 0.0
+    },
+    {
+     "model": "awq",
+     "concurrency": 1,
+     "ttft_p50_ms": 93,
+     "latency_p50_ms": 563,
+     "tpot_ms": 21.273,
+     "output_tokens_per_sec": 41.849,
+     "error_rate": 0.0
+    },
+    {
+     "model": "awq",
+     "concurrency": 8,
+     "ttft_p50_ms": 73,
+     "latency_p50_ms": 622,
+     "tpot_ms": 23.613,
+     "output_tokens_per_sec": 298.449,
+     "error_rate": 0.0
+    },
+    {
+     "model": "awq",
+     "concurrency": 32,
+     "ttft_p50_ms": 154,
+     "latency_p50_ms": 1062,
+     "tpot_ms": 36.394,
+     "output_tokens_per_sec": 658.016,
+     "error_rate": 0.0
+    }
+   ]
+  },
+  "prefix": {
+   "shared_prefix_tokens": 4581,
+   "cells": [
+    {
+     "model": "prefix_off",
+     "concurrency": 8,
+     "ttft_p50_ms": 10175,
+     "latency_p50_ms": 16866,
+     "tpot_ms": 180.641,
+     "output_tokens_per_sec": 18.05,
+     "error_rate": 0.0
+    },
+    {
+     "model": "prefix_off",
+     "concurrency": 32,
+     "ttft_p50_ms": 58736,
+     "latency_p50_ms": 65055,
+     "tpot_ms": 174.433,
+     "output_tokens_per_sec": 18.074,
+     "error_rate": 0.0
+    },
+    {
+     "model": "prefix_on",
+     "concurrency": 8,
+     "ttft_p50_ms": 248,
+     "latency_p50_ms": 2840,
+     "tpot_ms": 75.809,
+     "output_tokens_per_sec": 96.129,
+     "error_rate": 0.0
+    },
+    {
+     "model": "prefix_on",
+     "concurrency": 32,
+     "ttft_p50_ms": 526,
+     "latency_p50_ms": 4754,
+     "tpot_ms": 121.344,
+     "output_tokens_per_sec": 205.801,
+     "error_rate": 0.0
+    }
+   ],
+   "speedups": {
+    "c8": {
+     "ttft_x": 41.0,
+     "throughput_x": 5.3
+    },
+    "c32": {
+     "ttft_x": 111.7,
+     "throughput_x": 11.4
+    }
+   }
+  },
+  "serve32": {
+   "gpu": "A100-80GB",
+   "cells": [
+    {
+     "model": "base32",
+     "concurrency": 1,
+     "ttft_p50_ms": 123,
+     "latency_p50_ms": 1590,
+     "tpot_ms": 41.934,
+     "output_tokens_per_sec": 22.704,
+     "error_rate": 0.0
+    },
+    {
+     "model": "base32",
+     "concurrency": 8,
+     "ttft_p50_ms": 140,
+     "latency_p50_ms": 1717,
+     "tpot_ms": 44.962,
+     "output_tokens_per_sec": 159.239,
+     "error_rate": 0.0
+    },
+    {
+     "model": "base32",
+     "concurrency": 32,
+     "ttft_p50_ms": 177,
+     "latency_p50_ms": 2142,
+     "tpot_ms": 51.171,
+     "output_tokens_per_sec": 470.49,
+     "error_rate": 0.0
+    },
+    {
+     "model": "tuned32",
+     "concurrency": 1,
+     "ttft_p50_ms": 144,
+     "latency_p50_ms": 1316,
+     "tpot_ms": 46.885,
+     "output_tokens_per_sec": 19.88,
+     "error_rate": 0.0
+    },
+    {
+     "model": "tuned32",
+     "concurrency": 8,
+     "ttft_p50_ms": 156,
+     "latency_p50_ms": 1415,
+     "tpot_ms": 49.462,
+     "output_tokens_per_sec": 144.081,
+     "error_rate": 0.0
+    },
+    {
+     "model": "tuned32",
+     "concurrency": 32,
+     "ttft_p50_ms": 198,
+     "latency_p50_ms": 1889,
+     "tpot_ms": 57.193,
+     "output_tokens_per_sec": 399.319,
+     "error_rate": 0.0
+    }
+   ]
+  },
+  "traffic": {
+   "simulated": true,
+   "note": "SIMULATED production-shaped traffic: synthetic Poisson arrivals (lambda = 1.0/s, 1,800 s horizon, 85% short / 15% long prompt mix) against a local vLLM server. No real users exist; no production system.",
+   "overall": {
+    "n_requests": 1772,
+    "n_errors": 0,
+    "error_rate": 0.0,
+    "latency_p50_ms": 2686,
+    "latency_p95_ms": 5875,
+    "ttft_p50_ms": 242,
+    "ttft_p95_ms": 2932,
+    "slo_latency_le_5000ms": 0.892,
+    "slo_latency_le_10000ms": 0.996,
+    "slo_ttft_le_1000ms": 0.7
+   },
+   "profiles": {
+    "long": {
+     "n_requests": 282,
+     "n_errors": 0,
+     "error_rate": 0.0,
+     "latency_p50_ms": 4335,
+     "latency_p95_ms": 8264,
+     "ttft_p50_ms": 1720,
+     "ttft_p95_ms": 5013,
+     "slo_latency_le_5000ms": 0.748,
+     "slo_latency_le_10000ms": 0.986,
+     "slo_ttft_le_1000ms": 0.0
+    },
+    "short": {
+     "n_requests": 1490,
+     "n_errors": 0,
+     "error_rate": 0.0,
+     "latency_p50_ms": 2489,
+     "latency_p95_ms": 5343,
+     "ttft_p50_ms": 231,
+     "ttft_p95_ms": 2185,
+     "slo_latency_le_5000ms": 0.919,
+     "slo_latency_le_10000ms": 0.998,
+     "slo_ttft_le_1000ms": 0.832
+    }
+   },
+   "buckets": 6,
+   "bucket_s": 300.0
+  },
+  "project_cost": {
+   "phases": [
+    {
+     "phase": 0,
+     "estimate_usd": 0.0,
+     "gpu_s": 0.0,
+     "note": "Local only (dataset build, leak scan, scorer reproduction)."
+    },
+    {
+     "phase": 1,
+     "estimate_usd": 0.06,
+     "gpu_s": 290.6,
+     "note": "Successful attempt only. A preempted attempt consumed an unmeasured partial amount; PHASE1_REPORT bounds the true Phase 1 total at roughly $0.06-0.15."
+    },
+    {
+     "phase": 2,
+     "estimate_usd": 0.8744,
+     "gpu_s": 4244.5,
+     "note": "Smoke + full-v1 training, dev-evals, frozen eval (ledger)."
+    },
+    {
+     "phase": 3,
+     "estimate_usd": 0.7307,
+     "gpu_s": 3547.0,
+     "note": "Measured matrix run plus an unmeasured ~930 GPU-s estimate for two killed attempts and a diagnostic probe (ledger)."
+    },
+    {
+     "phase": 4,
+     "estimate_usd": 0.0,
+     "gpu_s": 0.0,
+     "note": "This analysis + dashboard: local compute only, no GPU runs."
+    },
+    {
+     "phase": 5,
+     "estimate_usd": 0.0,
+     "gpu_s": 0.0,
+     "note": "Dataset v2 build + leak scan v2: local only, no GPU runs."
+    },
+    {
+     "phase": 6,
+     "estimate_usd": 10.7859,
+     "gpu_s": 10300.1,
+     "note": "FSDP scaling pair, two 32B smokes, full 32B train, dev-evals, frozen eval (ledger)."
+    },
+    {
+     "phase": 7,
+     "estimate_usd": 1.7724,
+     "gpu_s": 7086.3,
+     "note": "Measured stages only (ledger). Failed/superseded attempts add \u2248 $0.15\u20130.85 (PHASE7_REPORT.md \u00a77), putting the phase at \u2248 $1.92\u20132.62."
+    },
+    {
+     "phase": 8,
+     "estimate_usd": 0.0,
+     "gpu_s": 0.0,
+     "note": "Phase 8a dashboard v2 + write-up: local only. HF Hub publishing (8b) pending."
+    }
+   ],
+   "total_gpu_s": 25468.5,
+   "measured_total_usd": 14.22,
+   "all_in_range_usd": [
+    14.37,
+    15.07
+   ],
+   "worst_case_usd": 15.16,
+   "cap_usd": 30.0
+  }
+ }
 }

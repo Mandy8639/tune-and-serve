@@ -1,21 +1,25 @@
 # Tune & Serve — a measured open-weights fine-tune and vLLM serving loop
 
-**Status: Phases 0–4 complete; Phase 5 (dataset v2) complete;
-Phase 6 (scaled training: 32B QLoRA + FSDP measurement) complete;
-Phase 7 (serving matrix v2: FP8/AWQ quality-checked quantization,
-prefix caching, 32B serving, SIMULATED traffic soak) complete —
-see `PHASE7_REPORT.md`.** Contract + dataset, base
+**Status: Phases 0–7 complete; Phase 8a (dashboard v2 + this
+write-up) complete — see `PHASE8_REPORT.md`. The one remaining
+step is Phase 8b, Hugging Face Hub publishing, which is blocked
+on the owner creating his own HF account + write token (none
+exists; none was created for him).** Contract + dataset, base
 served and scored, QLoRA fine-tune trained and scored base-vs-tuned,
 benchmark matrix executed, and the cost analysis + static dashboard
-(Phase 4) shipped in `docs/`. Every claim below points at the
-artifact that proves it; configurations that never ran are marked
-NOT RUN and claimed nowhere.
+(Phase 4) shipped in `docs/`; the scale-up (dataset v2, 32B tune,
+FSDP measurement, serving matrix v2) followed in Phases 5–7 and
+the dashboard was extended to render it in Phase 8a. Every claim
+below points at the artifact that proves it; configurations that
+never ran are marked NOT RUN and claimed nowhere.
 
 **Dashboard (static snapshot, verified live 2026-12-05):**
 https://mandy8639.github.io/tune-and-serve/ — renders the frozen
-scorecard, benchmark matrix and cost analysis below from data
-bundled at build time. It is **not** a live endpoint demo; the
-vLLM server existed only inside the recorded runs.
+scorecards (four systems), both benchmark matrices, the
+quantization / prefix-caching / simulated-traffic results and the
+full cost analysis from data bundled at build time. It is **not**
+a live endpoint demo; the vLLM server existed only inside the
+recorded runs.
 
 One coherent industry-shaped loop, built to close two specific gaps
 with measured, reproducible, project-level evidence:
@@ -44,6 +48,14 @@ COST ANALYSIS + static dashboard from the frozen result JSON   ← Phase 4 ✅
         ▼
 SCALE-UP  dataset v2 (15K, six classes) → Qwen3-32B QLoRA     ← Phases 5–6 ✅
           + a measured 1-vs-2-GPU FSDP scaling comparison
+        │
+        ▼
+SERVE v2  FP8/AWQ (quality-checked), prefix caching, 32B      ← Phase 7 ✅
+          serving, SIMULATED traffic soak
+        │
+        ▼
+PUBLISH   dashboard v2 + final write-up                       ← Phase 8a ✅
+          HF Hub publishing (adapters + dataset + cards)      ← Phase 8b ⏳ blocked on owner's HF account/token
 ```
 
 The fine-tuning task is **grounded answering with exact citation
@@ -54,6 +66,49 @@ small open model answered with 86.4% correctness but only 9.1% source
 support: right answers, almost no citations — exactly the
 format-and-discipline failure SFT is used to fix). Every dimension is
 scored by a deterministic scorer. No LLM judge.
+
+## Scale-up summary (Phases 5–7)
+
+The first build (Phases 0–4) closed the serving/fine-tuning gaps at
+8B scale for ≈ $1.67. The scale-up attacked its four named limits —
+small data, no tool-call behaviour, unmeasured quantization/prefix
+caching, single-GPU only — with the same discipline: frozen eval
+untouched, selection on dev only, regressions named.
+
+- **Phase 5 — dataset v2** (`PHASE5_REPORT.md`): 15,000 examples
+  (train 14,191 / dev 809) over a *new* synthetic corpus, adding the
+  **tool_call** class (2,000 verdict-balanced examples). Leak scan v2
+  passed with 0 hits on all five checks — after the first scan run
+  **failed** (4 forbidden-term hits, 1,095 content 8-gram overlaps)
+  and the generators, never the scan, were rewritten.
+- **Phase 6 — scaled training** (`PHASE6_REPORT.md`): Qwen3-32B
+  QLoRA on v2 (one H100, chosen from measured smoke rates),
+  epoch-2 checkpoint selected on dev v2 only. Frozen 240, graded
+  once: correctness **0.621→0.727**, abstention F1 0.720→0.900,
+  **tool_call verdicts 0.000→0.694**, stale-conflict 0.208→0.750,
+  leaks 0→0; the Phase 2 multi_doc correctness regression does not
+  recur (0.813→0.813), one regression remains and is named
+  (multi_doc source support 0.906→0.896). The 6b side experiment
+  measured 1-vs-2-GPU FSDP on an identical shortened schedule:
+  **negative scaling** (43.3% of ideal efficiency) with a real
+  memory win (17.0→12.3 GB/device), reported as measured.
+- **Phase 7 — serving matrix v2** (`PHASE7_REPORT.md`): 19 cells,
+  0 errors. **FP8** of the merged tuned 8B: correctness delta
+  **0.000** at 2.3× c32 throughput; **AWQ** is the fastest mode
+  (658 tok/s c32) at a measured −0.023 correctness, and the
+  merged-bf16 control isolated a real merge cost (−0.008) that a
+  naive comparison would have blamed on quantization. **Prefix
+  caching**: TTFT p50 41× faster at c8, 112× at c32 on a
+  shared-~4.6K-token-context workload. **32B serving** on one
+  A100-80GB, tuned faster end-to-end than base at every
+  concurrency. A 30-minute **SIMULATED** traffic soak (synthetic
+  Poisson arrivals, no real users): 1,772 requests, 0 errors,
+  99.6% inside a 10 s budget.
+- **Phase 8a — dashboard v2 + this write-up** (`PHASE8_REPORT.md`):
+  the Pages dashboard now renders all of the above from the same
+  frozen snapshot mechanism. **Final project cost: ≈ $14.4–15.1
+  estimated (≈ $15.2 at the Phase 1 worst case) of the $30 cap.**
+  Phase 8b (HF Hub) remains — see the claim map.
 
 ## Phase 0 deliverables (the foundation the GPU phases built on)
 
@@ -76,7 +131,7 @@ scored by a deterministic scorer. No LLM judge.
   reports).
 - `tests/` — 19 local tests at Phase 0, all passing, no GPU required
   (the suite has grown with each phase; current count in
-  `PHASE4_REPORT.md`):
+  `PHASE8_REPORT.md`):
   `python3 -m venv .venv && .venv/bin/pip install pyyaml pytest &&
   .venv/bin/python -m pytest tests/ -q`
 
@@ -99,6 +154,8 @@ table is the plan's map with each row's current status.
 | "Measured LoRA-serving trade-offs (base vs adapter-served)" | Benchmark matrix with per-cell raw logs (`bench/raw/phase3_*.json`, recomputed into `results/benchmarks.json`) | ✅ Phase 3 — 20 cells (short ~324 tok / long ~4,556 tok prompts × concurrency 1–32), 1,600 requests, 0 errors: LoRA TPOT overhead ~+5% at concurrency 1 → +12–20% under load, outweighed in end-to-end latency by the tuned model's shorter outputs (26 vs 39 tok/req short); long-context throughput is KV-bound on the L4 from concurrency 4 (`PHASE3_REPORT.md`) |
 | "Measured FP8/AWQ quantization, prefix caching" | Benchmark matrix cells for those configurations + frozen-eval quality checks (`results/phase7_benchmarks.json`, `results/quantization_comparison.json`) | ✅ Phase 7 — 19 cells, 0 errors. **FP8** (merged tuned 8B, L4): c32 throughput 210.9→483.4 tok/s vs the merged-bf16 control, frozen-240 correctness **0.705→0.705 (delta 0.000)**, support −0.008, leaks 0. **AWQ** (llm-compressor W4A16 of the merged checkpoint, SFT-train calibration): fastest cells (658.0 tok/s c32) at a measured quality cost — correctness 0.705→0.682, regressions in stale_conflict. **Prefix caching** (shared ~4.6K-token context, base 8B): TTFT p50 10,175→248 ms at c8 (41×) and 58,736→526 ms at c32 (112×), throughput 5.3×/11.4×; effective setting verified from engine logs. Also in Phase 7: 32B base+tuned serving cells (A100-80GB) and a 30-min SIMULATED traffic soak (1,772 requests, 0 errors, 99.6% ≤10 s) — see `PHASE7_REPORT.md` |
 | "Self-hosting costs $Y/1M tokens; break-even at W% utilisation" | Cost model derived from the measured Phase 3 cells + phase ledgers (`bench/cost_analysis.py` → `results/cost_analysis.json`) | ✅ Phase 4 — total reproduce cost **≈ $1.67 estimated** (8,082 GPU-s; ≈ $1.76 at the Phase 1 worst case). Self-host blended cost at peak cells: short $0.081 (tuned) / $0.101 (base) per 1M tokens, long $0.106 / $0.113. Vs OpenRouter's list price for hosted Qwen3-8B (external price reference, retrieved 2026-12-05 — not a measurement): break-even utilisation **57% (tuned) / 66% (base)** on the short mix, **89% / 94%** on the long mix — the KV-bound L4 barely wins on long-context traffic |
+| "Final project cost ≈ $14.4–15.1 of the $30 cap, all phases" | Sum of the per-phase spend ledgers (`results/phase{2,3,6,7}_spend_ledger.json` + Phase 1/4 accounting in `bench/cost_analysis.py`) | ✅ Phase 8a — 25,468.5 GPU-s total; **$14.22** in measured-stage estimates, **≈ $14.4–15.1** including failed/superseded attempts, ≈ $15.2 at the Phase 1 worst case (cost log below; `PHASE8_REPORT.md`) |
+| "Adapters + dataset v2 + model cards published on Hugging Face Hub" | — | ⏳ **NOT DONE (Phase 8b)** — blocked on the owner creating his own free HF account + write token; no account or token exists and none was created for him. Until then the adapters live in GitHub releases `phase2-adapter-v1` / `phase6-adapter-v1` with committed metadata in `train/published/`, and dataset v2 in `dataset/`. Claimed nowhere as published |
 
 ## Stack (pinned in `requirements.txt`)
 
@@ -116,20 +173,24 @@ table is the plan's map with each row's current status.
   measured GPU-seconds justified it over a 40 GB card,
   see `PHASE2_REPORT.md`); Phase 6 ran on Modal A100-40GB /
   A100-80GB / H100, with the H100 chosen from measured smoke rates
-  ($0.000454 vs $0.000524 per example-pass). The whole build's
-  spend so far is **≈ $12.46 estimated** (Phase 6: ≈ $10.79)
-  against the owner's rule that the build finish within the
-  $30 free Modal credits.
+  ($0.000454 vs $0.000524 per example-pass); Phase 7 ran on L4 /
+  A100-80GB. The whole build's final spend is **≈ $14.4–15.1
+  estimated** (cost log below), inside the owner's rule that the
+  build finish within the $30 free Modal credits.
 
 ## Honesty section — what this project is and is not
 
 - **Industry method, portfolio scale.** The workflow (data curation
   with leak scans, QLoRA training, frozen-eval gating, vLLM serving,
-  benchmark matrix, cost model) is the real production workflow. The
-  scale is one 8B model, one rented GPU, a synthetic corpus.
+  benchmark matrices, quantization, cost model) is the real
+  production workflow. The scale is two model sizes (8B, 32B),
+  rented single GPUs, synthetic corpora.
 - **Not production serving experience.** No real users, no SLA, no
-  on-call. Nothing here should be read as an employment claim; it is
-  project-level, hands-on evidence.
+  on-call. The Phase 7 traffic test is **simulated** (synthetic
+  Poisson arrivals against a local server) and is labelled as such
+  everywhere, including in its raw data file. Nothing here should
+  be read as an employment claim; it is project-level, hands-on
+  evidence.
 - **Not large-scale training.** Single-GPU QLoRA SFT (8B on ~1.7K
   examples in Phase 2; 32B on 14.2K in Phase 6) teaches the
   training workflow. The one distributed measurement (Phase 6b,
@@ -142,6 +203,11 @@ table is the plan's map with each row's current status.
   recorded dates. The dashboard in `docs/` says so plainly at the
   top and prints the exact serve command instead of pretending to
   be a live demo.
+- **Not on Hugging Face Hub (yet).** The adapters and dataset v2
+  are published as GitHub releases + committed metadata only. HF
+  Hub publishing (Phase 8b) waits on the owner creating his own
+  HF account and write token — a step only he can take; no account
+  or token was created on his behalf.
 - **Phase 0's inherited answer files are simulator outputs** (see
   `data/ATTRIBUTION.md`). They prove the scorer is intact; they are
   not results for any real model, and no number from them describes
@@ -158,8 +224,8 @@ serve/     vLLM launch configs (base + tuned) + renderer (Phases 1–3)
 bench/     benchmark matrix + load harness (Phase 3)
 results/   published source scorecard + per-phase result JSON (scorecards, benchmarks, ledgers, cost analysis)
 dashboard/ Vite source for the dashboard (data snapshot generated from results/ by bench/build_dashboard_data.py)
-docs/      built GitHub Pages dashboard (Phase 4) — static, data bundled at build time, no runtime requests
-tests/     local tests, no GPU required (count in PHASE4_REPORT.md)
+docs/      built GitHub Pages dashboard (Phases 4 + 8a) — static, data bundled at build time, no runtime requests
+tests/     local tests, no GPU required (count in PHASE8_REPORT.md)
 ```
 
 ## Cost log
@@ -174,6 +240,7 @@ tests/     local tests, no GPU required (count in PHASE4_REPORT.md)
 | 5 | local | — | — | $0 (dataset v2 build + leak scan, fully programmatic) |
 | 6 | Modal | A100-40GB / A100-80GB / H100 | ~171.7 GPU-min (10,300.1 s: 6b scaling pair, two 32B smokes, full 32B train 6,870.2 s, three dev-evals, frozen eval — per-run ledger in `results/phase6_spend_ledger.json`) | ~$10.79 (estimate) |
 | 7 | Modal | L4 / A100-80GB | ~118.1 GPU-min measured (7,086.3 s: merge, FP8+control, AWQ quantize+serve, prefix pair, 32B cells, traffic soak — ledger in `results/phase7_spend_ledger.json`) + ~8.7–68.7 min failed/superseded attempts (accounted in `PHASE7_REPORT.md` §7) | ~$1.77 measured; ~$1.92–2.62 with attempts (estimate) |
+| 8a | local | — | — | $0 (dashboard v2 + write-up; Phase 8b HF Hub publishing pending, $0 spent) |
 | **Total** | | | **~433.2–493.2 GPU-min** | **~$14.4–15.1 (estimate; ≈ $15.2 at the Phase 1 worst case)** |
 
 (GPU phases append rows as they run. Spend figures are estimates from
