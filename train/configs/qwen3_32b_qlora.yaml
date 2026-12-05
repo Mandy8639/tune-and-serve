@@ -1,0 +1,58 @@
+# QLoRA SFT config — tune-and-serve Phase 6a (Qwen3-32B scale step)
+# =====================================================================
+# STATUS: Phase 6 — the Phase 2 recipe family (QLoRA 4-bit NF4,
+# LoRA r16, lr 1e-4, SFTTrainer) at 32B on dataset v2, executed via
+# train/modal_phase6.py (see PHASE6_REPORT.md). Epochs: the driver
+# may override; selection between epoch checkpoints happens on the
+# DEV v2 split only (eval_strategy/save_strategy are per-epoch so
+# each epoch's adapter can be dev-evaluated and compared).
+# =====================================================================
+model:
+  base: Qwen/Qwen3-32B           # Apache 2.0, ungated, 32.8B params, 32K ctx
+  revision: 9216db5781bf21249d130ec9da846c4624c16137  # pinned: HF main snapshot, 2025-07-26
+  load_in_4bit: true             # QLoRA via bitsandbytes NF4
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_use_double_quant: true
+  torch_dtype: bfloat16
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  bias: none
+  task_type: CAUSAL_LM
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+data:
+  train_file: dataset/train_v2.jsonl
+  dev_file: dataset/dev_v2.jsonl
+  train_sha256: 3f12a25a635d754401c2a2795268750653a216b1bd33f1fbffbbe12f44b71515
+  dev_sha256: fbf53dfde1bbd681ab3c30d3481deccc62101946a29acc8168bf981edd2d6e31
+  max_length: 1024               # v2 records measure <= ~390 tokens (Phase 6)
+  strip_meta: true               # loader drops the bookkeeping `meta` key
+
+training:
+  output_dir: train/runs/qwen3-32b-qlora-v1
+  num_train_epochs: 2
+  per_device_train_batch_size: 8
+  gradient_accumulation_steps: 2 # effective batch 16
+  learning_rate: 0.0001
+  lr_scheduler_type: cosine
+  warmup_ratio: 0.03
+  weight_decay: 0.0
+  logging_steps: 25
+  eval_strategy: epoch           # dev loss per epoch -> checkpoint selection input
+  eval_steps: 100
+  save_strategy: epoch           # one adapter checkpoint per epoch, dev-selected
+  seed: 42
+  data_seed: 42
+  bf16: true
+  gradient_checkpointing: true
+  report_to: []                  # no external trackers
+
+output:
+  adapter_dir: train/adapters/qwen3-32b-qlora-v1
+  publish_hf_hub: pending        # no HF token in the build environment (Dec 5, 2026);
+                                 # adapter ships as a GitHub release asset instead —
+                                 # see train/published/ and PHASE6_REPORT.md
+  license: apache-2.0            # inherited from the base model

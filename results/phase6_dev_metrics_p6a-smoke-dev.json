@@ -1,0 +1,1039 @@
+{
+ "adapter_rel": "p6a-smoke-h100/adapter",
+ "completions": [
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: live captions on every all-hands stream. [Sources: vf-accessibility]",
+   "id": "tas2-00006"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: live captions on every all-hands stream. [Sources: vf-accessibility]",
+   "id": "tas2-00012"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the people team. [Sources: vf-accessibility]",
+   "id": "tas2-00037"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the people team. [Sources: vf-accessibility]",
+   "id": "tas2-00069"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: WCAG 2.2 AA. [Sources: vf-accessibility]",
+   "id": "tas2-00099"
+  },
+  {
+   "class": "factual",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas2-00150"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 25 active keys. [Sources: vf-api-basics]",
+   "id": "tas2-00159"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 25. [Sources: vf-api-basics]",
+   "id": "tas2-00167"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: returned on every response. [Sources: vf-api-basics]",
+   "id": "tas2-00213"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: returned on every response. [Sources: vf-api-basics]",
+   "id": "tas2-00225"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 15 seconds. [Sources: vf-api-basics]",
+   "id": "tas2-00242"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 15 seconds. [Sources: vf-api-basics]",
+   "id": "tas2-00256"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 15 seconds. [Sources: vf-api-basics]",
+   "id": "tas2-00262"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 80% of the premium. [Sources: vf-benefits]",
+   "id": "tas2-00290"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $750 per year. [Sources: vf-benefits]",
+   "id": "tas2-00324"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 4% of salary. [Sources: vf-benefits]",
+   "id": "tas2-00360"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 4% of salary. [Sources: vf-benefits]",
+   "id": "tas2-00371"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: one exam every 12 months. [Sources: vf-benefits]",
+   "id": "tas2-00411"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: one exam every 12 months. [Sources: vf-benefits]",
+   "id": "tas2-00412"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: one exam every 12 months. [Sources: vf-benefits]",
+   "id": "tas2-00417"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: net 30. [Sources: vf-billing]",
+   "id": "tas2-00449"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 1.5% per month. [Sources: vf-billing]",
+   "id": "tas2-00468"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: brand portal. [Sources: vf-brand]",
+   "id": "tas2-00523"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: reviewed by the brand team before publishing. [Sources: vf-brand]",
+   "id": "tas2-00613"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 12 months in the current role. [Sources: vf-careers-internal]",
+   "id": "tas2-00627"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 12 months in the current role. [Sources: vf-careers-internal]",
+   "id": "tas2-00629"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 12 months. [Sources: vf-careers-internal]",
+   "id": "tas2-00644"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: February and August. [Sources: vf-careers-internal]",
+   "id": "tas2-00660"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: February and August. [Sources: vf-careers-internal]",
+   "id": "tas2-00663"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: February and August. [Sources: vf-careers-internal]",
+   "id": "tas2-00678"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: twice a year. [Sources: vf-careers-internal]",
+   "id": "tas2-00696"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: twice a year. [Sources: vf-careers-internal]",
+   "id": "tas2-00697"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the trust center. [Sources: vf-compliance-overview]",
+   "id": "tas2-00765"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: United States and the European Union. [Sources: vf-compliance-overview]",
+   "id": "tas2-00771"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: United States and the European Union. [Sources: vf-compliance-overview]",
+   "id": "tas2-00798"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: Type II. [Sources: vf-compliance-overview]",
+   "id": "tas2-00815"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30 days in advance. [Sources: vf-compliance-overview]",
+   "id": "tas2-00847"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30 days in advance. [Sources: vf-compliance-overview]",
+   "id": "tas2-00850"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30 days in advance. [Sources: vf-compliance-overview]",
+   "id": "tas2-00866"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30 days in advance. [Sources: vf-compliance-overview]",
+   "id": "tas2-00874"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: within the first week after signing. [Sources: vf-customer-success]",
+   "id": "tas2-00890"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: within the first week after signing. [Sources: vf-customer-success]",
+   "id": "tas2-00895"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: within the first week after signing. [Sources: vf-customer-success]",
+   "id": "tas2-00901"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: within the first week after signing. [Sources: vf-customer-success]",
+   "id": "tas2-00904"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: every quarter. [Sources: vf-customer-success]",
+   "id": "tas2-00924"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 3 months before the renewal date. [Sources: vf-customer-success]",
+   "id": "tas2-00944"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 3 months before the renewal date. [Sources: vf-customer-success]",
+   "id": "tas2-00950"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 3 months before the renewal date. [Sources: vf-customer-success]",
+   "id": "tas2-00962"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 3 months before the renewal date. [Sources: vf-customer-success]",
+   "id": "tas2-00967"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 13 months. [Sources: vf-data-handling]",
+   "id": "tas2-00990"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 13 months. [Sources: vf-data-handling]",
+   "id": "tas2-00991"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 13 months. [Sources: vf-data-handling]",
+   "id": "tas2-00996"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: CSV, JSON, and Parquet. [Sources: vf-data-handling]",
+   "id": "tas2-01015"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30 days. [Sources: vf-data-handling]",
+   "id": "tas2-01057"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30 days. [Sources: vf-data-handling]",
+   "id": "tas2-01058"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30 days. [Sources: vf-data-handling]",
+   "id": "tas2-01061"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30 days. [Sources: vf-data-handling]",
+   "id": "tas2-01062"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30 days. [Sources: vf-data-handling]",
+   "id": "tas2-01076"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 45 days. [Sources: vf-data-handling]",
+   "id": "tas2-01093"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 45 days. [Sources: vf-data-handling]",
+   "id": "tas2-01097"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30-minute break every 4 hours on the road. [Sources: vf-driver-ops]",
+   "id": "tas2-01137"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the driver app. [Sources: vf-driver-ops]",
+   "id": "tas2-01152"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the driver app. [Sources: vf-driver-ops]",
+   "id": "tas2-01174"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 05:30. [Sources: vf-driver-ops]",
+   "id": "tas2-01188"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 05:30. [Sources: vf-driver-ops]",
+   "id": "tas2-01203"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $500. [Sources: vf-expense-rules]",
+   "id": "tas2-01228"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $500 per item. [Sources: vf-expense-rules]",
+   "id": "tas2-01246"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $500. [Sources: vf-expense-rules]",
+   "id": "tas2-01251"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $25. [Sources: vf-expense-rules]",
+   "id": "tas2-01254"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $25. [Sources: vf-expense-rules]",
+   "id": "tas2-01268"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $25. [Sources: vf-expense-rules]",
+   "id": "tas2-01276"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $25. [Sources: vf-expense-rules]",
+   "id": "tas2-01281"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $25. [Sources: vf-expense-rules]",
+   "id": "tas2-01283"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $25. [Sources: vf-expense-rules]",
+   "id": "tas2-01289"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30 days of the purchase. [Sources: vf-expense-rules]",
+   "id": "tas2-01303"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30 days of the purchase. [Sources: vf-expense-rules]",
+   "id": "tas2-01326"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 24 hours. [Sources: vf-fleet]",
+   "id": "tas2-01330"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 24 hours. [Sources: vf-fleet]",
+   "id": "tas2-01339"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: every month. [Sources: vf-fleet]",
+   "id": "tas2-01422"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: three. [Sources: vf-freight-ops]",
+   "id": "tas2-01434"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: three. [Sources: vf-freight-ops]",
+   "id": "tas2-01438"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: three. [Sources: vf-freight-ops]",
+   "id": "tas2-01454"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: photos and the delivery receipt. [Sources: vf-freight-ops]",
+   "id": "tas2-01464"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: photos and the delivery receipt attached. [Sources: vf-freight-ops]",
+   "id": "tas2-01485"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: photos and the delivery receipt. [Sources: vf-freight-ops]",
+   "id": "tas2-01488"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: photos and the delivery receipt. [Sources: vf-freight-ops]",
+   "id": "tas2-01491"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 60 days of delivery. [Sources: vf-freight-ops]",
+   "id": "tas2-01519"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 2 hours. [Sources: vf-freight-ops]",
+   "id": "tas2-01542"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 2 hours. [Sources: vf-freight-ops]",
+   "id": "tas2-01562"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: December 24 to December 26. [Sources: vf-holidays]",
+   "id": "tas2-01620"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: December 24 to December 26. [Sources: vf-holidays]",
+   "id": "tas2-01631"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 1. [Sources: vf-holidays]",
+   "id": "tas2-01699"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 1. [Sources: vf-holidays]",
+   "id": "tas2-01700"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the Friday before Labor Day. [Sources: vf-holidays]",
+   "id": "tas2-01737"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: every Friday. [Sources: vf-integrations]",
+   "id": "tas2-01789"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: USD, EUR, GBP. [Sources: vf-international]",
+   "id": "tas2-01861"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: USD, EUR, or GBP. [Sources: vf-international]",
+   "id": "tas2-01870"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: USD, EUR, or GBP. [Sources: vf-international]",
+   "id": "tas2-01881"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: English, Spanish, French, and German. [Sources: vf-international]",
+   "id": "tas2-01903"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: English, Spanish, French, and German. [Sources: vf-international]",
+   "id": "tas2-01919"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the account's home timezone. [Sources: vf-international]",
+   "id": "tas2-01929"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the account's home timezone. [Sources: vf-international]",
+   "id": "tas2-01931"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 1 hour. [Sources: vf-it-helpdesk]",
+   "id": "tas2-01957"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 1 hour. [Sources: vf-it-helpdesk]",
+   "id": "tas2-01971"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the self-service IT portal. [Sources: vf-it-helpdesk]",
+   "id": "tas2-01987"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the self-service IT portal. [Sources: vf-it-helpdesk]",
+   "id": "tas2-02008"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the self-service IT portal. [Sources: vf-it-helpdesk]",
+   "id": "tas2-02009"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 3 business days. [Sources: vf-it-helpdesk]",
+   "id": "tas2-02033"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 3 business days. [Sources: vf-it-helpdesk]",
+   "id": "tas2-02035"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $1,200. [Sources: vf-learning]",
+   "id": "tas2-02083"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 4 hours per month. [Sources: vf-learning]",
+   "id": "tas2-02104"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 4 hours per month. [Sources: vf-learning]",
+   "id": "tas2-02123"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: internal learning portal. [Sources: vf-learning]",
+   "id": "tas2-02160"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: standard mutual NDA. [Sources: vf-legal-intake]",
+   "id": "tas2-02176"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 5 business days. [Sources: vf-legal-intake]",
+   "id": "tas2-02207"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 5 business days. [Sources: vf-legal-intake]",
+   "id": "tas2-02225"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 5 business days. [Sources: vf-legal-intake]",
+   "id": "tas2-02227"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: directors and above. [Sources: vf-legal-intake]",
+   "id": "tas2-02234"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: directors and above. [Sources: vf-legal-intake]",
+   "id": "tas2-02235"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the facilities desk. [Sources: vf-meetings]",
+   "id": "tas2-02258"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the facilities desk. [Sources: vf-meetings]",
+   "id": "tas2-02271"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the facilities desk. [Sources: vf-meetings]",
+   "id": "tas2-02275"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30-minute blocks. [Sources: vf-meetings]",
+   "id": "tas2-02294"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30-minute blocks. [Sources: vf-meetings]",
+   "id": "tas2-02297"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30-minute blocks. [Sources: vf-meetings]",
+   "id": "tas2-02307"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30-minute blocks. [Sources: vf-meetings]",
+   "id": "tas2-02318"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 14. [Sources: vf-meetings]",
+   "id": "tas2-02345"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 14. [Sources: vf-meetings]",
+   "id": "tas2-02354"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: iOS 16 or Android 12 or newer. [Sources: vf-mobile-app]",
+   "id": "tas2-02358"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: iOS 16 or Android 12 or newer. [Sources: vf-mobile-app]",
+   "id": "tas2-02376"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: opt-in per device. [Sources: vf-mobile-app]",
+   "id": "tas2-02460"
+  },
+  {
+   "class": "factual",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas2-02466"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: a photo ID. [Sources: vf-offices]",
+   "id": "tas2-02506"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: first come, first served. [Sources: vf-offices]",
+   "id": "tas2-02571"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: first come, first served. [Sources: vf-offices]",
+   "id": "tas2-02576"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: a buddy from the same team. [Sources: vf-onboarding]",
+   "id": "tas2-02622"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 7 business days before the start date. [Sources: vf-onboarding]",
+   "id": "tas2-02667"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 7 business days before the start date. [Sources: vf-onboarding]",
+   "id": "tas2-02692"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 16 weeks of paid leave. [Sources: vf-parental-leave]",
+   "id": "tas2-02725"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 6 weeks of paid leave. [Sources: vf-parental-leave]",
+   "id": "tas2-02754"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 12 months. [Sources: vf-parental-leave]",
+   "id": "tas2-02775"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 12 months. [Sources: vf-parental-leave]",
+   "id": "tas2-02785"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 12 months. [Sources: vf-parental-leave]",
+   "id": "tas2-02788"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: quarterly campaigns. [Sources: vf-partner-program]",
+   "id": "tas2-02801"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: quarterly campaigns. [Sources: vf-partner-program]",
+   "id": "tas2-02829"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: per agreement tier. [Sources: vf-partner-program]",
+   "id": "tas2-02861"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: Silver, Gold, and Platinum. [Sources: vf-partner-program]",
+   "id": "tas2-02883"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 5 business days before payday. [Sources: vf-payroll]",
+   "id": "tas2-02909"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 5 business days before payday. [Sources: vf-payroll]",
+   "id": "tas2-02927"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 15th and the final business day of each month. [Sources: vf-payroll]",
+   "id": "tas2-02981"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 15th and the final business day of each month. [Sources: vf-payroll]",
+   "id": "tas2-02984"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: twice a month, on the 15th and the final business day of each month. [Sources: vf-payroll]",
+   "id": "tas2-03000"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the payroll portal. [Sources: vf-payroll]",
+   "id": "tas2-03011"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: payroll portal. [Sources: vf-payroll]",
+   "id": "tas2-03014"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the payroll portal. [Sources: vf-payroll]",
+   "id": "tas2-03028"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: available in the payroll portal from payday onward. [Sources: vf-payroll]",
+   "id": "tas2-03032"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: payroll portal. [Sources: vf-payroll]",
+   "id": "tas2-03033"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: a free sandbox workspace. [Sources: vf-platform-limits]",
+   "id": "tas2-03051"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 50 saved views. [Sources: vf-platform-limits]",
+   "id": "tas2-03074"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 50 saved views. [Sources: vf-platform-limits]",
+   "id": "tas2-03079"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 50 saved views. [Sources: vf-platform-limits]",
+   "id": "tas2-03081"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 50. [Sources: vf-platform-limits]",
+   "id": "tas2-03113"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 500. [Sources: vf-platform-limits]",
+   "id": "tas2-03122"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 2 GB. [Sources: vf-platform-limits]",
+   "id": "tas2-03165"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 2 GB. [Sources: vf-platform-limits]",
+   "id": "tas2-03169"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 20% off list prices. [Sources: vf-plans-pricing]",
+   "id": "tas2-03267"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $49 per user per month. [Sources: vf-plans-pricing]",
+   "id": "tas2-03288"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $2,500. [Sources: vf-procurement]",
+   "id": "tas2-03323"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $2,500. [Sources: vf-procurement]",
+   "id": "tas2-03346"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $2,500. [Sources: vf-procurement]",
+   "id": "tas2-03347"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the procurement wiki page. [Sources: vf-procurement]",
+   "id": "tas2-03351"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the procurement wiki page. [Sources: vf-procurement]",
+   "id": "tas2-03365"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the procurement wiki page. [Sources: vf-procurement]",
+   "id": "tas2-03366"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the procurement wiki page. [Sources: vf-procurement]",
+   "id": "tas2-03372"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: the procurement wiki page. [Sources: vf-procurement]",
+   "id": "tas2-03373"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: net 45 from invoice date. [Sources: vf-procurement]",
+   "id": "tas2-03398"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: net 45 from invoice date. [Sources: vf-procurement]",
+   "id": "tas2-03407"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 10:00 to 15:00 Eastern. [Sources: vf-remote-work]",
+   "id": "tas2-03428"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 10:00 to 15:00 Eastern. [Sources: vf-remote-work]",
+   "id": "tas2-03443"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $800. [Sources: vf-remote-work]",
+   "id": "tas2-03467"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 12. [Sources: vf-reporting]",
+   "id": "tas2-03503"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 5 business days. [Sources: vf-returns]",
+   "id": "tas2-03585"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 5 business days. [Sources: vf-returns]",
+   "id": "tas2-03603"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 5 business days of arrival. [Sources: vf-returns]",
+   "id": "tas2-03616"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: prepaid. [Sources: vf-returns]",
+   "id": "tas2-03636"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: VP of Sales. [Sources: vf-sales-operations]",
+   "id": "tas2-03693"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 45 days. [Sources: vf-sales-operations]",
+   "id": "tas2-03729"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 21 days. [Sources: vf-sales-operations]",
+   "id": "tas2-03800"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 21 days. [Sources: vf-sales-operations]",
+   "id": "tas2-03801"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: AES-256 at rest and TLS 1.3 in transit. [Sources: vf-security-overview]",
+   "id": "tas2-03818"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: AES-256 at rest and TLS 1.3 in transit. [Sources: vf-security-overview]",
+   "id": "tas2-03831"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: AES-256 at rest and TLS 1.3 in transit. [Sources: vf-security-overview]",
+   "id": "tas2-03837"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: an authenticator app or a hardware key. [Sources: vf-security-overview]",
+   "id": "tas2-03842"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: authenticator app or a hardware key. [Sources: vf-security-overview]",
+   "id": "tas2-03843"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: an authenticator app or a hardware key. [Sources: vf-security-overview]",
+   "id": "tas2-03858"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: an authenticator app or a hardware key. [Sources: vf-security-overview]",
+   "id": "tas2-03864"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: once a year. [Sources: vf-security-overview]",
+   "id": "tas2-03883"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: Okta and Microsoft Entra. [Sources: vf-security-overview]",
+   "id": "tas2-03908"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: Okta and Microsoft Entra. [Sources: vf-security-overview]",
+   "id": "tas2-03926"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: Okta and Microsoft Entra. [Sources: vf-security-overview]",
+   "id": "tas2-03931"
+  }
+ ],
+ "environment": {
+  "gpu": "NVIDIA A100-SXM4-80GB, 620.70.06, 81920 MiB",
+  "gpu_requested": "A100-80GB",
+  "model": "Qwen/Qwen3-32B",
+  "model_revision": "9216db5781bf21249d130ec9da846c4624c16137",
+  "provider": "Modal",
+  "torch_version": "2.14.0+cu130",
+  "vllm_version": "0.34.0"
+ },
+ "gpu_count": 1,
+ "gpu_function_s": 371.9,
+ "gpu_requested": "A100-80GB",
+ "metrics": {
+  "action_accuracy": 0.99,
+  "citation_match_rate": 0.99,
+  "exact_match_rate": 0.59,
+  "n": 200,
+  "n_answer_class": 200,
+  "n_tool_call": 0,
+  "per_class": {
+   "factual": {
+    "action_accuracy": 0.99,
+    "action_correct": 198,
+    "exact_match": 118,
+    "exact_match_rate": 0.59,
+    "n": 200
+   }
+  },
+  "tool_call_verdict_accuracy": 0.0
+ },
+ "serve_command": "/usr/local/bin/vllm serve Qwen/Qwen3-32B --served-model-name qwen3-32b-base --host 0.0.0.0 --port 8000 --dtype bfloat16 --max-model-len 6144 --gpu-memory-utilization 0.92 --seed 42 --enable-lora --lora-modules qwen3-32b-tuned=/hf-cache/phase6_out/p6a-smoke-h100/adapter --revision 9216db5781bf21249d130ec9da846c4624c16137",
+ "served_model_name": "qwen3-32b-tuned",
+ "server_log_tail": "s HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:64262 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:55971 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:44319 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n(APIServer pid=4) INFO 12-05 16:02:49 [launcher.py:256] [shutdown] API server: shutdown triggered\n(APIServer pid=4) INFO 12-05 16:02:49 [launcher.py:269] [shutdown] API server: stopping engine client mode=abort timeout=0s\n(APIServer pid=4) INFO 12-05 16:02:49 [core_client.py:822] [shutdown] MPClient: start timeout=0s\n(APIServer pid=4) INFO 12-05 16:02:49 [core_client.py:824] [shutdown] MPClient: stopping engine manager\n(APIServer pid=4) INFO 12-05 16:02:49 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore\n(APIServer pid=4) WARNING 12-05 16:02:49 [utils.py:648] [shutdown] Process manager: force killing remaining processes count=1\n(APIServer pid=4) WARNING 12-05 16:02:49 [utils.py:653] [shutdown] Process manager: force killing remaining process EngineCore pid 30\n(APIServer pid=4) INFO 12-05 16:02:49 [core_client.py:826] [shutdown] MPClient: engine manager stopped\n(APIServer pid=4) INFO 12-05 16:02:49 [core_client.py:827] [shutdown] MPClient: cleaning up background resources\n(APIServer pid=4) INFO 12-05 16:02:49 [core_client.py:829] [shutdown] MPClient: complete\n(APIServer pid=4) INFO 12-05 16:02:49 [launcher.py:278] [shutdown] API server: engine client stopped\n(APIServer pid=4) INFO 12-05 16:02:49 [launcher.py:281] [shutdown] API server: signalling HTTP server shutdown\n(APIServer pid=4) INFO 12-05 16:02:49 [launcher.py:304] [shutdown] API server: shutting down FastAPI HTTP server\nINFO:     Shutting down\nINFO:     Waiting for application shutdown.\nINFO:     Application shutdown complete.\n/usr/local/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown\n  warnings.warn('resource_tracker: There appear to be %d '\n",
+ "tag": "p6a-smoke-dev"
+}

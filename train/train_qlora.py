@@ -25,10 +25,24 @@ Checkpoint selection is on the DEV split (loss + behaviour metrics),
 never on the frozen 240-question eval — the eval runner only ever
 sees the one adapter selected on dev.
 
-Usage (on the rented GPU box, or via train/modal_phase2.py):
+Usage (on the rented GPU box, or via train/modal_phase2.py /
+train/modal_phase6.py):
   python3 train/train_qlora.py --config train/configs/qwen3_8b_qlora.yaml \
       --execute-on-gpu [--max-examples N] [--epochs F] [--learning-rate F]
-      [--run-name TAG] [--output-dir DIR] [--adapter-dir DIR]
+      [--grad-accum N] [--run-name TAG] [--output-dir DIR] [--adapter-dir DIR]
+
+Phase 6 additions (all config-driven, Phase 2 path unchanged):
+  * ``model.load_in_4bit: false`` loads the base in bf16 and pre-wraps
+    it with PEFT here (the QLoRA path keeps the 4-bit load +
+    SFTTrainer-side wrap). The Phase 6b scaling pair uses bf16
+    because FSDP cannot shard bitsandbytes-quantized weights.
+  * ``training.fsdp`` / ``training.fsdp_config`` are passed through
+    to the trainer (FSDP via Accelerate, launched under torchrun);
+    file writes and the manifest are rank-0-only under torchrun.
+  * The manifest additionally records the trainer's own throughput
+    metrics (train_runtime, samples/steps per second), peak GPU
+    memory, and the distributed world size — the Phase 6b scaling
+    comparison reads them.
 """
 from __future__ import annotations
 
@@ -115,6 +129,8 @@ def apply_overrides(config: dict, args) -> dict:
         training["output_dir"] = args.output_dir
     if args.adapter_dir is not None:
         cfg["output"]["adapter_dir"] = args.adapter_dir
+    if getattr(args, "grad_accum", None) is not None:
+        training["gradient_accumulation_steps"] = args.grad_accum
     return cfg
 
 
@@ -145,7 +161,7 @@ def run_training(config: dict, args) -> dict:
     import peft
     import transformers
     import trl
-    from peft import LoraConfig, prepare_model_for_kbit_training
+    from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
     from transformers import (AutoModelForCausalLM, AutoTokenizer,
                               BitsAndBytesConfig)
     from trl import SFTConfig, SFTTrainer
@@ -155,6 +171,13 @@ def run_training(config: dict, args) -> dict:
     lora_cfg = config["lora"]
     train_cfg = config["training"]
     data_cfg = config["data"]
+
+    # Distributed context (Phase 6b): under torchrun every rank runs
+    # this script; only rank 0 writes artifacts at the end.
+    import os
+    world_size = int(os.environ.get("WORLD_SIZE", "1"))
+    rank = int(os.environ.get("RANK", "0"))
+    quantized = bool(model_cfg.get("load_in_4bit"))
 
     tokenizer = AutoTokenizer.from_pretrained(
         model_cfg["base"], revision=model_cfg.get("revision"))
@@ -171,31 +194,53 @@ def run_training(config: dict, args) -> dict:
     train_ds = datasets.Dataset.from_list(train_pairs)
     dev_ds = datasets.Dataset.from_list(dev_pairs)
 
-    bnb_config = BitsAndBytesConfig(
-        load_in_4bit=model_cfg["load_in_4bit"],
-        bnb_4bit_quant_type=model_cfg["bnb_4bit_quant_type"],
-        bnb_4bit_use_double_quant=model_cfg["bnb_4bit_use_double_quant"],
-        bnb_4bit_compute_dtype=torch.bfloat16,
-    )
+    load_kwargs: dict = dict(dtype=torch.bfloat16,
+                             attn_implementation="sdpa")
+    if quantized:
+        load_kwargs["quantization_config"] = BitsAndBytesConfig(
+            load_in_4bit=model_cfg["load_in_4bit"],
+            bnb_4bit_quant_type=model_cfg["bnb_4bit_quant_type"],
+            bnb_4bit_use_double_quant=model_cfg["bnb_4bit_use_double_quant"],
+            bnb_4bit_compute_dtype=torch.bfloat16,
+        )
+    if world_size == 1:
+        # Single process: place the model on the visible GPU now.
+        # Under torchrun/FSDP there is deliberately no device_map —
+        # Trainer/Accelerate places and shards the model per rank.
+        load_kwargs["device_map"] = "auto"
     try:
         model = AutoModelForCausalLM.from_pretrained(
             model_cfg["base"], revision=model_cfg.get("revision"),
-            quantization_config=bnb_config, dtype=torch.bfloat16,
-            attn_implementation="sdpa", device_map="auto")
+            **load_kwargs)
     except TypeError:  # older transformers kwarg spelling
+        load_kwargs["torch_dtype"] = load_kwargs.pop("dtype")
         model = AutoModelForCausalLM.from_pretrained(
             model_cfg["base"], revision=model_cfg.get("revision"),
-            quantization_config=bnb_config, torch_dtype=torch.bfloat16,
-            attn_implementation="sdpa", device_map="auto")
+            **load_kwargs)
     model.config.use_cache = False
-    model = prepare_model_for_kbit_training(
-        model, use_gradient_checkpointing=train_cfg["gradient_checkpointing"])
 
     peft_config = LoraConfig(
         r=lora_cfg["r"], lora_alpha=lora_cfg["alpha"],
         lora_dropout=lora_cfg["dropout"], bias=lora_cfg["bias"],
         task_type=lora_cfg["task_type"],
         target_modules=lora_cfg["target_modules"])
+
+    if quantized:
+        model = prepare_model_for_kbit_training(
+            model, use_gradient_checkpointing=train_cfg["gradient_checkpointing"])
+        peft_arg = peft_config  # SFTTrainer wraps, as in Phase 2
+    else:
+        # bf16 path (Phase 6b): pre-wrap here so trainable-parameter
+        # dtypes can be normalized to bf16 — FSDP flat-parameter
+        # groups require one dtype per wrapped module, and a stray
+        # fp32 LoRA tensor would break sharding.
+        model = get_peft_model(model, peft_config)
+        for param in model.parameters():
+            if param.requires_grad and param.dtype != torch.bfloat16:
+                param.data = param.data.to(torch.bfloat16)
+        if train_cfg["gradient_checkpointing"]:
+            model.enable_input_require_grads()
+        peft_arg = None
 
     # Pass only the SFTConfig fields the installed TRL actually has —
     # TRL renames fields between releases; the manifest records the
@@ -224,20 +269,35 @@ def run_training(config: dict, args) -> dict:
         packing=False,
         completion_only_loss=True,
     )
+    if train_cfg.get("fsdp"):
+        # Phase 6b: FSDP via the Accelerate plugin; non-reentrant
+        # gradient checkpointing is the FSDP-compatible mode.
+        sft_kwargs["fsdp"] = train_cfg["fsdp"]
+        sft_kwargs["fsdp_config"] = train_cfg.get("fsdp_config") or {}
+        sft_kwargs["gradient_checkpointing_kwargs"] = {
+            "use_reentrant": False}
     known = {f.name for f in dataclasses.fields(SFTConfig)}
     sft_config = SFTConfig(**{k: v for k, v in sft_kwargs.items() if k in known})
 
     trainer = SFTTrainer(
         model=model, args=sft_config,
         train_dataset=train_ds, eval_dataset=dev_ds,
-        peft_config=peft_config, processing_class=tokenizer)
-    trainer.train()
+        peft_config=peft_arg, processing_class=tokenizer)
+    train_output = trainer.train()
     final_dev = trainer.evaluate()
 
+    # Adapter save runs on every rank (FSDP state-dict gathering is
+    # collective); a failure is recorded in the manifest rather than
+    # allowed to destroy the run's measurements.
     adapter_dir = Path(config["output"]["adapter_dir"])
     adapter_dir.mkdir(parents=True, exist_ok=True)
-    trainer.save_model(str(adapter_dir))
-    tokenizer.save_pretrained(str(adapter_dir))
+    adapter_save_error = None
+    try:
+        trainer.save_model(str(adapter_dir))
+        if rank == 0:
+            tokenizer.save_pretrained(str(adapter_dir))
+    except Exception as exc:  # noqa: BLE001 — recorded, not hidden
+        adapter_save_error = f"{type(exc).__name__}: {exc}"
 
     manifest = {
         "run_name": args.run_name,
@@ -264,14 +324,22 @@ def run_training(config: dict, args) -> dict:
         "lora_config": {k: lora_cfg[k] for k in sorted(lora_cfg)},
         "final_dev_metrics": {k: final_dev[k] for k in sorted(final_dev)
                               if isinstance(final_dev[k], (int, float))},
+        "train_output_metrics": {
+            k: train_output.metrics[k] for k in sorted(train_output.metrics)
+            if isinstance(train_output.metrics[k], (int, float))},
+        "world_size": world_size,
+        "max_memory_allocated_gb": round(
+            torch.cuda.max_memory_allocated() / (1024 ** 3), 2),
+        "adapter_save_error": adapter_save_error,
         "wall_clock_s": round(time.time() - started, 1),
     }
-    out_dir = Path(train_cfg["output_dir"])
-    out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / "train_log.json").write_text(json.dumps(
-        {"log_history": trainer.state.log_history}, indent=1) + "\n")
-    (out_dir / "train_manifest.json").write_text(
-        json.dumps(manifest, indent=1, sort_keys=True) + "\n")
+    if rank == 0:
+        out_dir = Path(train_cfg["output_dir"])
+        out_dir.mkdir(parents=True, exist_ok=True)
+        (out_dir / "train_log.json").write_text(json.dumps(
+            {"log_history": trainer.state.log_history}, indent=1) + "\n")
+        (out_dir / "train_manifest.json").write_text(
+            json.dumps(manifest, indent=1, sort_keys=True) + "\n")
     print(f"trained {len(train_pairs)} examples; final dev loss "
           f"{final_dev.get('eval_loss')}; adapter -> {adapter_dir}; "
           f"wall clock {manifest['wall_clock_s']}s")
@@ -288,6 +356,7 @@ def main(argv=None) -> int:
                         help="Cap the train split (smoke runs).")
     parser.add_argument("--epochs", type=float, default=None)
     parser.add_argument("--learning-rate", type=float, default=None)
+    parser.add_argument("--grad-accum", type=int, default=None)
     parser.add_argument("--seed", type=int, default=None)
     parser.add_argument("--output-dir", default=None)
     parser.add_argument("--adapter-dir", default=None)

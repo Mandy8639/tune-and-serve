@@ -1,0 +1,66 @@
+# LoRA SFT config — tune-and-serve Phase 6b (scaling experiment, 2 GPU FSDP)
+# =====================================================================
+# STATUS: Phase 6 — identical to qwen3_8b_scaling_1gpu.yaml (same
+# data, LoRA, lr, seed, effective batch 16, shortened schedule)
+# except: launched under torchrun on 2 GPUs with FSDP full-shard
+# (Accelerate plugin via HF Trainer), and grad accumulation 1
+# (8 per-device x 2 ranks x 1 = effective batch 16, same as the
+# 1-GPU run's 8 x 1 x 2). This measures distributed scaling; it is
+# NOT a quality run and NOT the shipped adapter. See PHASE6_REPORT.md.
+# =====================================================================
+model:
+  base: Qwen/Qwen3-8B            # Apache 2.0, ungated, 8.2B params, 32K ctx
+  revision: b968826d9c46dd6066d109eabc6255188de91218  # pinned: the Phase 1 snapshot
+  load_in_4bit: false            # bf16 base — FSDP cannot shard bnb-quantized weights
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_use_double_quant: true
+  torch_dtype: bfloat16
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  bias: none
+  task_type: CAUSAL_LM
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+data:
+  train_file: dataset/train_v2.jsonl
+  dev_file: dataset/dev_v2.jsonl
+  train_sha256: 3f12a25a635d754401c2a2795268750653a216b1bd33f1fbffbbe12f44b71515
+  dev_sha256: fbf53dfde1bbd681ab3c30d3481deccc62101946a29acc8168bf981edd2d6e31
+  max_length: 1024               # v2 records measure <= ~390 tokens (Phase 6)
+  strip_meta: true               # loader drops the bookkeeping `meta` key
+
+training:
+  output_dir: train/runs/qwen3-8b-scaling-fsdp
+  num_train_epochs: 1
+  per_device_train_batch_size: 8
+  gradient_accumulation_steps: 1 # effective batch 16 across 2 ranks
+  learning_rate: 0.0001
+  lr_scheduler_type: cosine
+  warmup_ratio: 0.03
+  weight_decay: 0.0
+  logging_steps: 10
+  eval_strategy: "no"            # throughput run; final evaluate() still logged
+  eval_steps: 100
+  save_strategy: "no"            # adapter saved explicitly at end of run
+  seed: 42
+  data_seed: 42
+  bf16: true
+  gradient_checkpointing: true
+  report_to: []                  # no external trackers
+  # FSDP via HF Trainer -> Accelerate FullyShardedDataParallelPlugin.
+  # Keys use the accelerate spelling; Trainer strips the fsdp_ prefix.
+  fsdp: "full_shard auto_wrap"
+  fsdp_config:
+    fsdp_use_orig_params: true        # required for PEFT-wrapped modules
+    fsdp_sync_module_states: true
+    fsdp_cpu_ram_efficient_loading: false
+    fsdp_transformer_layer_cls_to_wrap: ["Qwen3DecoderLayer"]
+    fsdp_state_dict_type: "FULL_STATE_DICT"
+
+output:
+  adapter_dir: train/adapters/qwen3-8b-scaling-fsdp
+  publish_hf_hub: pending        # no HF token in the build environment (Dec 5, 2026)
+  license: apache-2.0            # inherited from the base model

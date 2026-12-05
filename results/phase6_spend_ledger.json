@@ -1,0 +1,106 @@
+{
+ "cumulative_estimate_usd": 10.7859,
+ "cumulative_gpu_s": 10300.1,
+ "entries": [
+  {
+   "container_s": 240.0,
+   "estimate_usd": 0.1459,
+   "gpu": "A100-40GB",
+   "gpu_count": 1,
+   "gpu_s": 240.0,
+   "mode": "train",
+   "rate_usd_per_sec": 0.000608,
+   "tag": "p6b-1gpu",
+   "via": "modal_call6.py + pull_results6.py"
+  },
+  {
+   "container_s": 300.0,
+   "estimate_usd": 0.3648,
+   "gpu": "A100-40GB",
+   "gpu_count": 2,
+   "gpu_s": 600.0,
+   "mode": "train",
+   "rate_usd_per_sec": 0.000608,
+   "tag": "p6b-fsdp2",
+   "via": "modal_call6.py + pull_results6.py"
+  },
+  {
+   "container_s": 650.0,
+   "estimate_usd": 0.4856,
+   "gpu": "A100-80GB",
+   "gpu_count": 1,
+   "gpu_s": 650.0,
+   "mode": "train",
+   "rate_usd_per_sec": 0.000747,
+   "tag": "p6a-smoke-a10080",
+   "via": "modal_call6.py + pull_results6.py"
+  },
+  {
+   "container_s": 340.0,
+   "estimate_usd": 0.4053,
+   "gpu": "H100",
+   "gpu_count": 1,
+   "gpu_s": 340.0,
+   "mode": "train",
+   "rate_usd_per_sec": 0.001192,
+   "tag": "p6a-smoke-h100",
+   "via": "modal_call6.py + pull_results6.py"
+  },
+  {
+   "container_s": 371.9,
+   "estimate_usd": 0.2778,
+   "gpu": "A100-80GB",
+   "gpu_count": 1,
+   "gpu_s": 371.9,
+   "mode": "dev-eval",
+   "rate_usd_per_sec": 0.000747,
+   "tag": "p6a-smoke-dev",
+   "via": "modal_call6.py + pull_results6.py"
+  },
+  {
+   "container_s": 6870.2,
+   "estimate_usd": 8.1893,
+   "gpu": "H100",
+   "gpu_count": 1,
+   "gpu_s": 6870.2,
+   "mode": "train",
+   "rate_usd_per_sec": 0.001192,
+   "tag": "p6a-full",
+   "via": "modal_call6.py + pull_results6.py"
+  },
+  {
+   "container_s": 477.7,
+   "estimate_usd": 0.3568,
+   "gpu": "A100-80GB",
+   "gpu_count": 1,
+   "gpu_s": 477.7,
+   "mode": "dev-eval",
+   "rate_usd_per_sec": 0.000747,
+   "tag": "p6a-dev-ep1",
+   "via": "modal_call6.py + pull_results6.py"
+  },
+  {
+   "container_s": 380.1,
+   "estimate_usd": 0.2839,
+   "gpu": "A100-80GB",
+   "gpu_count": 1,
+   "gpu_s": 380.1,
+   "mode": "dev-eval",
+   "rate_usd_per_sec": 0.000747,
+   "tag": "p6a-dev-ep2",
+   "via": "modal_call6.py + pull_results6.py"
+  },
+  {
+   "container_s": 370.2,
+   "estimate_usd": 0.2765,
+   "gpu": "A100-80GB",
+   "gpu_count": 1,
+   "gpu_s": 370.2,
+   "mode": "frozen-eval",
+   "rate_usd_per_sec": 0.000747,
+   "tag": "p6a-frozen",
+   "via": "modal_call6.py + pull_results6.py"
+  }
+ ],
+ "note": "Phase 6 spend ledger. GPU-seconds = in-container function seconds x GPU count, measured per Modal invocation; USD figures are ESTIMATES (GPU-seconds x Modal's published per-second rate for the GPU used, modal.com/pricing verified 2026-12-02) \u2014 not billing exports. CPU-side artifact downloads are not GPU time and are excluded."
+}

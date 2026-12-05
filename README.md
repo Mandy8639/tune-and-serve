@@ -1,7 +1,8 @@
 # Tune & Serve — a measured open-weights fine-tune and vLLM serving loop
 
-**Status: Phases 0–4 complete; Phase 5 (dataset v2) complete —
-see `PHASE5_REPORT.md`.** Contract + dataset, base
+**Status: Phases 0–4 complete; Phase 5 (dataset v2) complete;
+Phase 6 (scaled training: 32B QLoRA + FSDP measurement) complete —
+see `PHASE6_REPORT.md`.** Contract + dataset, base
 served and scored, QLoRA fine-tune trained and scored base-vs-tuned,
 benchmark matrix executed, and the cost analysis + static dashboard
 (Phase 4) shipped in `docs/`. Every claim below points at the
@@ -37,6 +38,10 @@ BENCHMARK  TTFT/TPOT/throughput, base vs LoRA-served tuned       ← Phase 3 ✅
         │
         ▼
 COST ANALYSIS + static dashboard from the frozen result JSON   ← Phase 4 ✅
+        │
+        ▼
+SCALE-UP  dataset v2 (15K, six classes) → Qwen3-32B QLoRA     ← Phases 5–6 ✅
+          + a measured 1-vs-2-GPU FSDP scaling comparison
 ```
 
 The fine-tuning task is **grounded answering with exact citation
@@ -82,7 +87,10 @@ table is the plan's map with each row's current status.
 |---|---|---|
 | The inherited scorer + contract are intact here | `eval/report.py` bit-for-bit reproduction vs `results/published_swapproof_scorecard.json` | ✅ Phase 0 |
 | The SFT dataset is disjoint from the frozen eval | `dataset/leak_scan.py` over train+dev: 0 / 0 / 0 | ✅ Phase 0 |
-| SFT dataset v2 (15,000 examples, all six classes incl. tool_call) exists and is disjoint from the frozen eval | `dataset/build_corpus_v2.py` + `dataset/build_dataset_v2.py`; `dataset/leak_scan_v2.py` over train+dev v2: 0 hits on all five checks (forbidden terms, exact duplicates, question 8-grams, content 8-grams, substring) | ✅ Phase 5 — dataset only; **no model trained on v2 yet, no performance claim** (`PHASE5_REPORT.md`) |
+| SFT dataset v2 (15,000 examples, all six classes incl. tool_call) exists and is disjoint from the frozen eval | `dataset/build_corpus_v2.py` + `dataset/build_dataset_v2.py`; `dataset/leak_scan_v2.py` over train+dev v2: 0 hits on all five checks (forbidden terms, exact duplicates, question 8-grams, content 8-grams, substring) | ✅ Phase 5 — dataset built (`PHASE5_REPORT.md`); **models trained on v2 in Phase 6** (rows below) |
+| "Fine-tuned Qwen3-32B with QLoRA on dataset v2" | `train/configs/qwen3_32b_qlora.yaml` + run manifest + published adapter | ✅ Phase 6 — full run: 14,191 examples, 2 epochs on one H100, epoch-2 checkpoint selected on dev v2 only (dev loss 0.0122; dev tool-call verdict accuracy 0.790, n=124); adapter in release `phase6-adapter-v1` + `train/published/qwen3-32b-qlora-v1/` (`PHASE6_REPORT.md`) |
+| "32B tuning improved the frozen-contract metrics, incl. tool-call verdicts" | Frozen 240 base-vs-tuned 32B scorecard, deterministic scorer, graded once | ✅ Phase 6 — correctness 0.621→0.727, source support 0.671→0.735, **tool_call verdicts 0.000→0.694**, abstention F1 0.720→0.900, stale-conflict 0.208→0.750, leaks 0→0; **regression: multi_doc source support 0.906→0.896 (multi_doc correctness unchanged 0.813→0.813 — the Phase 2 regression does not recur)** (`results/base_vs_tuned_32b_scorecard.json`; four-model table in `results/scaling_comparison.json`) |
+| "Measured distributed (FSDP) scaling, 1 vs 2 GPUs" | Identical shortened schedule (1,600 v2 examples, 100 steps) on 1 vs 2×A100-40GB, run manifests | ✅ Phase 6 — **negative scaling at this workload**: 8.98 vs 7.78 samples/s (2-GPU efficiency 43.3% of ideal), per-device memory 17.0→12.3 GB, dev losses match (1.176/1.183). Reported as measured; the 6b adapters are labelled scaling experiments, not shipped (`PHASE6_REPORT.md`) |
 | "Fine-tuned Qwen3-8B with QLoRA (PyTorch/PEFT/TRL)" | `train/` configs + logs + published adapter | ✅ Phase 2 — full run: 1,593 examples, 3 epochs, dev loss 1.57e-05; adapter in release `phase2-adapter-v1` + `train/published/` (`PHASE2_REPORT.md`) |
 | "Tuning improved citation discipline / abstention by X" | Frozen 240 base-vs-tuned scorecard, deterministic scorer | ✅ Phase 2 — correctness 0.598→0.712, source support 0.617→0.742, stale-conflict 0.250→0.875, abstention F1 0.686→0.735, leaks 0→0; **regressions: multi_doc correctness 0.771→0.729, source support 0.865→0.854; tool_call verdicts unchanged 0.000 (no tool-call training data)** (`results/base_vs_tuned_scorecard.json`) |
 | "Served base and tuned models with vLLM" | `serve/` configs + eval/benchmark raw logs against the live endpoint | ✅ Both halves — Phase 1: base served + evaluated (`results/phase1_run_manifest.json`). Phase 2: base + adapter served side by side in one vLLM server, tuned model evaluated on the full frozen 240 (`results/phase2_frozen_eval_full-v1.json`) |
@@ -94,17 +102,21 @@ table is the plan's map with each row's current status.
 
 - **Model:** `Qwen/Qwen3-8B` (instruct), Apache 2.0, ungated — chosen
   over Llama 3.x deliberately (no Community License surface).
+  Phase 6 adds `Qwen/Qwen3-32B` (same family/license) for the
+  scaled run.
 - **Training:** PyTorch + Transformers + PEFT (QLoRA, 4-bit NF4) +
   TRL `SFTTrainer`.
 - **Serving:** vLLM **0.34.0** (pinned), OpenAI-compatible API,
   `--enable-lora`, structured outputs via `structured_outputs`.
 - **Hardware:** rented GPU only. Neither the author's Macs (Apple
   Silicon — vLLM does not run natively on it) nor the dev VM has a
-  CUDA GPU. Everything so far ran on a Modal L4 (serving *and*
-  training — measured GPU-seconds justified it over a 40 GB card,
-  see `PHASE2_REPORT.md`); the whole build's final spend is
-  **≈ $1.67 estimated** (Phase 4 added $0 — local compute only)
-  against the owner's rule that the whole build finish within the
+  CUDA GPU. Phases 1–3 ran on a Modal L4 (serving *and* training —
+  measured GPU-seconds justified it over a 40 GB card,
+  see `PHASE2_REPORT.md`); Phase 6 ran on Modal A100-40GB /
+  A100-80GB / H100, with the H100 chosen from measured smoke rates
+  ($0.000454 vs $0.000524 per example-pass). The whole build's
+  spend so far is **≈ $12.46 estimated** (Phase 6: ≈ $10.79)
+  against the owner's rule that the build finish within the
   $30 free Modal credits.
 
 ## Honesty section — what this project is and is not
@@ -116,8 +128,11 @@ table is the plan's map with each row's current status.
 - **Not production serving experience.** No real users, no SLA, no
   on-call. Nothing here should be read as an employment claim; it is
   project-level, hands-on evidence.
-- **Not large-scale training.** Single-GPU QLoRA SFT on ~1.7K examples
-  teaches the training workflow, not distributed training or RLHF.
+- **Not large-scale training.** Single-GPU QLoRA SFT (8B on ~1.7K
+  examples in Phase 2; 32B on 14.2K in Phase 6) teaches the
+  training workflow. The one distributed measurement (Phase 6b,
+  2-GPU FSDP) came out *negative* at this workload and is reported
+  as such; nothing here is RLHF or multi-node training.
 - **The eval is self-authored.** The corpus is synthetic and the
   contract is the author's own — a real measurement, disclosed as such,
   same as the predecessor repos.
@@ -155,7 +170,8 @@ tests/     local tests, no GPU required (count in PHASE4_REPORT.md)
 | 3 | Modal | L4 | ~59.1 GPU-min (3,547.0 s: measured matrix run 2,617.0 s + ~930 s unmeasured estimate for two killed attempts and a diagnostic probe — ledger in `results/phase3_spend_ledger.json`) | ~$0.73 (estimate) |
 | 4 | local | — | — | $0 |
 | 5 | local | — | — | $0 (dataset v2 build + leak scan, fully programmatic) |
-| **Total** | | | **~134.7 GPU-min (8,082.1 s)** | **~$1.67 (estimate; ≈ $1.76 at the Phase 1 worst case)** |
+| 6 | Modal | A100-40GB / A100-80GB / H100 | ~171.7 GPU-min (10,300.1 s: 6b scaling pair, two 32B smokes, full 32B train 6,870.2 s, three dev-evals, frozen eval — per-run ledger in `results/phase6_spend_ledger.json`) | ~$10.79 (estimate) |
+| **Total** | | | **~306.4 GPU-min (18,382.2 s)** | **~$12.46 (estimate; ≈ $12.55 at the Phase 1 worst case)** |
 
 (GPU phases append rows as they run. Spend figures are estimates from
 GPU-seconds × the provider's published per-second rate — see

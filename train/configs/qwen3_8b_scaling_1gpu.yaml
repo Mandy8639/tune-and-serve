@@ -1,0 +1,61 @@
+# LoRA SFT config — tune-and-serve Phase 6b (scaling experiment, 1 GPU)
+# =====================================================================
+# STATUS: Phase 6 — the Phase 2 recipe (LoRA r16, lr 1e-4, SFTTrainer,
+# effective batch 16) on dataset v2, shortened schedule (driver caps
+# the train split; this is a distributed-scaling measurement, NOT a
+# quality run and NOT the shipped adapter).
+#
+# The base loads in bf16, NOT 4-bit NF4: the paired run
+# (qwen3_8b_scaling_fsdp.yaml) shards the base with FSDP, and FSDP
+# cannot shard bitsandbytes-quantized weights. Both 6b runs use this
+# identical bf16 setup so the 1-vs-2-GPU comparison is apples-to-
+# apples; only the world size (and grad accumulation, to hold the
+# effective batch at 16) differs. See PHASE6_REPORT.md.
+# =====================================================================
+model:
+  base: Qwen/Qwen3-8B            # Apache 2.0, ungated, 8.2B params, 32K ctx
+  revision: b968826d9c46dd6066d109eabc6255188de91218  # pinned: the Phase 1 snapshot
+  load_in_4bit: false            # bf16 base — see header (FSDP pairing)
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_use_double_quant: true
+  torch_dtype: bfloat16
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  bias: none
+  task_type: CAUSAL_LM
+  target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+
+data:
+  train_file: dataset/train_v2.jsonl
+  dev_file: dataset/dev_v2.jsonl
+  train_sha256: 3f12a25a635d754401c2a2795268750653a216b1bd33f1fbffbbe12f44b71515
+  dev_sha256: fbf53dfde1bbd681ab3c30d3481deccc62101946a29acc8168bf981edd2d6e31
+  max_length: 1024               # v2 records measure <= ~390 tokens (Phase 6)
+  strip_meta: true               # loader drops the bookkeeping `meta` key
+
+training:
+  output_dir: train/runs/qwen3-8b-scaling-1gpu
+  num_train_epochs: 1
+  per_device_train_batch_size: 8
+  gradient_accumulation_steps: 2 # effective batch 16 on 1 GPU
+  learning_rate: 0.0001
+  lr_scheduler_type: cosine
+  warmup_ratio: 0.03
+  weight_decay: 0.0
+  logging_steps: 10
+  eval_strategy: "no"            # throughput run; final evaluate() still logged
+  eval_steps: 100
+  save_strategy: "no"            # adapter saved explicitly at end of run
+  seed: 42
+  data_seed: 42
+  bf16: true
+  gradient_checkpointing: true
+  report_to: []                  # no external trackers
+
+output:
+  adapter_dir: train/adapters/qwen3-8b-scaling-1gpu
+  publish_hf_hub: pending        # no HF token in the build environment (Dec 5, 2026)
+  license: apache-2.0            # inherited from the base model
