@@ -330,9 +330,11 @@
     were discarded and re-run (PHASE7_REPORT §8).</li>
     <li><strong>Known gaps:</strong> the 8B tune still has no tool_call verdicts (v1 data — §1); the
     32B tune's multi_doc source-support regression stands as measured (§3); factual remains the
-    weakest class at both sizes. The adapters are published as GitHub releases, <em>not</em> yet on
-    Hugging Face Hub — publishing there waits on the owner's own HF account and write token, which
-    do not exist yet; no account or token was created on his behalf.</li>
+    weakest class at both sizes. The adapters and the v2 dataset are published on
+    Hugging Face Hub (Phase 8b, also available as GitHub releases):
+    <a href="https://huggingface.co/Mandy8639/qwen3-8b-qlora-v1">qwen3-8b-qlora-v1</a>,
+    <a href="https://huggingface.co/Mandy8639/qwen3-32b-qlora-v1">qwen3-32b-qlora-v1</a>,
+    <a href="https://huggingface.co/datasets/Mandy8639/tune-and-serve-sft-v2">tune-and-serve-sft-v2</a>.</li>
     <li><strong>Not production:</strong> no real users, no SLA, no on-call. Industry method at
     portfolio scale.</li>
   </ul>
