@@ -7,6 +7,12 @@ benchmark matrix executed, and the cost analysis + static dashboard
 artifact that proves it; configurations that never ran are marked
 NOT RUN and claimed nowhere.
 
+**Dashboard (static snapshot, verified live 2026-12-05):**
+https://mandy8639.github.io/tune-and-serve/ — renders the frozen
+scorecard, benchmark matrix and cost analysis below from data
+bundled at build time. It is **not** a live endpoint demo; the
+vLLM server existed only inside the recorded runs.
+
 One coherent industry-shaped loop, built to close two specific gaps
 with measured, reproducible, project-level evidence:
 
