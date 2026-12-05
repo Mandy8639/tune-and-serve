@@ -67,16 +67,23 @@ train_image = (
                  "bitsandbytes", "datasets", "pyyaml",
                  "huggingface-hub~=0.36.0")
     .add_local_dir(str(ROOT / "dataset"), "/repo/dataset")
-    .add_local_dir(str(ROOT / "train"), "/repo/train")
+    # ignore run outputs/adapters (~334 MB of weights by Phase 2's
+    # second run): uploading them with every image build blew the
+    # client proxy's ~366 s budget and they are never inputs.
+    .add_local_dir(str(ROOT / "train"), "/repo/train",
+                   ignore=["runs", "runs/**", "adapters", "adapters/**",
+                           "__pycache__", "__pycache__/**"])
 )
 
 eval_image = (
     modal.Image.debian_slim(python_version="3.12")
     .pip_install("vllm==0.34.0", "pyyaml~=6.0")
     .add_local_dir(str(ROOT / "data"), "/repo/data")
-    .add_local_dir(str(ROOT / "eval"), "/repo/eval")
+    .add_local_dir(str(ROOT / "eval"), "/repo/eval",
+                   ignore=["__pycache__", "__pycache__/**"])
     .add_local_dir(str(ROOT / "dataset"), "/repo/dataset")
-    .add_local_dir(str(ROOT / "serve"), "/repo/serve")
+    .add_local_dir(str(ROOT / "serve"), "/repo/serve",
+                   ignore=["__pycache__", "__pycache__/**"])
 )
 
 app = modal.App(APP_NAME)
@@ -130,14 +137,22 @@ def train(tag: str, max_examples: int = 0, epochs: float = 0.0,
             cmd += ["--epochs", str(epochs)]
         if learning_rate:
             cmd += ["--learning-rate", str(learning_rate)]
-        proc = subprocess.run(cmd, capture_output=True, text=True,
-                              cwd="/repo")
-        (out / "train_stdout.log").write_text(
-            proc.stdout[-20000:] + "\n--- STDERR ---\n" + proc.stderr[-8000:])
+        log_handle = open(out / "train_stdout.log", "w")
+        proc = subprocess.Popen(cmd, stdout=log_handle,
+                                stderr=subprocess.STDOUT, text=True,
+                                cwd="/repo")
+        last_print = time.time()
+        while proc.poll() is None:
+            if time.time() - last_print > 60:
+                print(f"…training {tag} still running "
+                      f"({time.time() - t0:.0f}s)", flush=True)
+                last_print = time.time()
+            time.sleep(10)
+        log_handle.flush()
+        stdout_tail = (out / "train_stdout.log").read_text()[-28000:]
         if proc.returncode != 0:
             raise RuntimeError(
-                f"training exited {proc.returncode}:\n{proc.stdout[-3000:]}\n"
-                f"{proc.stderr[-3000:]}")
+                f"training exited {proc.returncode}:\n{stdout_tail[-3000:]}")
         manifest_path = run_dir / "train_manifest.json"
         manifest = json.loads(manifest_path.read_text())
         manifest["gpu_function_s"] = round(time.time() - t0, 1)
@@ -184,6 +199,8 @@ def _start_server(cmd: list[str]):
     proc = subprocess.Popen(cmd, stdout=log_file, stderr=subprocess.STDOUT,
                             env=env, preexec_fn=os.setsid)
     deadline = time.time() + 900
+    started = time.time()
+    last_print = 0.0
     while True:
         if proc.poll() is not None:
             log_file.flush()
@@ -197,6 +214,10 @@ def _start_server(cmd: list[str]):
         except Exception:
             if time.time() > deadline:
                 raise RuntimeError("vLLM did not become healthy in 900s")
+            if time.time() - last_print > 30:
+                print(f"…waiting for vLLM health "
+                      f"({time.time() - started:.0f}s)", flush=True)
+                last_print = time.time()
             time.sleep(5)
 
 
@@ -269,8 +290,18 @@ def dev_eval(tag: str) -> str:
                 except Exception:
                     return None
 
+            from concurrent.futures import as_completed
+            completions = [None] * len(records)
             with ThreadPoolExecutor(max_workers=8) as pool:
-                completions = list(pool.map(one, records))
+                futures = {pool.submit(one, r): i
+                           for i, r in enumerate(records)}
+                done = 0
+                for fut in as_completed(futures):
+                    completions[futures[fut]] = fut.result()
+                    done += 1
+                    if done % 25 == 0:
+                        print(f"…dev generation {done}/{len(records)}",
+                              flush=True)
             metrics = dev_metrics.summarize_dev(records, completions)
         finally:
             server_log_tail = _stop_server(proc, log_path)
@@ -396,16 +427,43 @@ def _ledger_append(entry: dict):
     return ledger
 
 
+def _call(fn, *args) -> str:
+    """Spawn a GPU function and poll for its result in short calls.
+
+    A single blocking .remote() through this VM's outbound proxy
+    died twice at ~366 s with ProxyTimeoutError (the local exception
+    then stopped the ephemeral app, killing the function mid-run —
+    see PHASE2_REPORT.md). Polling with 50 s gets keeps every
+    connection short; a transient proxy error just costs one poll
+    cycle. The functions themselves never raise (they return "ok" /
+    "error" and capture tracebacks to the volume), so a non-timeout
+    error from get() means the container died — surfaced via the
+    missing-artifact path in main().
+    """
+    call = fn.spawn(*args)
+    deadline = time.time() + 3300
+    while True:
+        try:
+            return call.get(timeout=50)
+        except Exception as exc:
+            name = type(exc).__name__
+            if ("Timeout" in name or "Proxy" in name) \
+                    and time.time() < deadline:
+                time.sleep(5)
+                continue
+            raise
+
+
 @app.local_entrypoint()
 def main(mode: str, tag: str, max_examples: int = 0, epochs: float = 0.0,
          learning_rate: float = 0.0):
     wall_start = time.time()
     if mode == "train":
-        status = train.remote(tag, max_examples, epochs, learning_rate)
+        status = _call(train, tag, max_examples, epochs, learning_rate)
     elif mode == "dev-eval":
-        status = dev_eval.remote(tag)
+        status = _call(dev_eval, tag)
     elif mode == "frozen-eval":
-        status = frozen_eval.remote(tag)
+        status = _call(frozen_eval, tag)
     else:
         raise SystemExit(f"unknown mode {mode!r}")
     if status != "ok":

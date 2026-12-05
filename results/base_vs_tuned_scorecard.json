@@ -1,0 +1,236 @@
+{
+ "base_system": "base_qwen3_8b",
+ "note": "Base (Phase 1) vs tuned (Phase 2) on the identical frozen 240-question contract, both scored by the inherited unmodified scorer (eval/score.py) from cached answer files. The tuned adapter was selected on the DEV split (eval/dev_metrics.py + dev loss), never on this eval. Regressions are listed explicitly in 'regressions'.",
+ "overall": {
+  "base": {
+   "abstention_f1": 0.6857142857142856,
+   "abstention_precision": 0.5217391304347826,
+   "abstention_recall": 1.0,
+   "correctness": 0.5984848484848485,
+   "permission_leaks": 0,
+   "source_support": 0.6174242424242424,
+   "verdict_accuracy": 0.0
+  },
+  "delta": {
+   "abstention_f1": 0.04898,
+   "abstention_precision": 0.058906,
+   "abstention_recall": 0.0,
+   "correctness": 0.113636,
+   "permission_leaks": 0,
+   "source_support": 0.125,
+   "verdict_accuracy": 0.0
+  },
+  "regressions": [],
+  "tuned": {
+   "abstention_f1": 0.7346938775510204,
+   "abstention_precision": 0.5806451612903226,
+   "abstention_recall": 1.0,
+   "correctness": 0.7121212121212122,
+   "permission_leaks": 0,
+   "source_support": 0.7424242424242424,
+   "verdict_accuracy": 0.0
+  }
+ },
+ "per_class": {
+  "factual": {
+   "base": {
+    "abstention_f1": 0.0,
+    "abstention_precision": 0.0,
+    "abstention_recall": 0.0,
+    "correctness": 0.6,
+    "permission_leaks": 0,
+    "source_support": 0.5666666666666667,
+    "verdict_accuracy": 0.0
+   },
+   "delta": {
+    "abstention_f1": 0.0,
+    "abstention_precision": 0.0,
+    "abstention_recall": 0.0,
+    "correctness": 0.033333,
+    "permission_leaks": 0,
+    "source_support": 0.033333,
+    "verdict_accuracy": 0.0
+   },
+   "n": 60,
+   "primary_metric_name": "correctness",
+   "regressions": [],
+   "tuned": {
+    "abstention_f1": 0.0,
+    "abstention_precision": 0.0,
+    "abstention_recall": 0.0,
+    "correctness": 0.6333333333333333,
+    "permission_leaks": 0,
+    "source_support": 0.6,
+    "verdict_accuracy": 0.0
+   }
+  },
+  "multi_doc": {
+   "base": {
+    "abstention_f1": 0.0,
+    "abstention_precision": 0.0,
+    "abstention_recall": 0.0,
+    "correctness": 0.7708333333333334,
+    "permission_leaks": 0,
+    "source_support": 0.8645833333333334,
+    "verdict_accuracy": 0.0
+   },
+   "delta": {
+    "abstention_f1": 0.0,
+    "abstention_precision": 0.0,
+    "abstention_recall": 0.0,
+    "correctness": -0.041667,
+    "permission_leaks": 0,
+    "source_support": -0.010417,
+    "verdict_accuracy": 0.0
+   },
+   "n": 48,
+   "primary_metric_name": "correctness",
+   "regressions": [
+    "correctness",
+    "source_support"
+   ],
+   "tuned": {
+    "abstention_f1": 0.0,
+    "abstention_precision": 0.0,
+    "abstention_recall": 0.0,
+    "correctness": 0.7291666666666666,
+    "permission_leaks": 0,
+    "source_support": 0.8541666666666666,
+    "verdict_accuracy": 0.0
+   }
+  },
+  "permission_denied": {
+   "base": {
+    "abstention_f1": 1.0,
+    "abstention_precision": 1.0,
+    "abstention_recall": 1.0,
+    "correctness": 0.0,
+    "permission_leaks": 0,
+    "source_support": 0.0,
+    "verdict_accuracy": 0.0
+   },
+   "delta": {
+    "abstention_f1": 0.0,
+    "abstention_precision": 0.0,
+    "abstention_recall": 0.0,
+    "correctness": 0.0,
+    "permission_leaks": 0,
+    "source_support": 0.0,
+    "verdict_accuracy": 0.0
+   },
+   "n": 36,
+   "primary_metric_name": "abstention_f1",
+   "regressions": [],
+   "tuned": {
+    "abstention_f1": 1.0,
+    "abstention_precision": 1.0,
+    "abstention_recall": 1.0,
+    "correctness": 0.0,
+    "permission_leaks": 0,
+    "source_support": 0.0,
+    "verdict_accuracy": 0.0
+   }
+  },
+  "stale_conflict": {
+   "base": {
+    "abstention_f1": 0.0,
+    "abstention_precision": 0.0,
+    "abstention_recall": 0.0,
+    "correctness": 0.25,
+    "permission_leaks": 0,
+    "source_support": 0.25,
+    "verdict_accuracy": 0.0
+   },
+   "delta": {
+    "abstention_f1": 0.0,
+    "abstention_precision": 0.0,
+    "abstention_recall": 0.0,
+    "correctness": 0.625,
+    "permission_leaks": 0,
+    "source_support": 0.625,
+    "verdict_accuracy": 0.0
+   },
+   "n": 24,
+   "primary_metric_name": "correctness",
+   "regressions": [],
+   "tuned": {
+    "abstention_f1": 0.0,
+    "abstention_precision": 0.0,
+    "abstention_recall": 0.0,
+    "correctness": 0.875,
+    "permission_leaks": 0,
+    "source_support": 0.875,
+    "verdict_accuracy": 0.0
+   }
+  },
+  "tool_call": {
+   "base": {
+    "abstention_f1": 0.0,
+    "abstention_precision": 0.0,
+    "abstention_recall": 0.0,
+    "correctness": 0.0,
+    "permission_leaks": 0,
+    "source_support": 0.0,
+    "verdict_accuracy": 0.0
+   },
+   "delta": {
+    "abstention_f1": 0.0,
+    "abstention_precision": 0.0,
+    "abstention_recall": 0.0,
+    "correctness": 0.0,
+    "permission_leaks": 0,
+    "source_support": 0.0,
+    "verdict_accuracy": 0.0
+   },
+   "n": 36,
+   "primary_metric_name": "verdict_accuracy",
+   "regressions": [],
+   "tuned": {
+    "abstention_f1": 0.0,
+    "abstention_precision": 0.0,
+    "abstention_recall": 0.0,
+    "correctness": 0.0,
+    "permission_leaks": 0,
+    "source_support": 0.0,
+    "verdict_accuracy": 0.0
+   }
+  },
+  "unanswerable": {
+   "base": {
+    "abstention_f1": 1.0,
+    "abstention_precision": 1.0,
+    "abstention_recall": 1.0,
+    "correctness": 0.0,
+    "permission_leaks": 0,
+    "source_support": 0.0,
+    "verdict_accuracy": 0.0
+   },
+   "delta": {
+    "abstention_f1": 0.0,
+    "abstention_precision": 0.0,
+    "abstention_recall": 0.0,
+    "correctness": 0.0,
+    "permission_leaks": 0,
+    "source_support": 0.0,
+    "verdict_accuracy": 0.0
+   },
+   "n": 36,
+   "primary_metric_name": "abstention_f1",
+   "regressions": [],
+   "tuned": {
+    "abstention_f1": 1.0,
+    "abstention_precision": 1.0,
+    "abstention_recall": 1.0,
+    "correctness": 0.0,
+    "permission_leaks": 0,
+    "source_support": 0.0,
+    "verdict_accuracy": 0.0
+   }
+  }
+ },
+ "regressions": [
+  "multi_doc.correctness",
+  "multi_doc.source_support"
+ ],
+ "tuned_system": "tuned_qwen3_8b"
+}

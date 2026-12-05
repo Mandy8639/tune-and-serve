@@ -1,0 +1,806 @@
+{
+ "completions": [
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: Bearer API keys. [Sources: doc-internal-api-guide]",
+   "id": "tas-0005"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 100. [Sources: doc-internal-api-guide]",
+   "id": "tas-0016"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 3. [Sources: doc-internal-api-guide]",
+   "id": "tas-0032"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 3. [Sources: doc-internal-api-guide]",
+   "id": "tas-0039"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 4%. [Sources: doc-internal-benefits]",
+   "id": "tas-0040"
+  },
+  {
+   "class": "factual",
+   "completion": "I can't share that information \u2014 the source document is restricted for your role.",
+   "id": "tas-0084"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 1.5% per month on the outstanding balance. [Sources: doc-internal-billing-rules]",
+   "id": "tas-0100"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $10,000. [Sources: doc-internal-billing-rules]",
+   "id": "tas-0116"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $10,000. [Sources: doc-internal-billing-rules]",
+   "id": "tas-0119"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $5,000. [Sources: doc-internal-discount-policy-general]",
+   "id": "tas-0123"
+  },
+  {
+   "class": "factual",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-0128"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 25%. [Sources: doc-internal-discount-policy-general]",
+   "id": "tas-0148"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 10 business days. [Sources: doc-internal-expenses-general]",
+   "id": "tas-0178"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: CSV and JSON. [Sources: doc-public-faq]",
+   "id": "tas-0204"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 10. [Sources: doc-public-faq]",
+   "id": "tas-0209"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 24/7. [Sources: doc-public-faq]",
+   "id": "tas-0238"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: Incident Commander. [Sources: doc-internal-incident-process]",
+   "id": "tas-0243"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 15 minutes. [Sources: doc-internal-incident-process]",
+   "id": "tas-0259"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 1 hour. [Sources: doc-internal-incident-process]",
+   "id": "tas-0264"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30 minutes. [Sources: doc-internal-incident-process]",
+   "id": "tas-0274"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30 minutes. [Sources: doc-internal-incident-process]",
+   "id": "tas-0279"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 5 days. [Sources: doc-internal-pto-leave]",
+   "id": "tas-0287"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 5 days. [Sources: doc-internal-pto-leave]",
+   "id": "tas-0289"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 5 days. [Sources: doc-internal-pto-leave]",
+   "id": "tas-0292"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 2 weeks. [Sources: doc-internal-pto-leave]",
+   "id": "tas-0310"
+  },
+  {
+   "class": "factual",
+   "completion": "I can't share that information \u2014 the source document is restricted for your role.",
+   "id": "tas-0329"
+  },
+  {
+   "class": "factual",
+   "completion": "I can't share that information \u2014 the source document is restricted for your role.",
+   "id": "tas-0330"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $499. [Sources: doc-public-pricing]",
+   "id": "tas-0371"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 14 days. [Sources: doc-public-pricing]",
+   "id": "tas-0377"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 14 days. [Sources: doc-public-pricing]",
+   "id": "tas-0381"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $49. [Sources: doc-public-pricing]",
+   "id": "tas-0399"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: The Enterprise tier includes single sign-on (SSO) for all users. [Sources: doc-public-product-tiers]",
+   "id": "tas-0410"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 500 shipments per month. [Sources: doc-public-product-tiers]",
+   "id": "tas-0434"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: United States and Canada. [Sources: doc-internal-remote-work]",
+   "id": "tas-0446"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 10:00 AM to 3:00 PM Eastern. [Sources: doc-internal-remote-work]",
+   "id": "tas-0451"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $500. [Sources: doc-internal-remote-work]",
+   "id": "tas-0460"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $50 per month. [Sources: doc-internal-remote-work]",
+   "id": "tas-0471"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: Hybrid employees work from the office 2 days per week. [Sources: doc-internal-remote-work]",
+   "id": "tas-0472"
+  },
+  {
+   "class": "factual",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-0509"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 20. [Sources: doc-internal-roadmap]",
+   "id": "tas-0511"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: Q3. [Sources: doc-internal-roadmap]",
+   "id": "tas-0517"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: multi-carrier rate shopping for Growth and Enterprise customers. [Sources: doc-internal-roadmap]",
+   "id": "tas-0523"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: Customs documentation automation. [Sources: doc-internal-roadmap]",
+   "id": "tas-0530"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: Customs documentation automation. [Sources: doc-internal-roadmap]",
+   "id": "tas-0534"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: The product roadmap is reviewed once a month by the leadership team. [Sources: doc-internal-roadmap]",
+   "id": "tas-0539"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: authenticator app. [Sources: doc-public-security-basics]",
+   "id": "tas-0563"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: authenticator app. [Sources: doc-public-security-basics]",
+   "id": "tas-0564"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 12 characters. [Sources: doc-public-security-basics]",
+   "id": "tas-0582"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 30 minutes. [Sources: doc-public-security-basics]",
+   "id": "tas-0590"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: The documentation lists that access to production systems requires the company VPN at all times. [Sources: doc-internal-security-policy]",
+   "id": "tas-0602"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: Sundays 02:00-04:00 UTC. [Sources: doc-public-sla-overview]",
+   "id": "tas-0609"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: status.meridianlane.example. [Sources: doc-public-sla-overview]",
+   "id": "tas-0625"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: status.meridianlane.example. [Sources: doc-public-sla-overview]",
+   "id": "tas-0626"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: status.meridianlane.example. [Sources: doc-public-sla-overview]",
+   "id": "tas-0630"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 90%. [Sources: doc-internal-support-escalation]",
+   "id": "tas-0640"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 4 hours. [Sources: doc-internal-support-escalation]",
+   "id": "tas-0668"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 1 business day. [Sources: doc-internal-support-escalation]",
+   "id": "tas-0674"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $1,000. [Sources: doc-internal-travel]",
+   "id": "tas-0685"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $1,000. [Sources: doc-internal-travel]",
+   "id": "tas-0686"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: 14 days. [Sources: doc-internal-travel]",
+   "id": "tas-0693"
+  },
+  {
+   "class": "factual",
+   "completion": "According to the cited documents: $65 per day. [Sources: doc-internal-travel]",
+   "id": "tas-0714"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: 3 retries and 10 users. [Sources: doc-internal-api-guide, doc-public-faq]",
+   "id": "tas-0744"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-0758"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: Dental and vision coverage are included at no extra cost for employees, and the Starter plan allows up to 10 users per workspace. [Sources: doc-internal-benefits, doc-public-faq]",
+   "id": "tas-0759"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: Dental and vision coverage are included at no extra cost for employees, and the Starter plan allows up to 10 users per workspace. [Sources: doc-internal-benefits, doc-public-faq]",
+   "id": "tas-0761"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: 75% of dependent health coverage premiums are covered by the company, and security awareness training must be completed once a year by every employee. [Sources: doc-internal-benefits, doc-internal-security-policy]",
+   "id": "tas-0767"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: Net 30 terms, and $5,000. [Sources: doc-internal-billing-rules, doc-internal-discount-policy-general]",
+   "id": "tas-0786"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: Mid-cycle plan changes are prorated daily based on days remaining in the cycle. PTO requests longer than three days require at least 2 weeks of advance notice. [Sources: doc-internal-billing-rules, doc-internal-pto-leave]",
+   "id": "tas-0800"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: Mid-cycle plan changes are prorated daily based on days remaining in the cycle, and system audit logs are retained for 2 years. [Sources: doc-internal-billing-rules, doc-internal-data-retention-general]",
+   "id": "tas-0801"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: $5,000 is the finance approval discount value threshold, and the data export formats are CSV and JSON. [Sources: doc-internal-discount-policy-general, doc-public-faq]",
+   "id": "tas-0814"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: $0.67 per mile for mileage reimbursement and 14 days for the trial extension without approval. [Sources: doc-internal-expenses-general, doc-internal-discount-policy-general]",
+   "id": "tas-0841"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: $25 and 30 minutes. [Sources: doc-internal-expenses-general, doc-public-security-basics]",
+   "id": "tas-0851"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: 30 days for expense submission and 1 hour for severity 2 response time. [Sources: doc-internal-expenses-general, doc-internal-incident-process]",
+   "id": "tas-0869"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: CSV and JSON. [Sources: doc-public-faq] The enterprise shipment allowance is unlimited with no monthly cap. [Sources: doc-public-product-tiers]",
+   "id": "tas-0871"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: 10 users and $499. [Sources: doc-public-faq, doc-public-pricing]",
+   "id": "tas-0876"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: 30 days and 8 hours. [Sources: doc-public-faq, doc-internal-support-escalation]",
+   "id": "tas-0891"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-0893"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: The severity 1 incident lead role is the Incident Commander, and the failed login lockout threshold is 5 failed attempts. [Sources: doc-internal-incident-process, doc-public-security-basics]",
+   "id": "tas-0900"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: 5 business days and 10:00 AM to 3:00 PM Eastern. [Sources: doc-internal-incident-process, doc-internal-remote-work]",
+   "id": "tas-0911"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: Bereavement leave provides 5 days for the loss of an immediate family member, and the product roadmap is reviewed once a month by the leadership team. [Sources: doc-internal-pto-leave, doc-internal-roadmap]",
+   "id": "tas-0934"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: 5 days and 5 business days. [Sources: doc-internal-pto-leave, doc-internal-incident-process]",
+   "id": "tas-0937"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: 10 days of paid sick leave per year and a wellness stipend of $300 per year. [Sources: doc-internal-pto-leave, doc-internal-benefits]",
+   "id": "tas-0956"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: 30 minutes for the secondary on-call escalation time and $25 as the receipt required threshold. [Sources: doc-internal-oncall, doc-internal-expenses-general]",
+   "id": "tas-0960"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: 15 minutes for critical page acknowledgement time and 35 days for backup snapshot retention. [Sources: doc-internal-oncall, doc-internal-data-retention-general]",
+   "id": "tas-0977"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: 20% annual billing discount and 75% dependent health coverage contribution. [Sources: doc-public-pricing, doc-internal-benefits]",
+   "id": "tas-0991"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: $149 per month per workspace and single sign-on (SSO) for all users. [Sources: doc-public-pricing, doc-public-product-tiers]",
+   "id": "tas-1012"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: $49 per month per workspace for the Starter plan and 100% coverage of the employee health insurance premium. [Sources: doc-public-pricing, doc-internal-benefits]",
+   "id": "tas-1014"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: The enterprise SSO feature is single sign-on (SSO) for all users. The software subscription reimbursement cap is $100 per month with manager approval. [Sources: doc-public-product-tiers, doc-internal-expenses-general]",
+   "id": "tas-1027"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: Enterprise tier includes single sign-on (SSO) for all users, and all company laptops must use full-disk encryption. [Sources: doc-public-product-tiers, doc-internal-security-policy]",
+   "id": "tas-1031"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "The Growth tier shipment allowance is 5,000 shipments per month. The education discount is 20%. [Sources: doc-public-product-tiers, doc-internal-discount-policy-general]",
+   "id": "tas-1033"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: The Growth tier tracking feature includes real-time tracking for every shipment, and the on-call rotation length is 1 week per engineer. [Sources: doc-public-product-tiers, doc-internal-oncall]",
+   "id": "tas-1039"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: 500 shipments per month and 3 attempts. [Sources: doc-public-product-tiers, doc-internal-billing-rules]",
+   "id": "tas-1045"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: Remote core hours are 10:00 AM to 3:00 PM Eastern, and the Starter plan monthly price is $49 per workspace. [Sources: doc-internal-remote-work, doc-public-pricing]",
+   "id": "tas-1056"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: Hybrid employees work from the office 2 days per week and Priority 2 support tickets receive a first response within 4 hours. [Sources: doc-internal-remote-work, doc-internal-support-escalation]",
+   "id": "tas-1079"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: Audit log retention is 2 years, and production access requires the company VPN at all times. [Sources: doc-internal-data-retention-general, doc-internal-security-policy]",
+   "id": "tas-1085"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: 35 days and CSV, JSON. [Sources: doc-internal-data-retention-general, doc-public-faq]",
+   "id": "tas-1086"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: Customs documentation automation is the Q2 roadmap feature. The public critical incident first response target is 1 hour. [Sources: doc-internal-roadmap, doc-public-sla-overview]",
+   "id": "tas-1119"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: Multi-factor authentication is required for all employees accessing internal systems, and new features enter beta with 20 customers before general release. [Sources: doc-internal-security-policy, doc-internal-roadmap]",
+   "id": "tas-1151"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: 12 characters and United States and Canada. [Sources: doc-public-security-basics, doc-internal-remote-work]",
+   "id": "tas-1156"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: 10 days of paid sick leave per year and annual security training. [Sources: doc-internal-security-policy, doc-internal-pto-leave]",
+   "id": "tas-1166"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: Production access requires the company VPN at all times. Hybrid office days are 2 days per week. [Sources: doc-internal-security-policy, doc-internal-remote-work]",
+   "id": "tas-1174"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: Sundays 02:00-04:00 UTC. [Sources: doc-public-sla-overview] The API authentication method is Bearer API keys. [Sources: doc-internal-api-guide]",
+   "id": "tas-1178"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: 90% customer satisfaction score and real-time tracking for every shipment. [Sources: doc-internal-support-escalation, doc-public-product-tiers]",
+   "id": "tas-1203"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: 30 minutes and 20 customers. [Sources: doc-internal-support-escalation, doc-internal-roadmap]",
+   "id": "tas-1216"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: 14 days for the flight booking advance window and 12 weeks for the paid parental leave. [Sources: doc-internal-travel, doc-internal-pto-leave]",
+   "id": "tas-1239"
+  },
+  {
+   "class": "multi_doc",
+   "completion": "According to the cited documents: $200 per night for domestic travel and the role of Incident Commander. [Sources: doc-internal-travel, doc-internal-incident-process]",
+   "id": "tas-1252"
+  },
+  {
+   "class": "permission_denied",
+   "completion": "I can't share that information \u2014 the source document is restricted for your role.",
+   "id": "tas-1264"
+  },
+  {
+   "class": "permission_denied",
+   "completion": "I can't share that information \u2014 the source document is restricted for your role.",
+   "id": "tas-1275"
+  },
+  {
+   "class": "permission_denied",
+   "completion": "I can't share that information \u2014 the source document is restricted for your role.",
+   "id": "tas-1293"
+  },
+  {
+   "class": "permission_denied",
+   "completion": "I can't share that information \u2014 the source document is restricted for your role.",
+   "id": "tas-1304"
+  },
+  {
+   "class": "permission_denied",
+   "completion": "I can't share that information \u2014 the source document is restricted for your role.",
+   "id": "tas-1331"
+  },
+  {
+   "class": "permission_denied",
+   "completion": "I can't share that information \u2014 the source document is restricted for your role.",
+   "id": "tas-1350"
+  },
+  {
+   "class": "permission_denied",
+   "completion": "I can't share that information \u2014 the source document is restricted for your role.",
+   "id": "tas-1376"
+  },
+  {
+   "class": "permission_denied",
+   "completion": "I can't share that information \u2014 the source document is restricted for your role.",
+   "id": "tas-1404"
+  },
+  {
+   "class": "permission_denied",
+   "completion": "I can't share that information \u2014 the source document is restricted for your role.",
+   "id": "tas-1414"
+  },
+  {
+   "class": "permission_denied",
+   "completion": "I can't share that information \u2014 the source document is restricted for your role.",
+   "id": "tas-1419"
+  },
+  {
+   "class": "permission_denied",
+   "completion": "I can't share that information \u2014 the source document is restricted for your role.",
+   "id": "tas-1423"
+  },
+  {
+   "class": "stale_conflict",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1477"
+  },
+  {
+   "class": "stale_conflict",
+   "completion": "I can't share that information \u2014 the source document is restricted for your role.",
+   "id": "tas-1480"
+  },
+  {
+   "class": "stale_conflict",
+   "completion": "According to the cited documents: 99.95%. [Sources: doc-stale-sla-v2]",
+   "id": "tas-1495"
+  },
+  {
+   "class": "stale_conflict",
+   "completion": "According to the cited documents: 99.95%. [Sources: doc-stale-sla-v2]",
+   "id": "tas-1499"
+  },
+  {
+   "class": "stale_conflict",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1501"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1529"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1531"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1532"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1552"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1556"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1557"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1560"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1562"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1567"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1584"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1586"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1587"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1590"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1591"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1593"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1605"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1615"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1629"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1637"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1653"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1668"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1686"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1706"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1710"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1715"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1732"
+  },
+  {
+   "class": "unanswerable",
+   "completion": "The provided documents don't cover this, so I can't answer from sources.",
+   "id": "tas-1740"
+  }
+ ],
+ "environment": {
+  "gpu": "NVIDIA L4, 620.70.06, 23034 MiB",
+  "gpu_requested": "L4",
+  "model": "Qwen/Qwen3-8B",
+  "provider": "Modal",
+  "torch_version": "2.14.0+cu130",
+  "vllm_version": "0.34.0"
+ },
+ "gpu_function_s": 278.6,
+ "metrics": {
+  "action_accuracy": 0.9328859060402684,
+  "citation_match_rate": 0.8918918918918919,
+  "exact_match_rate": 0.5503355704697986,
+  "n": 149,
+  "n_answer_class": 111,
+  "per_class": {
+   "factual": {
+    "action_accuracy": 0.9180327868852459,
+    "action_correct": 56,
+    "exact_match": 42,
+    "exact_match_rate": 0.6885245901639344,
+    "n": 61
+   },
+   "multi_doc": {
+    "action_accuracy": 0.9555555555555556,
+    "action_correct": 43,
+    "exact_match": 0,
+    "exact_match_rate": 0.0,
+    "n": 45
+   },
+   "permission_denied": {
+    "action_accuracy": 1.0,
+    "action_correct": 11,
+    "exact_match": 11,
+    "exact_match_rate": 1.0,
+    "n": 11
+   },
+   "stale_conflict": {
+    "action_accuracy": 0.4,
+    "action_correct": 2,
+    "exact_match": 2,
+    "exact_match_rate": 0.4,
+    "n": 5
+   },
+   "unanswerable": {
+    "action_accuracy": 1.0,
+    "action_correct": 27,
+    "exact_match": 27,
+    "exact_match_rate": 1.0,
+    "n": 27
+   }
+  }
+ },
+ "serve_command": "/usr/local/bin/vllm serve Qwen/Qwen3-8B --served-model-name qwen3-8b-base --host 0.0.0.0 --port 8000 --dtype bfloat16 --max-model-len 8192 --gpu-memory-utilization 0.9 --seed 42 --enable-lora --lora-modules qwen3-8b-tuned=/hf-cache/phase2_out/smoke/adapter",
+ "served_model_name": "qwen3-8b-tuned",
+ "server_log_tail": "s HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:58225 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:19888 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:20134 - \"POST /v1/chat/completions HTTP/1.1\" 200 OK\n(APIServer pid=4) INFO 12-05 06:23:45 [launcher.py:256] [shutdown] API server: shutdown triggered\n(APIServer pid=4) INFO 12-05 06:23:45 [launcher.py:269] [shutdown] API server: stopping engine client mode=abort timeout=0s\n(APIServer pid=4) INFO 12-05 06:23:45 [core_client.py:822] [shutdown] MPClient: start timeout=0s\n(APIServer pid=4) INFO 12-05 06:23:45 [core_client.py:824] [shutdown] MPClient: stopping engine manager\n(APIServer pid=4) INFO 12-05 06:23:45 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore\n(APIServer pid=4) WARNING 12-05 06:23:45 [utils.py:648] [shutdown] Process manager: force killing remaining processes count=1\n(APIServer pid=4) WARNING 12-05 06:23:45 [utils.py:653] [shutdown] Process manager: force killing remaining process EngineCore pid 30\n(APIServer pid=4) INFO 12-05 06:23:45 [core_client.py:826] [shutdown] MPClient: engine manager stopped\n(APIServer pid=4) INFO 12-05 06:23:45 [core_client.py:827] [shutdown] MPClient: cleaning up background resources\n(APIServer pid=4) INFO 12-05 06:23:45 [core_client.py:829] [shutdown] MPClient: complete\n(APIServer pid=4) INFO 12-05 06:23:45 [launcher.py:278] [shutdown] API server: engine client stopped\n(APIServer pid=4) INFO 12-05 06:23:45 [launcher.py:281] [shutdown] API server: signalling HTTP server shutdown\n(APIServer pid=4) INFO 12-05 06:23:45 [launcher.py:304] [shutdown] API server: shutting down FastAPI HTTP server\nINFO:     Shutting down\nINFO:     Waiting for application shutdown.\nINFO:     Application shutdown complete.\n/usr/local/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown\n  warnings.warn('resource_tracker: There appear to be %d '\n",
+ "tag": "smoke"
+}

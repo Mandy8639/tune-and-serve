@@ -1,7 +1,9 @@
 # Tune & Serve — a measured open-weights fine-tune and vLLM serving loop
 
-**Status: Phase 0 complete (contract + dataset + scaffolding). Nothing
-has been trained, served, or benchmarked yet — see the honesty section.**
+**Status: Phases 0–2 complete (contract + dataset, base served and
+scored, QLoRA fine-tune trained and scored base-vs-tuned). The
+benchmark matrix (Phase 3) and cost analysis/dashboard (Phase 4)
+have not run — see the honesty section and the claim map.**
 
 One coherent industry-shaped loop, built to close two specific gaps
 with measured, reproducible, project-level evidence:
@@ -13,13 +15,13 @@ frozen corpus + 240-question contract (inherited, hashed)
 SFT dataset from a train split disjoint from the frozen eval   ← Phase 0 ✅
         │
         ▼
-FINE-TUNE  Qwen3-8B, QLoRA (PyTorch + PEFT + TRL SFTTrainer)  ← Phase 2 ⬜
+FINE-TUNE  Qwen3-8B, QLoRA (PyTorch + PEFT + TRL SFTTrainer)  ← Phase 2 ✅
         │
         ▼
-FROZEN EVAL  base vs tuned, same contract, deterministic scorer
+FROZEN EVAL  base vs tuned, same contract, deterministic scorer ← Phase 2 ✅
         │
         ▼
-SERVE BOTH  vLLM, base + LoRA adapter side by side             ← Phase 1/3 ⬜
+SERVE BOTH  vLLM, base + LoRA adapter side by side             ← Phases 1–2 ✅
         │
         ▼
 BENCHMARK  TTFT/TPOT/throughput; bf16 vs FP8 vs AWQ; prefix caching
@@ -68,9 +70,9 @@ table is the plan's map with each row's current status.
 |---|---|---|
 | The inherited scorer + contract are intact here | `eval/report.py` bit-for-bit reproduction vs `results/published_swapproof_scorecard.json` | ✅ Phase 0 |
 | The SFT dataset is disjoint from the frozen eval | `dataset/leak_scan.py` over train+dev: 0 / 0 / 0 | ✅ Phase 0 |
-| "Fine-tuned Qwen3-8B with QLoRA (PyTorch/PEFT/TRL)" | `train/` configs + logs + published adapter | ⬜ Phase 2 |
-| "Tuning improved citation discipline / abstention by X" | Frozen 240 base-vs-tuned scorecard, deterministic scorer | ⬜ Phase 2 |
-| "Served base and tuned models with vLLM" | `serve/` configs + eval/benchmark raw logs against the live endpoint | ◐ Base half proved — Phase 1: base Qwen3-8B served via vLLM 0.34.0 on a Modal L4, full frozen eval + smoke bench against the live endpoint (`results/phase1_run_manifest.json`, `results/base_scorecard.json`). Tuned-model serving is Phases 2–3 |
+| "Fine-tuned Qwen3-8B with QLoRA (PyTorch/PEFT/TRL)" | `train/` configs + logs + published adapter | ✅ Phase 2 — full run: 1,593 examples, 3 epochs, dev loss 1.57e-05; adapter in release `phase2-adapter-v1` + `train/published/` (`PHASE2_REPORT.md`) |
+| "Tuning improved citation discipline / abstention by X" | Frozen 240 base-vs-tuned scorecard, deterministic scorer | ✅ Phase 2 — correctness 0.598→0.712, source support 0.617→0.742, stale-conflict 0.250→0.875, abstention F1 0.686→0.735, leaks 0→0; **regressions: multi_doc correctness 0.771→0.729, source support 0.865→0.854; tool_call verdicts unchanged 0.000 (no tool-call training data)** (`results/base_vs_tuned_scorecard.json`) |
+| "Served base and tuned models with vLLM" | `serve/` configs + eval/benchmark raw logs against the live endpoint | ✅ Both halves — Phase 1: base served + evaluated (`results/phase1_run_manifest.json`). Phase 2: base + adapter served side by side in one vLLM server, tuned model evaluated on the full frozen 240 (`results/phase2_frozen_eval_full-v1.json`) |
 | "Measured FP8/AWQ, prefix caching, LoRA-serving trade-offs" | Benchmark matrix with per-config raw logs | ⬜ Phase 3 |
 | "Self-hosting costs $Y/1M tokens; break-even at W% utilisation" | Cost model from measured throughput + logged GPU bills | ⬜ Phase 4 |
 
@@ -84,9 +86,11 @@ table is the plan's map with each row's current status.
   `--enable-lora`, structured outputs via `structured_outputs`.
 - **Hardware:** rented GPU only. Neither the author's Macs (Apple
   Silicon — vLLM does not run natively on it) nor the dev VM has a
-  CUDA GPU. Plan: Modal L4 for serving/benchmarks, a 40 GB-class card
-  for training; ~20 GPU-hours total, expected $30–60, **hard cap $75**,
-  every session logged in the cost log when the phases run.
+  CUDA GPU. Everything so far ran on a Modal L4 (serving *and*
+  training — measured GPU-seconds justified it over a 40 GB card,
+  see `PHASE2_REPORT.md`); cumulative spend after Phase 2 is
+  **≈ $0.93–0.99 estimated** against the owner's rule that the
+  whole build finish within the $30 free Modal credits.
 
 ## Honesty section — what this project is and is not
 
@@ -116,9 +120,9 @@ table is the plan's map with each row's current status.
 ```
 data/      frozen corpus + contract + hashes (inherited)
 dataset/   SFT build script, leak scan, dataset card, train/dev JSONL
-train/     QLoRA config + entry point (Phase 2, not yet run)
-eval/      inherited scorer, reproduction report, endpoint runner stub
-serve/     vLLM launch config + renderer (Phases 1/3, not yet run)
+train/     QLoRA training (executed, Phase 2) + Modal drivers + published adapter metadata
+eval/      inherited scorer, reproduction report, endpoint runner, dev metrics, comparison
+serve/     vLLM launch configs (base + tuned) + renderer (Phases 1–3)
 bench/     benchmark matrix + load harness skeleton (Phase 3)
 results/   published source scorecard + Phase 0 reproduction
 docs/      GitHub Pages dashboard (Phase 4 — placeholder)
@@ -131,6 +135,7 @@ tests/     19 local tests, no GPU required
 |---|---|---|---|---|
 | 0 | local | — | — | $0 |
 | 1 | Modal | L4 | ~4.8 GPU-min (290.6 s successful attempt; one preempted attempt adds an unmeasured partial — estimate covers $0.06–0.12) | ~$0.06 (estimate) |
+| 2 | Modal | L4 | ~70.7 GPU-min (4,244.5 s: smoke train + dev-eval, full train 3,133.5 s, dev-eval, frozen eval — per-run ledger in `results/phase2_spend_ledger.json`) | ~$0.87 (estimate) |
 
 (GPU phases append rows as they run. Spend figures are estimates from
 GPU-seconds × the provider's published per-second rate — see

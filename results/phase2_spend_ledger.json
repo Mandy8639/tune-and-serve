@@ -1,0 +1,42 @@
+{
+ "cumulative_estimate_usd": 0.8744,
+ "cumulative_gpu_s": 4244.5,
+ "entries": [
+  {
+   "estimate_usd": 0.046,
+   "gpu_s": 223.1,
+   "local_wall_clock_s": 272.5,
+   "mode": "train",
+   "tag": "smoke"
+  },
+  {
+   "estimate_usd": 0.0574,
+   "gpu_s": 278.6,
+   "local_wall_clock_s": 288.3,
+   "mode": "dev-eval",
+   "tag": "smoke"
+  },
+  {
+   "estimate_usd": 0.6455,
+   "gpu_s": 3133.5,
+   "local_wall_clock_s": 3187.2,
+   "mode": "train",
+   "tag": "full-v1"
+  },
+  {
+   "estimate_usd": 0.061,
+   "gpu_s": 296.1,
+   "mode": "dev-eval",
+   "tag": "full-v1",
+   "via": "modal_call.py + pull_results.py"
+  },
+  {
+   "estimate_usd": 0.0645,
+   "gpu_s": 313.2,
+   "mode": "frozen-eval",
+   "tag": "full-v1",
+   "via": "modal_call.py + pull_results.py"
+  }
+ ],
+ "note": "Phase 2 spend ledger. GPU-seconds measured in-container per Modal invocation; USD figures are ESTIMATES (GPU-seconds x Modal's published L4 rate $0.000206/s, plan \u00a78) \u2014 not billing exports. CPU-side artifact downloads are not GPU time and are excluded."
+}
